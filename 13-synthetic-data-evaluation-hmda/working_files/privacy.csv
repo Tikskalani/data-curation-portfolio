@@ -1,0 +1,6 @@
+group,syn_rows,exact_qi_match_to_a_real_row,match_to_a_real_row_that_is_unique,pct_unique_matches,distinct_real_rows_copied,real_rows_in_group
+2 or more minority races,300,5,5,1.7,5,63
+American Indian or Alaska Native,300,9,9,3.0,6,75
+Black or African American,300,34,30,10.0,30,2387
+Native Hawaiian or Other Pacific Islander,300,2,2,0.7,2,24
+White,300,28,25,8.3,25,4449

@@ -1,0 +1,51 @@
+row_in_file,lei,census_tract,action_taken,loan_purpose,loan_type,occupancy_type,loan_amount,income,loan_to_value_ratio,debt_to_income_ratio,interest_rate,property_value,applicant_age,derived_race,derived_ethnicity,derived_sex,applicant_race_observed,denial_reason-1,purchaser_type,problem,note,lien_status
+63,549300KWKWPEKL40WD44,48157673105,1,1,1,1,435000.0,120,93.492,49,6.5,465000,25-34,White,Hispanic or Latino,Female,2,10,3,N,,1
+1103,549300ISCZS1R0CJMO47,48157674702,2,1,1,1,395000.0,238,60.938,41,5.5,645000,55-64,White,Not Hispanic or Latino,Joint,2,10,0,N,,1
+1190,549300X8AUU3UC1ULZ79,48157673300,1,1,1,1,615000.0,161,90.0,50%-60%,6.375,685000,35-44,White,Not Hispanic or Latino,Joint,2,10,3,N,,1
+1993,RVDPPPGHCGZ40J4VQ731,48157675501,6,1,2,1,315000.0,,,,4.25,325000,8888,Race Not Available,Ethnicity Not Available,Sex Not Available,3,10,2,Y,"Purchased loan: race, ethnicity, sex 'Not Available', age 8888, income blank",1
+5164,549300F52SJSXL6QRM73,48157673109,1,1,1,1,525000.0,157,80.0,36,5.5,655000,35-44,Asian,Not Hispanic or Latino,Joint,2,10,0,N,,1
+5669,FU7RSW4CQQY98A2O7J66,48157672306,4,1,1,1,175000.0,109,,,,,55-64,White,Not Hispanic or Latino,Male,2,10,0,N,,2
+5855,X05BVSK68TQ7YTOSNR22,48157671402,3,4,1,1,55000.0,97,55.97500,>60%,,295000,45-54,Race Not Available,Ethnicity Not Available,Female,2,3,0,Y,"Denied: race and ethnicity 'Not Available' (sex known). Also second lien, LTV 56 is combined LTV not loan/value",2
+6109,X05BVSK68TQ7YTOSNR22,48157674100,1,4,1,1,35000.0,100,63.86500,41,11.740,315000,35-44,White,Not Hispanic or Latino,Female,2,10,0,N,"Second lien: LTV is combined LTV, does not equal loan/value (not an error, a trap for analysts)",2
+6246,X05BVSK68TQ7YTOSNR22,48157673202,3,4,1,1,45000.0,85,81.94300,>60%,,385000,25-34,Race Not Available,Hispanic or Latino,Male,2,7,0,Y,Denied: race 'Not Available' while ethnicity (Hispanic) is known. Also second lien combined LTV,2
+6320,X05BVSK68TQ7YTOSNR22,48157670500,5,4,1,1,35000.0,90,,,,,45-54,White,Not Hispanic or Latino,Male,2,10,0,N,,2
+6746,7H6GLXDRUGQFU57RNE97,48157671001,1,32,1,1,195000.0,65,67,49,8.125,295000,35-44,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,2,10,3,N,,1
+7088,549300U3721PJGQZYY68,48157673202,4,1,1,1,525000.0,262,,,,,35-44,Black or African American,Not Hispanic or Latino,Male,2,10,0,N,,1
+7328,549300U3721PJGQZYY68,48157673111,6,1,1,1,575000.0,,,,6.5,725000,8888,Race Not Available,Ethnicity Not Available,Sex Not Available,3,10,1,Y,"Purchased loan: race, ethnicity, sex 'Not Available', age 8888, income blank",1
+7755,549300MBTZED1WNWX005,48157673202,1,1,1,1,405000.0,118,90.0,43,6.49,455000,25-34,White,Joint,Joint,2,10,8,N,,1
+8934,G5AHTAP80NWA3Q8RDC78,48157672903,3,4,1,1,15000.0,89,,,,,35-44,Race Not Available,Ethnicity Not Available,Sex Not Available,2,7,0,Y,"Denied $15,000 second lien: race, ethnicity and sex all 'Not Available'",2
+9107,G5AHTAP80NWA3Q8RDC78,48157673202,3,4,1,1,55000.0,221,90.97,30%-<36%,,515000,35-44,White,Not Hispanic or Latino,Joint,2,3,0,N,"Second lien: LTV is combined LTV, does not equal loan/value (not an error, a trap for analysts)",2
+9338,G5AHTAP80NWA3Q8RDC78,48157673300,3,4,1,1,155000.0,128,79.67,50%-60%,,575000,45-54,Joint,Joint,Joint,2,1,0,Y,"derived_race = 'Joint' (a household type, not a race). Also second lien combined LTV",2
+11021,5493001SXWZ4OFP8Z903,48157674506,2,1,1,1,245000.0,77,80.0,43,5.25,315000,25-34,Asian,Not Hispanic or Latino,Joint,2,10,0,N,,1
+11064,5493001SXWZ4OFP8Z903,48157674506,1,1,2,1,345000.0,106,96.5,42,5.5,355000,45-54,Black or African American,Not Hispanic or Latino,Joint,2,10,2,N,,1
+11284,5493001SXWZ4OFP8Z903,48157674506,4,1,1,1,345000.0,128,,,,,45-54,Race Not Available,Ethnicity Not Available,Joint,2,10,0,Y,"Withdrawn: race and ethnicity 'Not Available', sex known",1
+11776,5493001SXWZ4OFP8Z903,48157674508,1,1,2,1,315000.0,106,96.5,42,5.99,325000,25-34,White,Hispanic or Latino,Joint,2,10,2,N,,1
+12442,549300OBO7DOF2KOP535,48157673202,3,1,1,1,205000.0,64,90.0,,,225000,25-34,Race Not Available,Not Hispanic or Latino,Male,2,3,0,Y,Denied: race 'Not Available' while ethnicity and sex are known; DTI blank,1
+14108,254900ZFWS2106HWPH46,48157675501,1,1,2,1,335000.0,155,96.50000,37,5.750,345000,25-34,Joint,Not Hispanic or Latino,Joint,2,10,5,Y,"derived_race = 'Joint' (a household type, not a race)",1
+15769,549300R77W0P105C3S50,48157672903,3,31,1,3,295000.0,0,74.0,<20%,,395000,35-44,Black or African American,Not Hispanic or Latino,Male,2,5,0,Y,Denied investment-property refinance with income = 0 (placeholder; should be blank if income not relied on),1
+16324,549300HW662MN1WU8550,48157673106,1,1,1,1,645000.0,190,78.049,36,5.790,825000,45-54,Asian,Hispanic or Latino,Male,2,10,3,N,,1
+16640,549300HW662MN1WU8550,48157673201,1,1,1,1,515000.0,235,78.078,30%-<36%,5.375,655000,35-44,Asian,Not Hispanic or Latino,Joint,2,10,3,N,,1
+16648,549300HW662MN1WU8550,48157673108,1,1,1,1,435000.0,186,80,48,6.500,545000,35-44,Black or African American,Not Hispanic or Latino,Female,2,10,3,N,,1
+16969,549300HW662MN1WU8550,48157673202,1,1,3,1,265000.0,187,82,39,5.875,325000,35-44,White,Not Hispanic or Latino,Male,2,10,2,N,,1
+17610,549300YIQ7S7Z8PIHE53,48157674504,4,1,1,1,345000.0,98,,,,,55-64,Race Not Available,Ethnicity Not Available,Joint,2,10,0,Y,"Withdrawn: race and ethnicity 'Not Available', sex known",1
+18157,AD6GFRVSDT01YPT1CS68,48157673902,1,31,1,1,405000.0,362,49.907,48,8.02,905000,45-54,Asian,Not Hispanic or Latino,Male,2,10,0,N,"Second lien: LTV is combined LTV, does not equal loan/value (not an error, a trap for analysts)",2
+20384,KB1H1DSPRFMYMCUFXT09,48157673202,4,1,1,3,245000.0,140,,,,,55-64,White,Not Hispanic or Latino,Joint,2,10,0,N,,1
+23835,549300H3IZO24NSOO931,48157675502,1,1,2,1,475000.0,135,96.5,50%-60%,4.25,485000,25-34,Black or African American,Not Hispanic or Latino,Male,2,10,71,N,,1
+24337,549300H3IZO24NSOO931,48157670801,3,1,2,1,275000.0,63,96.5,50%-60%,,285000,25-34,Black or African American,Not Hispanic or Latino,Male,2,1,0,N,,1
+25521,5493004OB0KD7VERQW98,48157670902,1,1,2,1,255000.0,62,90.769,46,5.99,275000,65-74,Black or African American,Not Hispanic or Latino,Female,2,10,6,N,,1
+26100,54930001NSTOD85LT125,48157670903,3,32,1,1,425000.0,98,70,47,,615000,45-54,Asian,Hispanic or Latino,Female,2,1,0,N,,1
+26299,549300DPRWSBUY619V27,48157672100,1,1,1,1,1005000.0,600,44.444,30%-<36%,7.875,2255000,45-54,White,Not Hispanic or Latino,Male,3,10,0,N,,1
+26396,EQTWLK1G7ODGC2MGLV11,48157674505,3,4,1,1,205000.0,279,80,>60%,,905000,55-64,White,Not Hispanic or Latino,Joint,2,3,0,N,"Second lien: LTV is combined LTV, does not equal loan/value (not an error, a trap for analysts)",2
+26777,549300XQVJ1XBNFA5536,48157670700,6,1,1,3,65000.0,,,,7.75,,8888,Race Not Available,Ethnicity Not Available,Sex Not Available,3,10,0,Y,"Purchased loan: demographics 'Not Available', age 8888, property value blank",1
+27075,549300WX4YO71NFO5362,48157672604,1,2,1,1,75000.0,265,23.81,37,7.5,335000,55-64,White,Not Hispanic or Latino,Joint,2,10,0,N,,2
+27536,RVDPPPGHCGZ40J4VQ731,48157673501,1,1,1,1,295000.0,100,95,49,5.99,315000,25-34,White,Not Hispanic or Latino,Joint,2,10,3,N,,1
+28469,549300LBCBNR1OT00651,48157673006,1,1,1,1,575000.0,203,80.0,45,6.99,715000,25-34,White,Not Hispanic or Latino,Joint,2,10,1,N,,1
+29159,549300HW662MN1WU8550,48157673700,3,1,1,1,615000.0,222,80,47,,765000,35-44,Asian,Not Hispanic or Latino,Joint,2,5,0,N,,1
+30287,RVDPPPGHCGZ40J4VQ731,48157674506,6,1,1,3,315000.0,,,,6.625,415000,8888,Race Not Available,Ethnicity Not Available,Sex Not Available,3,10,6,Y,"Purchased loan: demographics 'Not Available', age 8888, income blank",1
+30574,8WH0EE09O9V05QJZ3V89,48157670300,3,4,1,1,85000.0,32,80,>60%,,225000,55-64,Black or African American,Not Hispanic or Latino,Female,2,1,0,N,"Second lien: LTV is combined LTV, does not equal loan/value (not an error, a trap for analysts)",2
+30695,549300JYXTZDSPJEPI44,48157671002,1,1,2,1,205000.0,59,87.10500,41,5.490,225000,35-44,Black or African American,Ethnicity Not Available,Female,2,10,0,Y,Originated FHA: race known (Black) but ethnicity 'Not Available',1
+31276,549300HW662MN1WU8550,48157673111,4,1,1,1,245000.0,154,,,,,35-44,Asian,Not Hispanic or Latino,Male,2,10,0,N,,1
+31794,254900HA4DQWAE0W3342,48157673201,6,1,1,1,295000.0,,,,7.375,375000,8888,Race Not Available,Ethnicity Not Available,Sex Not Available,3,10,0,Y,"Purchased loan: demographics 'Not Available', age 8888, income blank",1
+32077,254900HA4DQWAE0W3342,48157673403,6,1,2,1,375000.0,,,,6.625,385000,8888,Race Not Available,Ethnicity Not Available,Sex Not Available,3,10,0,Y,"Purchased loan: demographics 'Not Available', age 8888, income blank",1
+32175,254900HA4DQWAE0W3342,48157674506,6,1,1,1,285000.0,,,,6.125,285000,8888,Race Not Available,Ethnicity Not Available,Sex Not Available,3,10,0,Y,"Purchased loan: demographics 'Not Available', age 8888, income blank",1
+32843,549300E2UX99HKDBR481,48157674100,4,1,1,1,365000.0,146,,,,,35-44,Race Not Available,Ethnicity Not Available,Sex Not Available,2,10,0,Y,"Withdrawn: race, ethnicity and sex all 'Not Available'",1

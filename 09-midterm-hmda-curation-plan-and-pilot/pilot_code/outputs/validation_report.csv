@@ -1,0 +1,17 @@
+rule,description,n_fail,pct_of_rows
+R01,Exact duplicate row (extra copies after the first),57,0.17
+R02,applicant_age = 8888 (age not available),4691,14.18
+R03,income missing,5041,15.24
+R04,income negative,20,0.06
+R05,income exactly zero,250,0.76
+R06,"income above 5,000 (thousands, i.e. over $5 million)",17,0.05
+R07,loan_to_value_ratio above 150,19,0.06
+R08,census_tract missing,107,0.32
+R09,interest_rate reported as 'Exempt',402,1.22
+R10,derived_race = Race Not Available,9719,29.39
+R11,derived_ethnicity = Ethnicity Not Available,8873,26.83
+R12,derived_sex = Sex Not Available,6356,19.22
+R13,"loan_amount not on a $5,000 midpoint (documented rounding rule broken)",0,0.0
+R14,loan_to_value_ratio missing (blank),11938,36.1
+R15,debt_to_income_ratio missing (blank),11942,36.11
+R16,first lien home purchase: LTV outside what loan_amount / property_value allow after rounding,658,1.99

@@ -1,0 +1,1501 @@
+synthetic_id,is_synthetic,race,ethnicity,sex,age_group,loan_type,income_thousands,loan_amount,property_value,loan_to_value,dti_band,preapproval,denied,interest_rate
+SYN-0001,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,161.0,545000.0,575000.0,95.0,36-43,2,0,6.25
+SYN-0002,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,25-34,2,144.0,485000.0,515000.0,91.66,44-49,2,0,6.25
+SYN-0003,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,1,240.0,235000.0,325000.0,70.0,<36,2,1,
+SYN-0004,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,65-74,3,152.0,725000.0,725000.0,100.0,50-60,2,0,4.75
+SYN-0005,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,1,133.0,245000.0,385000.0,65.789,<36,2,0,6.75
+SYN-0006,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,1,240.0,255000.0,345000.0,75.0,<36,2,0,7.24
+SYN-0007,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,2,86.0,255000.0,255000.0,96.5,50-60,2,0,7.75
+SYN-0008,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,74.0,155000.0,425000.0,31.614,44-49,2,0,5.99
+SYN-0009,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,74.0,275000.0,285000.0,98.189,50-60,2,0,5.625
+SYN-0010,TRUE,American Indian or Alaska Native,Joint,Joint,35-44,2,140.0,245000.0,235000.0,96.5,<36,2,0,5.5
+SYN-0011,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,40.0,145000.0,165000.0,94.505,36-43,2,0,6.5
+SYN-0012,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,1,102.0,285000.0,315000.0,90.0,36-43,2,0,5.75
+SYN-0013,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,69.0,265000.0,275000.0,96.5,44-49,2,0,4.99
+SYN-0014,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,25-34,2,105.0,405000.0,415000.0,96.5,44-49,2,0,4.99
+SYN-0015,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,107.0,365000.0,425000.0,85.0,<36,2,0,4.75
+SYN-0016,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,25-34,2,111.0,315000.0,325000.0,96.5,44-49,2,0,7.125
+SYN-0017,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,107.0,235000.0,295000.0,85.0,36-43,2,0,6.25
+SYN-0018,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,85.0,315000.0,325000.0,96.5,50-60,2,0,4.99
+SYN-0019,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,2,102.0,325000.0,335000.0,96.5,36-43,2,0,6.25
+SYN-0020,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,2,108.0,305000.0,315000.0,96.5,50-60,2,0,5.5
+SYN-0021,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,3,98.0,365000.0,365000.0,100.0,50-60,2,0,6.75
+SYN-0022,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,161.0,535000.0,675000.0,80.0,44-49,2,0,6.25
+SYN-0023,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,3,98.0,345000.0,345000.0,100.0,44-49,2,0,6.25
+SYN-0024,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Female,25-34,3,108.0,515000.0,515000.0,100.0,44-49,2,1,
+SYN-0025,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,1,173.0,355000.0,465000.0,80.0,36-43,2,0,7.375
+SYN-0026,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,<25,2,87.0,345000.0,385000.0,85.0,50-60,2,0,6.375
+SYN-0027,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,66.0,245000.0,255000.0,97.0,36-43,2,0,5.875
+SYN-0028,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,1,85.0,315000.0,355000.0,91.3,44-49,2,0,6.125
+SYN-0029,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,1,150.0,365000.0,455000.0,80.0,<36,2,0,4.99
+SYN-0030,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,128.0,295000.0,325000.0,90.0,<36,1,0,5.875
+SYN-0031,TRUE,American Indian or Alaska Native,Joint,Joint,35-44,1,214.0,485000.0,605000.0,80.0,44-49,2,0,6.0
+SYN-0032,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,3,382.0,605000.0,645000.0,95.338,<36,2,0,6.25
+SYN-0033,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,69.0,145000.0,385000.0,36.81,<36,2,0,4.99
+SYN-0034,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,94.0,295000.0,295000.0,100.0,36-43,2,0,7.75
+SYN-0035,TRUE,American Indian or Alaska Native,Joint,Male,35-44,2,100.0,315000.0,325000.0,100.153,50-60,2,0,8.125
+SYN-0036,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,82.0,175000.0,205000.0,80.0,44-49,2,0,7.25
+SYN-0037,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,1,150.0,425000.0,525000.0,80.0,36-43,2,0,7.375
+SYN-0038,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,45-54,2,108.0,355000.0,365000.0,96.5,50-60,2,0,5.5
+SYN-0039,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,80.0,285000.0,375000.0,73.684,44-49,2,0,6.49
+SYN-0040,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,160.0,325000.0,335000.0,97.0,<36,2,0,6.999
+SYN-0041,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,1,150.0,365000.0,415000.0,90.0,<36,2,0,4.99
+SYN-0042,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,25-34,2,73.0,285000.0,295000.0,99.446,44-49,2,1,
+SYN-0043,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,82.0,245000.0,245000.0,96.5,50-60,2,0,6.5
+SYN-0044,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,1,89.0,245000.0,275000.0,90.0,<36,2,0,5.375
+SYN-0045,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,45-54,2,105.0,405000.0,395000.0,95.0,50-60,2,0,6.375
+SYN-0046,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,35-44,1,165.0,495000.0,615000.0,80.0,36-43,2,0,5.875
+SYN-0047,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,2,111.0,375000.0,395000.0,96.5,36-43,2,0,6.625
+SYN-0048,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,45-54,3,272.0,615000.0,525000.0,100.0,36-43,2,0,6.75
+SYN-0049,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,395000.0,415000.0,95.0,44-49,2,0,5.496
+SYN-0050,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,94.0,295000.0,355000.0,85.0,36-43,2,0,6.5
+SYN-0051,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,85.0,225000.0,235000.0,99.45,50-60,2,0,6.25
+SYN-0052,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,168.0,285000.0,305000.0,93.333,<36,2,0,7.25
+SYN-0053,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,98.0,265000.0,355000.0,75.0,44-49,2,0,6.374
+SYN-0054,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,1,112.0,235000.0,205000.0,95.0,44-49,2,0,6.624
+SYN-0055,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,2,112.0,455000.0,465000.0,96.5,50-60,2,0,5.5
+SYN-0056,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,45-54,3,188.0,555000.0,545000.0,90.0,36-43,2,0,6.25
+SYN-0057,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,80.0,305000.0,315000.0,101.75,44-49,2,1,
+SYN-0058,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,55-64,2,174.0,235000.0,215000.0,96.5,44-49,2,0,7.25
+SYN-0059,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,92.0,255000.0,345000.0,75.0,<36,2,0,7.0
+SYN-0060,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,80.0,305000.0,315000.0,95.0,44-49,2,1,
+SYN-0061,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,199.0,375000.0,475000.0,79.0,36-43,2,0,7.25
+SYN-0062,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,154.0,375000.0,385000.0,96.5,36-43,2,1,
+SYN-0063,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,75.0,325000.0,335000.0,96.5,44-49,2,0,4.75
+SYN-0064,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,176.0,395000.0,425000.0,93.65,36-43,2,0,5.75
+SYN-0065,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,40.0,365000.0,575000.0,63.16,>60,2,1,
+SYN-0066,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,61.0,255000.0,325000.0,80.0,44-49,2,0,6.625
+SYN-0067,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,2,111.0,285000.0,295000.0,95.0,<36,2,0,5.25
+SYN-0068,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,1,84.0,275000.0,285000.0,97.0,44-49,2,0,5.75
+SYN-0069,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,2,338.0,435000.0,455000.0,123.085,36-43,2,1,
+SYN-0070,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,55-64,3,250.0,805000.0,905000.0,,<36,1,0,5.25
+SYN-0071,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,168.0,285000.0,355000.0,80.0,36-43,2,0,7.625
+SYN-0072,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,25-34,1,201.0,165000.0,695000.0,22.0,<36,2,0,4.99
+SYN-0073,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,161.0,545000.0,565000.0,100.0,36-43,2,1,
+SYN-0074,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,98.0,265000.0,285000.0,95.0,44-49,2,0,5.99
+SYN-0075,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,2,154.0,275000.0,285000.0,96.5,<36,1,0,6.75
+SYN-0076,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,75.0,275000.0,275000.0,96.5,36-43,2,0,4.75
+SYN-0077,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Sex Not Available,35-44,2,81.0,325000.0,435000.0,71.575,44-49,2,0,4.5
+SYN-0078,TRUE,American Indian or Alaska Native,Joint,Joint,35-44,2,129.0,155000.0,205000.0,80.0,44-49,2,0,6.5
+SYN-0079,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,79.0,245000.0,295000.0,80.0,36-43,2,0,7.375
+SYN-0080,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,55-64,1,285.0,575000.0,645000.0,90.0,<36,2,0,6.915
+SYN-0081,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,107.0,215000.0,325000.0,69.651,<36,2,0,6.875
+SYN-0082,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,1,68.0,135000.0,275000.0,62.0,44-49,2,0,5.875
+SYN-0083,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,3,98.0,345000.0,335000.0,100.0,44-49,2,0,6.25
+SYN-0084,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,3,98.0,295000.0,285000.0,100.0,44-49,2,0,4.99
+SYN-0085,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,1,106.0,205000.0,335000.0,60.154,<36,2,0,4.99
+SYN-0086,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,2,100.0,325000.0,325000.0,96.5,44-49,2,0,4.75
+SYN-0087,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,79.0,215000.0,265000.0,85.046,36-43,2,0,6.25
+SYN-0088,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,79.0,325000.0,335000.0,96.5,44-49,2,0,4.99
+SYN-0089,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,1,173.0,465000.0,625000.0,75.0,36-43,2,0,10.125
+SYN-0090,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,66.0,205000.0,255000.0,80.0,44-49,2,1,
+SYN-0091,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,120.0,225000.0,,,36-43,2,0,3.375
+SYN-0092,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,92.0,315000.0,325000.0,94.17,36-43,2,0,5.75
+SYN-0093,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,2,101.0,275000.0,275000.0,96.5,36-43,2,0,6.25
+SYN-0094,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,186.0,575000.0,615000.0,95.0,44-49,2,0,5.75
+SYN-0095,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,65.0,225000.0,225000.0,95.0,36-43,2,0,6.75
+SYN-0096,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,25-34,2,144.0,485000.0,525000.0,89.4,44-49,2,0,6.25
+SYN-0097,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,161.0,515000.0,545000.0,95.0,36-43,2,0,6.125
+SYN-0098,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,186.0,545000.0,555000.0,100.0,<36,2,0,6.75
+SYN-0099,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,92.0,265000.0,275000.0,95.0,<36,2,1,
+SYN-0100,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,295000.0,295000.0,97.0,36-43,2,0,5.25
+SYN-0101,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,45-54,2,86.0,285000.0,285000.0,96.5,50-60,2,0,4.99
+SYN-0102,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,120.0,335000.0,365000.0,91.67,<36,2,0,5.5
+SYN-0103,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,85.0,315000.0,325000.0,96.5,36-43,2,0,4.25
+SYN-0104,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,3,148.0,435000.0,445000.0,100.0,44-49,2,0,6.25
+SYN-0105,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,45-54,1,167.0,465000.0,485000.0,95.0,44-49,2,0,6.624
+SYN-0106,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,395000.0,495000.0,79.592,>60,2,1,
+SYN-0107,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Female,25-34,2,69.0,285000.0,295000.0,96.5,44-49,2,0,4.99
+SYN-0108,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,166.0,525000.0,555000.0,95.0,44-49,2,0,4.5
+SYN-0109,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,160.0,385000.0,635000.0,57.0,36-43,2,0,6.25
+SYN-0110,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,65-74,2,48.0,225000.0,255000.0,95.0,<36,2,0,5.375
+SYN-0111,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,2,58.0,245000.0,245000.0,96.5,50-60,2,0,4.75
+SYN-0112,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,1,89.0,335000.0,395000.0,85.0,36-43,2,0,4.99
+SYN-0113,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,55-64,1,120.0,325000.0,405000.0,80.0,36-43,2,0,5.75
+SYN-0114,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,45-54,1,359.0,705000.0,875000.0,80.0,<36,2,0,5.99
+SYN-0115,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,3,73.0,325000.0,325000.0,100.0,50-60,2,0,4.75
+SYN-0116,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,265000.0,335000.0,80.0,44-49,2,0,6.625
+SYN-0117,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,55-64,3,105.0,365000.0,365000.0,100.0,44-49,2,0,6.625
+SYN-0118,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,195000.0,285000.0,70.893,44-49,2,1,
+SYN-0119,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,1,81.0,235000.0,275000.0,85.0,36-43,2,0,6.999
+SYN-0120,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,65.0,255000.0,245000.0,100.0,36-43,2,0,6.625
+SYN-0121,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,186.0,445000.0,485000.0,88.985,44-49,2,0,6.875
+SYN-0122,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Male,45-54,2,111.0,375000.0,385000.0,96.5,44-49,2,0,6.75
+SYN-0123,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,45-54,2,72.0,275000.0,285000.0,96.5,50-60,2,0,5.125
+SYN-0124,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,45-54,2,82.0,265000.0,275000.0,96.5,50-60,2,0,4.75
+SYN-0125,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,45-54,1,92.0,445000.0,595000.0,75.0,50-60,2,1,
+SYN-0126,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,3,167.0,515000.0,535000.0,100.0,>60,2,0,4.75
+SYN-0127,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,85.0,365000.0,375000.0,96.5,50-60,2,0,4.75
+SYN-0128,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,55.0,265000.0,275000.0,97.9,44-49,2,0,6.125
+SYN-0129,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,3,99.0,275000.0,275000.0,100.0,>60,2,0,7.5
+SYN-0130,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,2,123.0,375000.0,385000.0,96.5,36-43,2,0,5.125
+SYN-0131,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,3,95.0,365000.0,365000.0,100.0,50-60,2,0,6.125
+SYN-0132,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,160.0,435000.0,535000.0,80.0,36-43,2,0,7.5
+SYN-0133,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,35-44,2,97.0,325000.0,335000.0,96.5,44-49,2,0,5.75
+SYN-0134,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,120.0,375000.0,375000.0,97.0,36-43,2,0,5.75
+SYN-0135,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,25-34,2,166.0,275000.0,285000.0,98.189,50-60,2,0,4.99
+SYN-0136,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,79.0,255000.0,275000.0,95.0,36-43,2,0,6.95
+SYN-0137,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,82.0,245000.0,245000.0,99.446,36-43,2,0,6.125
+SYN-0138,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Male,35-44,2,338.0,295000.0,305000.0,96.5,50-60,2,1,
+SYN-0139,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,94.0,295000.0,315000.0,94.984,>60,2,1,
+SYN-0140,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,<25,1,192.0,355000.0,425000.0,85.0,<36,2,0,7.625
+SYN-0141,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,82.0,245000.0,245000.0,99.446,36-43,2,0,6.375
+SYN-0142,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,3,87.0,295000.0,285000.0,100.0,44-49,2,0,4.95
+SYN-0143,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,45-54,2,105.0,425000.0,435000.0,96.5,50-60,2,0,6.125
+SYN-0144,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,90.0,305000.0,305000.0,96.5,36-43,2,0,4.5
+SYN-0145,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,45-54,2,175.0,435000.0,535000.0,87.76,44-49,2,0,6.375
+SYN-0146,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,74.0,235000.0,285000.0,80.0,36-43,2,0,6.125
+SYN-0147,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,160.0,405000.0,645000.0,60.32,44-49,2,0,7.625
+SYN-0148,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,45-54,1,102.0,245000.0,305000.0,80.0,44-49,2,0,5.25
+SYN-0149,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,295000.0,315000.0,95.0,>60,2,1,
+SYN-0150,TRUE,American Indian or Alaska Native,Joint,Female,35-44,1,236.0,565000.0,645000.0,85.0,36-43,2,1,
+SYN-0151,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,40.0,135000.0,215000.0,70.0,44-49,2,0,5.75
+SYN-0152,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,45-54,2,108.0,355000.0,365000.0,96.5,50-60,2,0,6.0
+SYN-0153,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,65-74,1,69.0,205000.0,235000.0,85.106,36-43,2,1,
+SYN-0154,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,55.0,225000.0,225000.0,96.5,50-60,2,0,6.99
+SYN-0155,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,154.0,325000.0,335000.0,96.5,<36,2,0,7.125
+SYN-0156,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,3,63.0,295000.0,285000.0,100.0,44-49,2,0,5.75
+SYN-0157,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,45-54,1,261.0,325000.0,615000.0,52.991,<36,2,0,5.875
+SYN-0158,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,110.0,405000.0,515000.0,80.0,44-49,2,0,6.999
+SYN-0159,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Male,45-54,2,157.0,435000.0,445000.0,96.5,36-43,2,0,6.75
+SYN-0160,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,82.0,175000.0,195000.0,80.0,50-60,2,0,7.25
+SYN-0161,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,2,79.0,265000.0,275000.0,96.5,50-60,2,0,4.99
+SYN-0162,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,40.0,265000.0,285000.0,95.0,>60,2,1,
+SYN-0163,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,1,110.0,295000.0,315000.0,94.0,44-49,2,0,6.375
+SYN-0164,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,65-74,2,195.0,245000.0,,,<36,2,0,6.25
+SYN-0165,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,2,356.0,435000.0,425000.0,123.085,36-43,2,1,
+SYN-0166,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,155.0,385000.0,415000.0,95.0,<36,2,0,6.375
+SYN-0167,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,<25,1,197.0,475000.0,565000.0,83.036,<36,2,0,5.49
+SYN-0168,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Male,25-34,2,86.0,325000.0,325000.0,96.495,36-43,2,0,5.0
+SYN-0169,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,94.0,275000.0,335000.0,80.0,44-49,2,0,7.125
+SYN-0170,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,45-54,3,139.0,365000.0,355000.0,100.0,44-49,2,0,7.5
+SYN-0171,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,75.0,275000.0,285000.0,98.46,50-60,2,0,6.625
+SYN-0172,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,161.0,545000.0,685000.0,80.0,44-49,2,0,6.99
+SYN-0173,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,3,107.0,325000.0,315000.0,100.0,44-49,2,0,4.25
+SYN-0174,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,<25,2,,165000.0,185000.0,,missing,2,1,
+SYN-0175,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,45-54,1,38.0,155000.0,175000.0,,44-49,2,0,4.99
+SYN-0176,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,90.0,355000.0,365000.0,96.5,50-60,2,0,5.75
+SYN-0177,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,82.0,265000.0,265000.0,96.5,36-43,2,0,5.625
+SYN-0178,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,2,58.0,185000.0,195000.0,96.5,50-60,2,1,
+SYN-0179,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,78.0,265000.0,275000.0,96.5,36-43,2,0,4.25
+SYN-0180,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,94.0,405000.0,535000.0,76.181,>60,1,1,
+SYN-0181,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,225000.0,225000.0,96.868,36-43,2,0,6.75
+SYN-0182,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,69.0,265000.0,265000.0,96.5,50-60,2,0,4.99
+SYN-0183,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,3,65.0,245000.0,255000.0,,36-43,2,0,5.625
+SYN-0184,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,55-64,1,180.0,235000.0,315000.0,74.0,36-43,2,0,5.5
+SYN-0185,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,1,178.0,585000.0,735000.0,80.0,44-49,2,0,5.25
+SYN-0186,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,2,82.0,265000.0,275000.0,96.5,44-49,2,0,4.25
+SYN-0187,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,2,100.0,325000.0,335000.0,96.5,44-49,2,0,5.75
+SYN-0188,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,1,173.0,435000.0,485000.0,88.985,<36,2,0,4.99
+SYN-0189,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,45-54,1,85.0,295000.0,315000.0,95.0,44-49,2,0,5.25
+SYN-0190,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,<25,1,64.0,275000.0,355000.0,77.622,44-49,2,0,4.5
+SYN-0191,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,99.0,295000.0,305000.0,100.43,44-49,2,0,8.0
+SYN-0192,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,79.0,265000.0,275000.0,96.5,36-43,2,0,4.75
+SYN-0193,TRUE,American Indian or Alaska Native,Joint,Female,35-44,2,111.0,375000.0,385000.0,96.5,44-49,2,0,6.75
+SYN-0194,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,70.0,245000.0,255000.0,96.5,44-49,2,0,7.25
+SYN-0195,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,94.0,295000.0,335000.0,90.0,36-43,2,0,4.99
+SYN-0196,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,25-34,2,114.0,355000.0,355000.0,96.5,50-60,2,0,7.055
+SYN-0197,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,154.0,345000.0,345000.0,96.5,36-43,2,0,7.249
+SYN-0198,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,120.0,315000.0,315000.0,97.0,<36,2,0,7.0
+SYN-0199,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,65.0,225000.0,265000.0,80.0,44-49,2,0,6.499
+SYN-0200,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,128.0,255000.0,285000.0,89.971,36-43,2,0,6.625
+SYN-0201,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,85.0,275000.0,285000.0,98.46,36-43,2,1,
+SYN-0202,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,66.0,245000.0,265000.0,95.0,44-49,2,0,5.5
+SYN-0203,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,2,140.0,335000.0,345000.0,96.5,36-43,2,0,4.99
+SYN-0204,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,40.0,265000.0,295000.0,87.831,>60,2,1,
+SYN-0205,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,98.0,225000.0,225000.0,100.0,36-43,2,1,
+SYN-0206,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,2,139.0,355000.0,365000.0,96.5,<36,2,0,6.125
+SYN-0207,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,<25,3,45.0,345000.0,335000.0,94.253,50-60,2,0,4.75
+SYN-0208,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,82.0,265000.0,265000.0,96.5,36-43,2,0,5.625
+SYN-0209,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Male,45-54,2,95.0,355000.0,365000.0,96.5,44-49,1,0,7.625
+SYN-0210,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,186.0,445000.0,465000.0,90.0,36-43,2,0,6.875
+SYN-0211,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,3,112.0,355000.0,365000.0,100.0,44-49,2,0,5.5
+SYN-0212,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,168.0,355000.0,435000.0,82.68,<36,2,0,5.375
+SYN-0213,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,69.0,295000.0,345000.0,74.379,50-60,2,0,4.99
+SYN-0214,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,45-54,3,185.0,455000.0,455000.0,100.0,<36,2,0,6.39
+SYN-0215,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,120.0,315000.0,345000.0,90.0,<36,2,0,4.99
+SYN-0216,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,45-54,1,261.0,325000.0,1085000.0,31.553,44-49,2,0,4.25
+SYN-0217,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,2,175.0,345000.0,355000.0,96.5,36-43,2,0,7.75
+SYN-0218,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,<25,1,208.0,405000.0,525000.0,75.48,36-43,2,0,5.79
+SYN-0219,TRUE,American Indian or Alaska Native,Joint,Male,35-44,2,95.0,265000.0,265000.0,96.5,36-43,2,0,4.99
+SYN-0220,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,107.0,215000.0,355000.0,60.0,<36,2,0,4.75
+SYN-0221,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,92.0,335000.0,335000.0,96.5,36-43,2,0,5.0
+SYN-0222,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,1,751.0,225000.0,325000.0,68.848,<36,2,0,5.875
+SYN-0223,TRUE,American Indian or Alaska Native,Joint,Joint,25-34,2,186.0,635000.0,705000.0,66.533,36-43,2,0,6.625
+SYN-0224,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,2,113.0,385000.0,395000.0,96.5,50-60,2,0,5.25
+SYN-0225,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,154.0,325000.0,335000.0,96.5,36-43,2,0,7.25
+SYN-0226,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Female,25-34,3,72.0,245000.0,255000.0,100.0,50-60,2,0,5.25
+SYN-0227,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,110.0,415000.0,715000.0,60.0,44-49,2,0,6.625
+SYN-0228,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,3,78.0,345000.0,335000.0,100.0,44-49,2,0,4.75
+SYN-0229,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,65.0,255000.0,285000.0,89.007,44-49,2,0,6.5
+SYN-0230,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,45-54,2,90.0,255000.0,265000.0,96.5,44-49,2,0,6.0
+SYN-0231,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,79.0,265000.0,275000.0,96.5,36-43,2,0,4.99
+SYN-0232,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,3,62.0,295000.0,395000.0,90.0,50-60,2,0,6.25
+SYN-0233,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,25-34,2,80.0,245000.0,245000.0,96.5,44-49,2,0,5.75
+SYN-0234,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,3,112.0,295000.0,285000.0,100.0,44-49,2,0,4.25
+SYN-0235,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Male,35-44,2,338.0,305000.0,,50.0,36-43,2,0,4.5
+SYN-0236,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,45-54,2,151.0,465000.0,505000.0,94.0,50-60,1,0,6.75
+SYN-0237,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,2,246.0,455000.0,475000.0,123.085,44-49,2,1,
+SYN-0238,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,25-34,3,98.0,345000.0,345000.0,100.0,44-49,2,0,4.75
+SYN-0239,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,2,139.0,265000.0,265000.0,96.5,<36,2,0,6.625
+SYN-0240,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,3,93.0,405000.0,385000.0,100.0,>60,2,1,
+SYN-0241,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,40.0,315000.0,365000.0,86.111,>60,2,1,
+SYN-0242,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Male,35-44,2,338.0,295000.0,315000.0,96.5,<36,2,0,6.75
+SYN-0243,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,2,124.0,315000.0,325000.0,96.5,44-49,2,0,4.99
+SYN-0244,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,92.0,255000.0,275000.0,95.0,44-49,2,0,7.497
+SYN-0245,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,65-74,1,69.0,235000.0,235000.0,100.0,36-43,2,1,
+SYN-0246,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,125.0,295000.0,305000.0,96.5,36-43,2,0,7.125
+SYN-0247,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,2,75.0,275000.0,275000.0,96.5,36-43,2,0,5.125
+SYN-0248,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,395000.0,495000.0,79.592,>60,2,1,
+SYN-0249,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,1,91.0,335000.0,405000.0,84.0,36-43,2,0,6.5
+SYN-0250,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,85.0,365000.0,375000.0,96.5,50-60,2,0,5.5
+SYN-0251,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,2,66.0,285000.0,285000.0,96.5,44-49,2,0,6.125
+SYN-0252,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Male,45-54,2,140.0,435000.0,445000.0,96.5,36-43,2,0,6.125
+SYN-0253,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Joint,55-64,3,190.0,415000.0,425000.0,87.152,44-49,2,0,6.625
+SYN-0254,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Sex Not Available,55-64,3,92.0,355000.0,355000.0,100.0,36-43,2,0,6.5
+SYN-0255,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,55-64,2,82.0,325000.0,325000.0,96.5,50-60,1,0,5.25
+SYN-0256,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,3,137.0,235000.0,215000.0,100.0,<36,2,0,6.75
+SYN-0257,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,40.0,415000.0,535000.0,80.0,>60,2,1,
+SYN-0258,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,74.0,315000.0,325000.0,96.5,50-60,2,0,4.99
+SYN-0259,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,225000.0,205000.0,95.0,36-43,2,1,
+SYN-0260,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,176.0,685000.0,765000.0,90.0,>60,2,1,
+SYN-0261,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,78.0,175000.0,205000.0,80.0,<36,2,0,6.25
+SYN-0262,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,92.0,255000.0,255000.0,100.0,44-49,2,0,7.874
+SYN-0263,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,104.0,255000.0,335000.0,72.78,<36,2,0,5.75
+SYN-0264,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,2,113.0,365000.0,365000.0,96.485,<36,2,0,7.125
+SYN-0265,TRUE,American Indian or Alaska Native,Joint,Joint,25-34,1,118.0,325000.0,345000.0,95.0,36-43,2,0,6.5
+SYN-0266,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,65-74,3,107.0,355000.0,345000.0,100.0,44-49,2,1,
+SYN-0267,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,35-44,1,98.0,225000.0,275000.0,80.0,36-43,2,0,5.85
+SYN-0268,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,199.0,385000.0,405000.0,95.0,44-49,2,0,6.99
+SYN-0269,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Sex Not Available,25-34,1,108.0,675000.0,655000.0,100.0,36-43,2,0,6.875
+SYN-0270,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,78.0,245000.0,245000.0,96.5,>60,1,1,
+SYN-0271,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,<25,1,57.0,175000.0,515000.0,36.17,50-60,2,1,
+SYN-0272,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,1,441.0,965000.0,995000.0,113.472,36-43,2,1,
+SYN-0273,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,<25,2,133.0,335000.0,345000.0,95.0,44-49,2,0,5.5
+SYN-0274,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Joint,55-64,3,150.0,335000.0,325000.0,100.0,36-43,2,0,5.89
+SYN-0275,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,69.0,275000.0,275000.0,96.5,50-60,2,0,5.5
+SYN-0276,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,25-34,3,96.0,345000.0,345000.0,100.0,44-49,2,0,6.25
+SYN-0277,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,85.0,275000.0,285000.0,96.5,44-49,2,0,4.25
+SYN-0278,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,90.0,375000.0,385000.0,96.5,50-60,2,0,5.25
+SYN-0279,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,161.0,375000.0,585000.0,64.09,<36,2,0,6.125
+SYN-0280,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,160.0,385000.0,635000.0,52.904,44-49,2,0,6.875
+SYN-0281,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,98.0,295000.0,305000.0,95.0,36-43,2,0,4.99
+SYN-0282,TRUE,American Indian or Alaska Native,Joint,Joint,35-44,1,273.0,605000.0,975000.0,55.0,36-43,2,0,5.998
+SYN-0283,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,65.0,225000.0,245000.0,95.0,44-49,2,0,6.875
+SYN-0284,TRUE,American Indian or Alaska Native,Ethnicity Not Available,Male,45-54,1,138.0,135000.0,515000.0,24.97,<36,2,0,5.75
+SYN-0285,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,2,112.0,435000.0,445000.0,96.5,50-60,2,0,7.125
+SYN-0286,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,<25,1,98.0,335000.0,335000.0,102.543,44-49,2,1,
+SYN-0287,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,161.0,535000.0,665000.0,80.0,50-60,2,1,
+SYN-0288,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,45-54,1,107.0,235000.0,245000.0,95.0,44-49,2,0,6.99
+SYN-0289,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,2,60.0,275000.0,275000.0,96.5,50-60,2,0,4.25
+SYN-0290,TRUE,American Indian or Alaska Native,Hispanic or Latino,Female,35-44,1,199.0,505000.0,655000.0,75.0,50-60,2,0,6.927
+SYN-0291,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,,315000.0,315000.0,97.0,36-43,2,0,5.25
+SYN-0292,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,120.0,515000.0,585000.0,90.0,44-49,2,0,5.5
+SYN-0293,TRUE,American Indian or Alaska Native,Hispanic or Latino,Joint,45-54,1,96.0,375000.0,535000.0,71.154,44-49,2,0,5.875
+SYN-0294,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,2,154.0,355000.0,355000.0,96.5,36-43,2,0,6.375
+SYN-0295,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,<25,3,114.0,405000.0,405000.0,100.0,44-49,2,0,5.25
+SYN-0296,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,35-44,1,120.0,315000.0,355000.0,90.0,<36,2,0,7.0
+SYN-0297,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,1,96.0,325000.0,435000.0,76.331,44-49,2,0,5.999
+SYN-0298,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,<25,2,86.0,275000.0,285000.0,101.409,36-43,2,0,7.875
+SYN-0299,TRUE,American Indian or Alaska Native,Not Hispanic or Latino,Female,25-34,1,65.0,155000.0,275000.0,55.39,44-49,2,0,6.375
+SYN-0300,TRUE,American Indian or Alaska Native,Hispanic or Latino,Male,25-34,3,118.0,295000.0,305000.0,100.0,<36,2,0,5.5
+SYN-0301,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,191.0,395000.0,425000.0,95.0,>60,2,1,
+SYN-0302,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,45-54,2,95.0,375000.0,385000.0,96.5,50-60,2,0,6.75
+SYN-0303,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,306.0,455000.0,585000.0,80.0,<36,2,1,
+SYN-0304,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,86.0,275000.0,275000.0,96.5,50-60,2,0,4.99
+SYN-0305,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,2,67.0,275000.0,285000.0,96.5,50-60,2,0,4.75
+SYN-0306,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,176.0,525000.0,585000.0,88.36,36-43,2,0,4.99
+SYN-0307,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,1,168.0,325000.0,355000.0,90.0,<36,2,0,6.898
+SYN-0308,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,55-64,3,190.0,435000.0,475000.0,100.0,36-43,2,1,
+SYN-0309,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,303.0,425000.0,475000.0,89.999,<36,2,1,
+SYN-0310,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,55-64,1,97.0,265000.0,295000.0,90.0,44-49,2,0,6.625
+SYN-0311,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,229.0,385000.0,525000.0,72.0,36-43,2,0,5.375
+SYN-0312,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,45-54,3,185.0,465000.0,485000.0,92.83,44-49,2,0,6.75
+SYN-0313,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,2,70.0,325000.0,325000.0,96.5,50-60,2,1,
+SYN-0314,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,55-64,1,301.0,285000.0,325000.0,90.0,<36,2,0,8.125
+SYN-0315,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,2,90.0,275000.0,285000.0,96.5,50-60,2,0,4.99
+SYN-0316,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,76.0,295000.0,295000.0,96.5,50-60,2,0,4.99
+SYN-0317,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,96.0,325000.0,365000.0,89.041,>60,2,1,
+SYN-0318,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,297.0,415000.0,525000.0,80.0,<36,2,0,6.125
+SYN-0319,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,35-44,1,214.0,385000.0,525000.0,70.0,44-49,2,1,
+SYN-0320,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,74.0,235000.0,285000.0,85.0,44-49,2,0,6.999
+SYN-0321,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,3,120.0,255000.0,,,<36,2,1,
+SYN-0322,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,3,229.0,675000.0,675000.0,95.0,44-49,2,0,6.75
+SYN-0323,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,55-64,3,107.0,345000.0,345000.0,100.0,50-60,2,0,5.25
+SYN-0324,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,78.0,365000.0,405000.0,90.0,44-49,1,0,5.375
+SYN-0325,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,1,172.0,485000.0,615000.0,80.0,44-49,2,0,6.99
+SYN-0326,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Female,55-64,1,245.0,345000.0,1085000.0,42.0,<36,2,0,6.375
+SYN-0327,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,226.0,505000.0,635000.0,76.0,36-43,2,0,7.499
+SYN-0328,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,80.0,285000.0,295000.0,96.5,50-60,1,0,5.75
+SYN-0329,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,2,138.0,415000.0,405000.0,96.5,44-49,2,0,5.199
+SYN-0330,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Male,35-44,1,141.0,285000.0,285000.0,97.0,<36,2,0,6.5
+SYN-0331,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,92.0,255000.0,275000.0,95.0,44-49,2,0,5.5
+SYN-0332,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,52.0,165000.0,455000.0,,36-43,2,0,7.25
+SYN-0333,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,74.0,315000.0,335000.0,93.977,44-49,2,0,5.875
+SYN-0334,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,2,83.0,245000.0,245000.0,96.5,44-49,2,0,5.49
+SYN-0335,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,3,156.0,525000.0,535000.0,90.0,36-43,2,1,
+SYN-0336,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,80.0,285000.0,305000.0,92.232,36-43,2,0,7.625
+SYN-0337,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,270.0,365000.0,385000.0,95.0,44-49,2,0,6.625
+SYN-0338,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,3,120.0,375000.0,375000.0,100.0,36-43,2,1,
+SYN-0339,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,114.0,465000.0,485000.0,95.0,44-49,2,0,6.421
+SYN-0340,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,258.0,405000.0,515000.0,80.0,44-49,2,0,6.75
+SYN-0341,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,116.0,305000.0,325000.0,95.0,<36,2,0,5.5
+SYN-0342,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,116.0,295000.0,545000.0,56.685,<36,2,0,6.5
+SYN-0343,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,65-74,2,105.0,405000.0,395000.0,96.5,50-60,2,0,6.0
+SYN-0344,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,1,94.0,5000.0,445000.0,100.0,50-60,1,0,7.874
+SYN-0345,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,209.0,295000.0,625000.0,50.0,<36,2,0,6.874
+SYN-0346,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,65-74,1,66.0,165000.0,315000.0,52.68,36-43,2,0,7.25
+SYN-0347,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,1,112.0,365000.0,375000.0,95.0,36-43,2,0,5.75
+SYN-0348,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,25-34,2,32.0,215000.0,235000.0,93.55,>60,2,1,
+SYN-0349,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,1,138.0,355000.0,395000.0,90.0,36-43,2,0,6.125
+SYN-0350,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,167.0,405000.0,585000.0,70.0,44-49,2,1,
+SYN-0351,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,76.0,285000.0,295000.0,96.5,50-60,2,0,4.25
+SYN-0352,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,2,54.0,245000.0,245000.0,96.5,36-43,2,0,6.0
+SYN-0353,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,55-64,3,99.0,365000.0,355000.0,100.0,50-60,2,0,6.0
+SYN-0354,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,>74,1,232.0,465000.0,585000.0,80.0,36-43,2,0,7.49
+SYN-0355,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,3,102.0,545000.0,555000.0,100.0,>60,2,1,
+SYN-0356,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,160.0,315000.0,385000.0,80.0,36-43,2,0,7.5
+SYN-0357,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,441.0,995000.0,1325000.0,80.0,<36,2,1,
+SYN-0358,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,65-74,1,189.0,335000.0,435000.0,75.0,<36,2,0,7.25
+SYN-0359,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,>74,1,112.0,295000.0,335000.0,86.313,44-49,2,0,6.5
+SYN-0360,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,1,65.0,155000.0,315000.0,51.22,36-43,2,0,5.25
+SYN-0361,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,35-44,1,199.0,375000.0,405000.0,92.5,44-49,2,0,6.99
+SYN-0362,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,1,100.0,355000.0,445000.0,80.0,36-43,2,0,5.75
+SYN-0363,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,1,136.0,375000.0,465000.0,80.0,36-43,2,0,6.375
+SYN-0364,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,2,122.0,335000.0,335000.0,96.5,50-60,2,1,
+SYN-0365,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,2,54.0,225000.0,235000.0,92.017,50-60,2,0,5.5
+SYN-0366,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,245.0,445000.0,465000.0,95.0,<36,2,1,
+SYN-0367,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,3,261.0,565000.0,675000.0,100.0,44-49,2,0,5.625
+SYN-0368,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,214.0,385000.0,495000.0,80.0,36-43,2,1,
+SYN-0369,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,115.0,375000.0,395000.0,97.9,36-43,2,0,6.25
+SYN-0370,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,172.0,455000.0,575000.0,80.0,36-43,2,0,7.25
+SYN-0371,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,45-54,3,86.0,235000.0,235000.0,100.0,36-43,2,0,5.5
+SYN-0372,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,123.0,355000.0,355000.0,96.5,36-43,2,0,4.99
+SYN-0373,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,1,95.0,325000.0,335000.0,97.0,36-43,2,0,6.875
+SYN-0374,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,167.0,405000.0,515000.0,77.071,36-43,2,0,6.125
+SYN-0375,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,102.0,325000.0,345000.0,96.5,50-60,2,0,6.75
+SYN-0376,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,214.0,595000.0,995000.0,60.0,36-43,2,1,
+SYN-0377,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,129.0,395000.0,405000.0,96.5,50-60,2,0,7.0
+SYN-0378,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,273.0,385000.0,415000.0,96.5,>60,2,1,
+SYN-0379,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,116.0,455000.0,495000.0,95.0,44-49,2,1,
+SYN-0380,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,25-34,2,120.0,355000.0,355000.0,96.5,50-60,2,0,5.25
+SYN-0381,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,3,90.0,275000.0,315000.0,90.0,36-43,2,0,4.75
+SYN-0382,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,25-34,2,97.0,235000.0,235000.0,96.5,44-49,2,0,6.99
+SYN-0383,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,35-44,3,99.0,415000.0,405000.0,100.0,36-43,2,0,5.99
+SYN-0384,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,110.0,215000.0,495000.0,44.51,50-60,2,0,7.375
+SYN-0385,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,86.0,335000.0,345000.0,96.5,36-43,1,0,6.75
+SYN-0386,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,2,109.0,445000.0,495000.0,90.0,50-60,2,0,5.625
+SYN-0387,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,35-44,1,85.0,345000.0,385000.0,90.0,44-49,2,0,7.875
+SYN-0388,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,167.0,345000.0,375000.0,90.0,36-43,2,1,
+SYN-0389,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,142.0,415000.0,415000.0,96.5,>60,2,1,
+SYN-0390,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,105.0,435000.0,435000.0,96.5,36-43,2,0,4.875
+SYN-0391,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,74.0,275000.0,285000.0,96.5,50-60,2,0,5.5
+SYN-0392,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,3,120.0,315000.0,325000.0,66.971,<36,2,0,4.25
+SYN-0393,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,<25,1,149.0,245000.0,355000.0,70.0,<36,2,0,4.25
+SYN-0394,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,90.0,325000.0,335000.0,95.0,36-43,2,0,5.99
+SYN-0395,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,751.0,595000.0,725000.0,80.0,<36,2,1,
+SYN-0396,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,79.0,365000.0,375000.0,96.5,50-60,1,0,6.875
+SYN-0397,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,87.0,295000.0,305000.0,96.5,50-60,2,0,6.25
+SYN-0398,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,85.0,375000.0,465000.0,80.0,44-49,1,1,
+SYN-0399,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,62.0,325000.0,335000.0,96.5,>60,2,1,
+SYN-0400,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,92.0,255000.0,335000.0,80.0,<36,2,0,5.5
+SYN-0401,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,1,107.0,255000.0,425000.0,60.028,44-49,2,0,5.25
+SYN-0402,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,264.0,305000.0,685000.0,41.0,<36,2,0,7.125
+SYN-0403,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,35-44,3,98.0,355000.0,345000.0,100.0,36-43,2,0,6.75
+SYN-0404,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,65-74,1,52.0,205000.0,235000.0,85.106,44-49,2,0,7.0
+SYN-0405,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,96.0,385000.0,385000.0,96.5,44-49,2,1,
+SYN-0406,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,73.0,285000.0,405000.0,66.102,44-49,2,0,7.0
+SYN-0407,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,111.0,465000.0,485000.0,94.0,44-49,2,0,6.421
+SYN-0408,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,137.0,405000.0,515000.0,80.0,36-43,2,1,
+SYN-0409,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,120.0,355000.0,365000.0,96.5,44-49,2,0,5.25
+SYN-0410,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,182.0,455000.0,585000.0,80.0,36-43,2,0,7.25
+SYN-0411,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,1,160.0,335000.0,375000.0,90.0,<36,2,0,7.875
+SYN-0412,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,108.0,305000.0,305000.0,96.5,50-60,2,0,6.375
+SYN-0413,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,35-44,2,83.0,365000.0,375000.0,95.0,50-60,2,0,4.75
+SYN-0414,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,1,13.0,345000.0,355000.0,97.0,<36,2,1,
+SYN-0415,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,2,83.0,325000.0,335000.0,96.5,36-43,2,0,4.99
+SYN-0416,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,2,83.0,245000.0,245000.0,96.5,44-49,2,0,5.125
+SYN-0417,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,3,129.0,455000.0,445000.0,100.0,50-60,2,0,7.125
+SYN-0418,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,2,83.0,325000.0,325000.0,96.5,50-60,2,1,
+SYN-0419,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Male,35-44,1,116.0,245000.0,395000.0,60.0,<36,2,0,7.375
+SYN-0420,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,45-54,2,82.0,245000.0,245000.0,96.5,50-60,2,1,
+SYN-0421,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,2,186.0,635000.0,745000.0,61.303,>60,2,1,
+SYN-0422,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,158.0,525000.0,655000.0,80.0,36-43,2,1,
+SYN-0423,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,230.0,345000.0,455000.0,75.0,<36,2,0,6.0
+SYN-0424,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,25-34,2,132.0,335000.0,345000.0,96.5,44-49,2,0,6.25
+SYN-0425,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,2,85.0,265000.0,265000.0,96.5,36-43,2,0,4.99
+SYN-0426,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,83.0,255000.0,375000.0,67.524,36-43,2,0,5.5
+SYN-0427,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,2,83.0,245000.0,245000.0,96.5,44-49,2,0,5.49
+SYN-0428,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,55-64,1,64.0,155000.0,185000.0,91.892,36-43,2,0,7.49
+SYN-0429,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,130.0,375000.0,375000.0,96.5,36-43,2,0,5.5
+SYN-0430,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,2,142.0,415000.0,415000.0,96.5,50-60,2,0,6.572
+SYN-0431,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,3,261.0,595000.0,595000.0,100.0,44-49,2,1,
+SYN-0432,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,230.0,605000.0,765000.0,75.0,36-43,2,0,6.625
+SYN-0433,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,1,71.0,155000.0,265000.0,60.0,44-49,2,0,6.0
+SYN-0434,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,1,96.0,445000.0,635000.0,69.84,>60,1,1,
+SYN-0435,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,116.0,295000.0,305000.0,97.0,36-43,2,0,5.75
+SYN-0436,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,1,605.0,635000.0,725000.0,85.0,<36,2,0,5.99
+SYN-0437,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,45-54,1,48.0,205000.0,445000.0,43.311,>60,2,1,
+SYN-0438,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,2,121.0,485000.0,495000.0,95.0,50-60,2,0,5.5
+SYN-0439,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,35-44,1,102.0,345000.0,635000.0,52.756,44-49,1,0,7.5
+SYN-0440,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,35-44,1,118.0,425000.0,455000.0,93.39,36-43,2,0,6.875
+SYN-0441,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,35-44,1,94.0,275000.0,435000.0,63.768,44-49,2,0,5.375
+SYN-0442,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,55-64,1,135.0,265000.0,355000.0,73.52,36-43,2,0,6.0
+SYN-0443,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,120.0,355000.0,435000.0,78.054,50-60,2,0,7.125
+SYN-0444,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,2,104.0,285000.0,285000.0,96.5,36-43,2,0,7.25
+SYN-0445,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,3,250.0,525000.0,545000.0,90.0,<36,2,0,6.625
+SYN-0446,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,94.0,335000.0,655000.0,53.156,44-49,2,0,6.624
+SYN-0447,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,35-44,1,99.0,355000.0,375000.0,95.0,44-49,2,1,
+SYN-0448,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,65-74,1,108.0,345000.0,355000.0,97.0,36-43,2,0,5.25
+SYN-0449,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,25-34,1,89.0,295000.0,315000.0,95.0,<36,2,0,5.875
+SYN-0450,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,55-64,1,140.0,635000.0,665000.0,94.576,44-49,2,0,5.999
+SYN-0451,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,3,99.0,475000.0,455000.0,95.506,50-60,2,0,5.5
+SYN-0452,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,96.0,255000.0,255000.0,100.0,44-49,2,0,9.375
+SYN-0453,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,2,54.0,225000.0,285000.0,76.522,50-60,2,0,5.75
+SYN-0454,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,214.0,365000.0,495000.0,75.781,44-49,2,0,6.625
+SYN-0455,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,147.0,415000.0,425000.0,100.0,50-60,2,0,8.25
+SYN-0456,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,2,67.0,235000.0,245000.0,96.5,36-43,2,0,5.625
+SYN-0457,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,3,98.0,365000.0,375000.0,,44-49,2,0,6.625
+SYN-0458,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,55-64,1,64.0,315000.0,335000.0,95.0,44-49,2,1,
+SYN-0459,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,357.0,495000.0,635000.0,76.0,<36,2,1,
+SYN-0460,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,132.0,275000.0,325000.0,86.111,<36,2,0,5.75
+SYN-0461,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,1,172.0,295000.0,335000.0,90.0,<36,2,0,7.25
+SYN-0462,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,167.0,405000.0,435000.0,95.0,<36,2,0,4.99
+SYN-0463,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,65-74,1,86.0,325000.0,465000.0,67.312,44-49,2,0,6.625
+SYN-0464,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,35-44,1,161.0,685000.0,845000.0,87.42,36-43,2,0,6.25
+SYN-0465,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Female,45-54,2,87.0,315000.0,315000.0,96.5,36-43,2,0,6.75
+SYN-0466,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,55-64,1,97.0,325000.0,355000.0,90.0,36-43,2,0,4.99
+SYN-0467,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,112.0,265000.0,265000.0,100.427,36-43,2,0,7.125
+SYN-0468,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,1,64.0,265000.0,325000.0,80.0,44-49,2,0,6.125
+SYN-0469,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,77.0,285000.0,335000.0,85.0,36-43,2,0,5.5
+SYN-0470,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,104.0,285000.0,355000.0,80.0,36-43,2,0,9.999
+SYN-0471,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,1,250.0,565000.0,835000.0,62.353,36-43,2,0,7.75
+SYN-0472,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,1,72.0,305000.0,385000.0,78.456,44-49,2,0,6.49
+SYN-0473,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,132.0,205000.0,335000.0,60.154,44-49,2,0,5.5
+SYN-0474,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,75.0,265000.0,305000.0,86.667,36-43,2,0,8.125
+SYN-0475,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,261.0,395000.0,435000.0,89.825,<36,2,0,6.875
+SYN-0476,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,246.0,555000.0,885000.0,63.277,44-49,2,0,5.875
+SYN-0477,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,209.0,435000.0,585000.0,75.0,36-43,2,0,6.25
+SYN-0478,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,52.0,165000.0,265000.0,62.615,44-49,2,0,6.5
+SYN-0479,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,65-74,3,161.0,495000.0,505000.0,78.387,50-60,2,0,5.75
+SYN-0480,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,111.0,465000.0,585000.0,80.0,44-49,2,0,6.99
+SYN-0481,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,1,74.0,275000.0,325000.0,84.448,<36,2,0,4.75
+SYN-0482,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,<25,1,71.0,155000.0,265000.0,59.71,<36,2,0,6.0
+SYN-0483,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,104.0,375000.0,475000.0,80.0,44-49,2,0,7.125
+SYN-0484,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,123.0,515000.0,545000.0,88.23,>60,2,1,
+SYN-0485,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,3,190.0,415000.0,455000.0,87.152,<36,1,1,
+SYN-0486,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,65-74,1,79.0,255000.0,355000.0,70.0,44-49,2,0,7.75
+SYN-0487,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,214.0,365000.0,665000.0,52.934,<36,2,1,
+SYN-0488,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,35-44,1,199.0,355000.0,405000.0,90.0,44-49,2,0,6.25
+SYN-0489,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,1,166.0,345000.0,365000.0,95.0,<36,2,0,7.875
+SYN-0490,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,113.0,415000.0,435000.0,96.5,50-60,2,0,5.75
+SYN-0491,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,230.0,685000.0,755000.0,95.0,<36,2,0,5.99
+SYN-0492,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,35-44,2,87.0,295000.0,305000.0,96.5,50-60,2,0,7.125
+SYN-0493,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,45-54,2,58.0,225000.0,225000.0,101.41,44-49,1,0,7.5
+SYN-0494,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,150.0,275000.0,355000.0,77.622,<36,2,0,6.5
+SYN-0495,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,1,118.0,235000.0,355000.0,65.0,<36,2,0,5.875
+SYN-0496,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,1,105.0,275000.0,345000.0,80.0,<36,2,0,7.375
+SYN-0497,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Female,65-74,2,87.0,365000.0,375000.0,94.25,50-60,2,0,6.5
+SYN-0498,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,1,185.0,245000.0,605000.0,40.68,<36,2,0,6.886
+SYN-0499,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,55-64,1,130.0,365000.0,465000.0,80.0,44-49,2,0,6.49
+SYN-0500,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,113.0,365000.0,375000.0,96.5,44-49,2,1,
+SYN-0501,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,55-64,1,97.0,265000.0,355000.0,75.0,36-43,2,0,6.0
+SYN-0502,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,139.0,245000.0,355000.0,69.187,<36,2,0,6.875
+SYN-0503,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,2,100.0,235000.0,235000.0,96.341,36-43,1,0,6.25
+SYN-0504,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,182.0,435000.0,545000.0,80.0,44-49,2,1,
+SYN-0505,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,136.0,325000.0,435000.0,75.0,44-49,2,0,8.0
+SYN-0506,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,367.0,805000.0,1305000.0,73.077,44-49,2,1,
+SYN-0507,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,92.0,295000.0,325000.0,90.0,36-43,2,0,6.49
+SYN-0508,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,468.0,725000.0,855000.0,85.435,<36,2,0,6.99
+SYN-0509,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,3,108.0,435000.0,435000.0,100.0,50-60,2,0,6.99
+SYN-0510,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,191.0,495000.0,585000.0,81.633,44-49,2,1,
+SYN-0511,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,25-34,2,139.0,435000.0,455000.0,96.5,36-43,2,0,6.375
+SYN-0512,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,3,134.0,365000.0,405000.0,100.0,50-60,2,0,5.75
+SYN-0513,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,35-44,1,118.0,455000.0,515000.0,89.0,44-49,2,0,6.875
+SYN-0514,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,2,100.0,195000.0,215000.0,85.71,>60,2,1,
+SYN-0515,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,97.0,295000.0,365000.0,80.0,44-49,2,0,6.999
+SYN-0516,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,105.0,335000.0,335000.0,96.5,50-60,2,0,6.0
+SYN-0517,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,116.0,455000.0,495000.0,95.0,44-49,2,1,
+SYN-0518,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,163.0,495000.0,515000.0,95.0,36-43,2,1,
+SYN-0519,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,1,605.0,285000.0,295000.0,95.0,<36,2,0,4.75
+SYN-0520,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,3,229.0,635000.0,595000.0,99.153,44-49,2,0,5.49
+SYN-0521,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,1,107.0,475000.0,585000.0,80.0,44-49,2,0,6.375
+SYN-0522,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,113.0,435000.0,445000.0,96.5,50-60,2,0,7.125
+SYN-0523,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,,385000.0,575000.0,65.517,<36,2,0,5.875
+SYN-0524,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,115.0,345000.0,385000.0,89.93,36-43,2,0,6.49
+SYN-0525,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,262.0,495000.0,775000.0,56.25,44-49,2,0,6.125
+SYN-0526,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,45-54,3,112.0,415000.0,415000.0,100.0,36-43,2,1,
+SYN-0527,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,52.0,255000.0,245000.0,100.0,44-49,2,0,6.25
+SYN-0528,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,258.0,405000.0,515000.0,80.0,<36,2,0,6.25
+SYN-0529,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,214.0,385000.0,495000.0,79.55,44-49,2,0,6.49
+SYN-0530,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,1,205.0,525000.0,705000.0,75.0,44-49,2,0,6.499
+SYN-0531,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,1,120.0,195000.0,,,36-43,2,0,
+SYN-0532,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,2,217.0,485000.0,495000.0,92.555,<36,2,0,6.75
+SYN-0533,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Male,35-44,1,13.0,385000.0,555000.0,65.0,>60,2,1,
+SYN-0534,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,1,1800.0,475000.0,605000.0,75.0,<36,2,1,
+SYN-0535,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,100.0,385000.0,395000.0,96.5,50-60,2,0,5.5
+SYN-0536,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,1,172.0,455000.0,605000.0,75.0,36-43,2,0,6.99
+SYN-0537,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,3,134.0,335000.0,335000.0,99.64,36-43,2,0,5.875
+SYN-0538,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,25-34,2,356.0,485000.0,495000.0,95.0,44-49,2,0,6.625
+SYN-0539,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,167.0,465000.0,585000.0,80.0,50-60,2,0,6.5
+SYN-0540,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,1,180.0,395000.0,635000.0,63.08,44-49,2,0,6.0
+SYN-0541,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,2,99.0,295000.0,305000.0,100.43,44-49,2,0,7.125
+SYN-0542,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Male,55-64,1,202.0,285000.0,655000.0,44.48,<36,2,0,6.874
+SYN-0543,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,1,160.0,295000.0,375000.0,80.0,44-49,2,0,6.875
+SYN-0544,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,1,95.0,265000.0,305000.0,85.0,36-43,2,0,7.5
+SYN-0545,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,393.0,405000.0,855000.0,45.19,36-43,2,0,6.5
+SYN-0546,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,2,104.0,295000.0,305000.0,96.5,44-49,2,0,7.625
+SYN-0547,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,1,94.0,295000.0,375000.0,80.0,36-43,1,0,6.99
+SYN-0548,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,3,104.0,315000.0,325000.0,64.5,44-49,2,0,6.625
+SYN-0549,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,229.0,375000.0,665000.0,59.96,<36,2,1,
+SYN-0550,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,3,102.0,545000.0,575000.0,100.0,>60,2,0,6.85
+SYN-0551,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,93.0,365000.0,395000.0,90.0,36-43,1,0,7.125
+SYN-0552,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,25-34,2,82.0,255000.0,255000.0,95.0,50-60,2,0,5.875
+SYN-0553,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,92.0,325000.0,365000.0,90.0,36-43,1,0,7.125
+SYN-0554,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,174.0,515000.0,565000.0,94.444,36-43,2,1,
+SYN-0555,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,111.0,375000.0,385000.0,97.0,44-49,2,1,
+SYN-0556,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,65-74,1,87.0,265000.0,265000.0,100.0,36-43,2,0,5.25
+SYN-0557,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Male,35-44,2,65.0,255000.0,275000.0,96.5,50-60,2,0,4.99
+SYN-0558,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,192.0,335000.0,305000.0,95.0,44-49,2,0,5.875
+SYN-0559,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,172.0,545000.0,635000.0,89.98,44-49,2,1,
+SYN-0560,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,58.0,165000.0,345000.0,52.317,36-43,2,0,6.999
+SYN-0561,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,35-44,1,160.0,315000.0,305000.0,95.0,44-49,2,0,6.624
+SYN-0562,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,81.0,305000.0,305000.0,96.5,50-60,2,0,4.99
+SYN-0563,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Joint,25-34,1,95.0,295000.0,295000.0,97.0,44-49,2,0,5.99
+SYN-0564,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,137.0,445000.0,555000.0,80.0,44-49,2,1,
+SYN-0565,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,1,56.0,165000.0,305000.0,60.983,44-49,2,0,7.0
+SYN-0566,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,35-44,1,66.0,255000.0,325000.0,80.0,50-60,2,1,
+SYN-0567,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,65-74,3,161.0,725000.0,735000.0,100.0,44-49,2,0,5.625
+SYN-0568,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,102.0,405000.0,415000.0,96.5,36-43,2,0,6.2
+SYN-0569,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,65-74,1,70.0,175000.0,245000.0,,44-49,1,0,6.375
+SYN-0570,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,2,83.0,305000.0,315000.0,96.5,36-43,2,0,5.625
+SYN-0571,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,90.0,285000.0,365000.0,80.0,36-43,2,0,5.25
+SYN-0572,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,214.0,555000.0,605000.0,90.0,44-49,2,0,6.0
+SYN-0573,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,214.0,555000.0,615000.0,90.0,44-49,2,0,6.0
+SYN-0574,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,2,55.0,245000.0,245000.0,96.5,50-60,2,0,6.75
+SYN-0575,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,55-64,2,54.0,245000.0,255000.0,96.5,44-49,2,0,5.125
+SYN-0576,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,55-64,3,198.0,365000.0,365000.0,100.0,50-60,2,0,7.25
+SYN-0577,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,115.0,375000.0,375000.0,96.5,50-60,2,0,4.875
+SYN-0578,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,111.0,435000.0,565000.0,75.0,44-49,2,1,
+SYN-0579,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,172.0,495000.0,615000.0,80.0,36-43,2,1,
+SYN-0580,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Female,35-44,1,61.0,295000.0,405000.0,75.641,44-49,2,0,6.875
+SYN-0581,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,35-44,2,96.0,385000.0,375000.0,96.5,44-49,2,0,4.99
+SYN-0582,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,128.0,425000.0,455000.0,95.0,50-60,2,0,5.25
+SYN-0583,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,86.0,295000.0,295000.0,96.5,50-60,2,0,4.99
+SYN-0584,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,92.0,265000.0,275000.0,95.0,<36,2,0,4.99
+SYN-0585,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,111.0,375000.0,465000.0,80.0,44-49,2,1,
+SYN-0586,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,94.0,295000.0,375000.0,80.0,44-49,2,0,6.999
+SYN-0587,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,74.0,295000.0,305000.0,98.188,50-60,2,0,5.125
+SYN-0588,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,92.0,295000.0,325000.0,90.0,44-49,2,0,6.997
+SYN-0589,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,25-34,1,81.0,295000.0,325000.0,90.0,36-43,2,0,4.875
+SYN-0590,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Male,35-44,4,125.0,395000.0,395000.0,96.5,36-43,2,1,
+SYN-0591,TRUE,Native Hawaiian or Other Pacific Islander,Joint,Female,25-34,1,74.0,225000.0,275000.0,80.0,36-43,2,0,6.625
+SYN-0592,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,45-54,1,105.0,295000.0,485000.0,60.0,44-49,2,0,6.125
+SYN-0593,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,45-54,1,92.0,365000.0,405000.0,90.0,44-49,2,1,
+SYN-0594,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,45-54,2,74.0,275000.0,285000.0,91.575,50-60,2,0,5.99
+SYN-0595,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Female,35-44,2,89.0,275000.0,275000.0,96.453,50-60,2,0,4.99
+SYN-0596,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,<25,2,94.0,375000.0,375000.0,96.5,36-43,2,0,4.25
+SYN-0597,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Male,25-34,1,96.0,295000.0,315000.0,95.0,44-49,2,0,7.499
+SYN-0598,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Joint,35-44,1,283.0,455000.0,475000.0,95.0,<36,2,0,6.75
+SYN-0599,TRUE,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,Joint,<25,2,139.0,355000.0,455000.0,77.011,<36,2,1,
+SYN-0600,TRUE,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,Male,45-54,1,338.0,665000.0,695000.0,95.0,36-43,2,0,5.49
+SYN-0601,TRUE,2 or more minority races,Joint,Female,35-44,1,95.0,295000.0,265000.0,100.0,36-43,2,0,7.75
+SYN-0602,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,125.0,215000.0,235000.0,96.5,36-43,2,0,6.75
+SYN-0603,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,2,96.0,375000.0,385000.0,96.5,44-49,2,0,6.875
+SYN-0604,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,132.0,365000.0,375000.0,95.947,<36,2,0,5.25
+SYN-0605,TRUE,2 or more minority races,Ethnicity Not Available,Joint,35-44,2,97.0,395000.0,435000.0,90.0,50-60,2,0,4.99
+SYN-0606,TRUE,2 or more minority races,Joint,Male,35-44,4,338.0,235000.0,255000.0,96.5,50-60,1,0,5.625
+SYN-0607,TRUE,2 or more minority races,Joint,Male,35-44,4,125.0,445000.0,435000.0,96.5,50-60,2,0,6.99
+SYN-0608,TRUE,2 or more minority races,Joint,Male,45-54,2,111.0,355000.0,365000.0,96.5,36-43,2,0,5.5
+SYN-0609,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,92.0,305000.0,315000.0,96.5,44-49,2,1,
+SYN-0610,TRUE,2 or more minority races,Hispanic or Latino,Joint,<25,2,84.0,195000.0,205000.0,96.5,50-60,2,0,6.625
+SYN-0611,TRUE,2 or more minority races,Hispanic or Latino,Joint,25-34,2,129.0,295000.0,305000.0,96.5,36-43,2,0,5.875
+SYN-0612,TRUE,2 or more minority races,Joint,Female,55-64,2,77.0,245000.0,245000.0,99.395,36-43,1,0,7.875
+SYN-0613,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,1,82.0,255000.0,275000.0,90.0,44-49,2,0,5.5
+SYN-0614,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,2,79.0,265000.0,285000.0,91.039,50-60,2,0,6.375
+SYN-0615,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,92.0,295000.0,325000.0,90.0,36-43,2,0,7.375
+SYN-0616,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,66.0,245000.0,245000.0,96.5,50-60,2,0,5.5
+SYN-0617,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,3,65.0,265000.0,255000.0,100.0,50-60,2,0,4.99
+SYN-0618,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,74.0,235000.0,245000.0,96.5,44-49,2,0,5.75
+SYN-0619,TRUE,2 or more minority races,Joint,Joint,35-44,1,84.0,585000.0,725000.0,80.0,>60,2,1,
+SYN-0620,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,134.0,425000.0,435000.0,95.0,50-60,2,0,6.25
+SYN-0621,TRUE,2 or more minority races,Hispanic or Latino,Joint,<25,2,84.0,195000.0,205000.0,93.0,<36,2,1,
+SYN-0622,TRUE,2 or more minority races,Hispanic or Latino,Joint,<25,1,113.0,355000.0,485000.0,73.14,44-49,2,0,7.25
+SYN-0623,TRUE,2 or more minority races,Joint,Joint,25-34,1,97.0,325000.0,335000.0,97.0,36-43,2,0,4.99
+SYN-0624,TRUE,2 or more minority races,Hispanic or Latino,Joint,65-74,2,107.0,425000.0,435000.0,96.5,50-60,2,0,4.99
+SYN-0625,TRUE,2 or more minority races,Joint,Female,65-74,1,202.0,245000.0,305000.0,75.0,44-49,1,0,7.375
+SYN-0626,TRUE,2 or more minority races,Ethnicity Not Available,Male,55-64,1,498.0,635000.0,825000.0,80.0,<36,2,1,
+SYN-0627,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,3,104.0,515000.0,515000.0,100.0,44-49,2,0,6.29
+SYN-0628,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,166.0,335000.0,345000.0,95.0,<36,2,0,6.999
+SYN-0629,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,85.0,275000.0,295000.0,95.0,44-49,2,0,5.999
+SYN-0630,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,3,197.0,435000.0,465000.0,100.0,36-43,2,0,6.39
+SYN-0631,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,147.0,265000.0,425000.0,61.9,<36,2,0,7.375
+SYN-0632,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,166.0,495000.0,495000.0,95.553,50-60,2,0,5.75
+SYN-0633,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,3,197.0,555000.0,535000.0,100.0,44-49,2,0,5.625
+SYN-0634,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,92.0,275000.0,375000.0,70.0,<36,1,0,5.75
+SYN-0635,TRUE,2 or more minority races,Hispanic or Latino,Joint,65-74,2,70.0,285000.0,305000.0,96.5,50-60,2,0,5.625
+SYN-0636,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,147.0,235000.0,255000.0,95.0,36-43,2,0,7.625
+SYN-0637,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,1,167.0,345000.0,375000.0,90.0,<36,2,0,6.125
+SYN-0638,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,176.0,455000.0,485000.0,95.0,36-43,2,1,
+SYN-0639,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,166.0,335000.0,345000.0,96.5,50-60,2,0,5.625
+SYN-0640,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,278.0,535000.0,685000.0,75.0,<36,2,0,5.999
+SYN-0641,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,102.0,285000.0,355000.0,80.0,44-49,2,0,5.99
+SYN-0642,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,92.0,395000.0,495000.0,76.22,>60,2,1,
+SYN-0643,TRUE,2 or more minority races,Hispanic or Latino,Female,25-34,2,101.0,455000.0,465000.0,95.0,>60,2,1,
+SYN-0644,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,279.0,565000.0,635000.0,90.0,<36,2,0,6.875
+SYN-0645,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,108.0,295000.0,305000.0,96.5,44-49,2,0,6.875
+SYN-0646,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,1,88.0,305000.0,325000.0,95.0,<36,2,0,6.125
+SYN-0647,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,295000.0,355000.0,82.857,36-43,2,1,
+SYN-0648,TRUE,2 or more minority races,Joint,Female,45-54,1,173.0,385000.0,785000.0,48.914,50-60,2,0,5.625
+SYN-0649,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,1,357.0,745000.0,985000.0,76.936,<36,2,0,6.125
+SYN-0650,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,168.0,455000.0,465000.0,96.5,50-60,2,0,6.75
+SYN-0651,TRUE,2 or more minority races,Joint,Male,35-44,1,202.0,525000.0,585000.0,90.0,44-49,2,0,7.99
+SYN-0652,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,69.0,275000.0,275000.0,96.5,50-60,2,0,5.5
+SYN-0653,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,2,91.0,245000.0,245000.0,96.5,44-49,2,0,7.0
+SYN-0654,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,2,125.0,375000.0,385000.0,96.41,36-43,2,0,6.75
+SYN-0655,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,58.0,245000.0,335000.0,72.804,44-49,2,0,5.5
+SYN-0656,TRUE,2 or more minority races,Hispanic or Latino,Female,35-44,1,199.0,385000.0,435000.0,90.0,44-49,2,0,6.625
+SYN-0657,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,2,113.0,435000.0,445000.0,96.5,50-60,2,0,7.125
+SYN-0658,TRUE,2 or more minority races,Joint,Joint,25-34,1,130.0,385000.0,455000.0,85.837,36-43,2,0,7.375
+SYN-0659,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,85.0,345000.0,435000.0,80.0,36-43,2,0,5.5
+SYN-0660,TRUE,2 or more minority races,Ethnicity Not Available,Male,55-64,1,196.0,345000.0,1295000.0,37.2,44-49,2,0,6.25
+SYN-0661,TRUE,2 or more minority races,Not Hispanic or Latino,Female,55-64,2,166.0,115000.0,105000.0,94.23,44-49,2,0,7.25
+SYN-0662,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,2,117.0,205000.0,255000.0,80.0,50-60,2,0,6.875
+SYN-0663,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,137.0,345000.0,355000.0,96.5,50-60,2,0,5.625
+SYN-0664,TRUE,2 or more minority races,Joint,Male,55-64,1,202.0,495000.0,625000.0,80.0,<36,2,0,6.0
+SYN-0665,TRUE,2 or more minority races,Joint,Joint,25-34,1,156.0,385000.0,405000.0,95.0,36-43,2,0,4.5
+SYN-0666,TRUE,2 or more minority races,Joint,Male,35-44,1,190.0,365000.0,525000.0,70.0,<36,2,0,7.25
+SYN-0667,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,48.0,135000.0,385000.0,35.897,36-43,2,0,6.0
+SYN-0668,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,77.0,315000.0,315000.0,96.5,50-60,2,0,5.625
+SYN-0669,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,143.0,315000.0,325000.0,96.5,44-49,2,0,7.25
+SYN-0670,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,2,117.0,295000.0,295000.0,96.5,50-60,2,0,5.875
+SYN-0671,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,1,127.0,355000.0,375000.0,95.0,36-43,2,0,7.125
+SYN-0672,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,147.0,485000.0,515000.0,94.329,<36,2,0,6.875
+SYN-0673,TRUE,2 or more minority races,Ethnicity Not Available,Female,45-54,1,70.0,175000.0,245000.0,75.0,44-49,2,0,7.125
+SYN-0674,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,3,137.0,275000.0,275000.0,,<36,2,0,6.25
+SYN-0675,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,1,165.0,285000.0,535000.0,50.0,<36,2,0,6.25
+SYN-0676,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,66.0,255000.0,305000.0,83.717,44-49,2,0,8.125
+SYN-0677,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,1,143.0,325000.0,415000.0,80.0,36-43,2,0,5.75
+SYN-0678,TRUE,2 or more minority races,Joint,Female,35-44,2,143.0,295000.0,305000.0,96.5,<36,1,0,4.99
+SYN-0679,TRUE,2 or more minority races,Not Hispanic or Latino,Joint,55-64,1,316.0,655000.0,675000.0,95.0,<36,2,0,5.375
+SYN-0680,TRUE,2 or more minority races,Joint,Joint,25-34,2,109.0,415000.0,415000.0,96.5,50-60,2,0,6.0
+SYN-0681,TRUE,2 or more minority races,Joint,Male,35-44,4,95.0,365000.0,375000.0,96.5,50-60,2,0,4.99
+SYN-0682,TRUE,2 or more minority races,Not Hispanic or Latino,Female,55-64,1,72.0,275000.0,325000.0,85.0,>60,2,1,
+SYN-0683,TRUE,2 or more minority races,Hispanic or Latino,Joint,55-64,2,85.0,255000.0,255000.0,96.5,44-49,2,0,6.875
+SYN-0684,TRUE,2 or more minority races,Ethnicity Not Available,Female,35-44,1,58.0,195000.0,295000.0,70.893,44-49,2,0,5.75
+SYN-0685,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,1,104.0,505000.0,675000.0,75.0,44-49,2,0,5.875
+SYN-0686,TRUE,2 or more minority races,Joint,Male,55-64,1,116.0,365000.0,385000.0,95.0,36-43,2,0,5.75
+SYN-0687,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,2,76.0,305000.0,315000.0,96.5,50-60,2,0,4.99
+SYN-0688,TRUE,2 or more minority races,Hispanic or Latino,Female,45-54,2,82.0,355000.0,365000.0,96.5,50-60,2,0,4.75
+SYN-0689,TRUE,2 or more minority races,Ethnicity Not Available,Joint,35-44,1,86.0,305000.0,325000.0,95.0,44-49,2,0,5.999
+SYN-0690,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,166.0,725000.0,765000.0,71.549,50-60,2,0,6.625
+SYN-0691,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,2,125.0,435000.0,435000.0,96.5,44-49,2,0,6.75
+SYN-0692,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,186.0,435000.0,575000.0,75.0,44-49,2,0,6.5
+SYN-0693,TRUE,2 or more minority races,Hispanic or Latino,Female,25-34,1,84.0,365000.0,405000.0,90.0,44-49,2,0,5.875
+SYN-0694,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,88.0,195000.0,495000.0,40.0,44-49,2,0,6.375
+SYN-0695,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,2,99.0,295000.0,305000.0,100.0,50-60,2,0,6.75
+SYN-0696,TRUE,2 or more minority races,Hispanic or Latino,Female,35-44,1,199.0,575000.0,615000.0,93.0,<36,2,0,6.915
+SYN-0697,TRUE,2 or more minority races,Joint,Male,35-44,4,338.0,235000.0,,,50-60,2,1,
+SYN-0698,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,2,117.0,275000.0,275000.0,96.5,50-60,2,0,6.25
+SYN-0699,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,94.0,335000.0,425000.0,80.0,44-49,2,0,5.999
+SYN-0700,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,66.0,245000.0,255000.0,96.5,36-43,2,0,4.75
+SYN-0701,TRUE,2 or more minority races,Ethnicity Not Available,Male,45-54,2,140.0,385000.0,395000.0,95.0,44-49,2,0,6.75
+SYN-0702,TRUE,2 or more minority races,Not Hispanic or Latino,Female,65-74,1,189.0,335000.0,365000.0,92.055,36-43,2,0,5.99
+SYN-0703,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,1,107.0,385000.0,425000.0,91.667,44-49,2,0,7.499
+SYN-0704,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,92.0,325000.0,325000.0,96.5,44-49,2,0,5.591
+SYN-0705,TRUE,2 or more minority races,Hispanic or Latino,Joint,25-34,2,113.0,265000.0,275000.0,96.5,36-43,2,0,5.25
+SYN-0706,TRUE,2 or more minority races,Joint,Female,65-74,1,109.0,295000.0,365000.0,80.0,<36,2,1,
+SYN-0707,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,2,107.0,335000.0,345000.0,94.118,50-60,2,0,7.125
+SYN-0708,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,79.0,285000.0,355000.0,78.873,44-49,2,0,6.999
+SYN-0709,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,66.0,255000.0,265000.0,96.5,50-60,2,0,4.99
+SYN-0710,TRUE,2 or more minority races,Joint,Female,55-64,2,137.0,315000.0,325000.0,96.5,36-43,2,1,
+SYN-0711,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,1,155.0,525000.0,575000.0,90.0,36-43,2,0,6.875
+SYN-0712,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,405000.0,475000.0,90.0,>60,2,1,
+SYN-0713,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,2,157.0,405000.0,415000.0,98.188,36-43,2,0,4.99
+SYN-0714,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,168.0,515000.0,645000.0,79.23,44-49,2,0,7.625
+SYN-0715,TRUE,2 or more minority races,Joint,Female,45-54,2,74.0,275000.0,285000.0,96.5,50-60,2,0,4.75
+SYN-0716,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,295000.0,355000.0,83.287,36-43,2,0,7.0
+SYN-0717,TRUE,2 or more minority races,Ethnicity Not Available,Sex Not Available,25-34,2,76.0,285000.0,325000.0,91.39,50-60,2,0,6.625
+SYN-0718,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,2,104.0,275000.0,275000.0,96.5,36-43,2,0,6.75
+SYN-0719,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,275000.0,375000.0,70.0,<36,1,0,6.5
+SYN-0720,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,102.0,345000.0,445000.0,80.0,44-49,2,0,8.5
+SYN-0721,TRUE,2 or more minority races,Ethnicity Not Available,Sex Not Available,55-64,1,1577.0,1645000.0,2075000.0,79.819,<36,2,0,7.625
+SYN-0722,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,77.0,255000.0,265000.0,100.427,44-49,2,1,
+SYN-0723,TRUE,2 or more minority races,Hispanic or Latino,Joint,25-34,2,120.0,355000.0,355000.0,96.5,50-60,2,0,4.75
+SYN-0724,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,74.0,315000.0,335000.0,91.584,50-60,2,0,5.0
+SYN-0725,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,115.0,305000.0,355000.0,85.0,44-49,2,1,
+SYN-0726,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,295000.0,355000.0,82.857,36-43,2,1,
+SYN-0727,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,2,96.0,375000.0,375000.0,96.5,50-60,2,0,5.25
+SYN-0728,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,48.0,195000.0,425000.0,46.52,>60,2,1,
+SYN-0729,TRUE,2 or more minority races,Joint,Male,35-44,2,65.0,225000.0,235000.0,96.5,50-60,2,0,5.5
+SYN-0730,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,2,157.0,445000.0,495000.0,90.0,44-49,2,0,5.99
+SYN-0731,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,140.0,305000.0,315000.0,96.5,<36,2,0,5.25
+SYN-0732,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,2,54.0,315000.0,325000.0,96.5,>60,2,1,
+SYN-0733,TRUE,2 or more minority races,Hispanic or Latino,Male,65-74,3,86.0,335000.0,335000.0,100.0,>60,2,0,5.125
+SYN-0734,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,77.0,285000.0,325000.0,86.772,50-60,2,0,7.125
+SYN-0735,TRUE,2 or more minority races,Joint,Joint,35-44,1,134.0,315000.0,325000.0,97.0,36-43,2,0,5.875
+SYN-0736,TRUE,2 or more minority races,Joint,Joint,25-34,2,65.0,295000.0,305000.0,96.5,50-60,2,1,
+SYN-0737,TRUE,2 or more minority races,Ethnicity Not Available,Male,35-44,2,140.0,425000.0,435000.0,96.5,36-43,2,0,7.25
+SYN-0738,TRUE,2 or more minority races,Hispanic or Latino,Female,35-44,1,,225000.0,,,missing,2,1,
+SYN-0739,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,2,96.0,375000.0,385000.0,96.5,50-60,2,0,6.75
+SYN-0740,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,2,55.0,225000.0,225000.0,96.5,50-60,2,0,7.75
+SYN-0741,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,166.0,335000.0,335000.0,105.556,<36,2,0,6.75
+SYN-0742,TRUE,2 or more minority races,Joint,Male,35-44,2,100.0,325000.0,335000.0,96.5,50-60,2,0,6.75
+SYN-0743,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,1,146.0,405000.0,715000.0,,44-49,2,0,
+SYN-0744,TRUE,2 or more minority races,Joint,Male,45-54,3,188.0,455000.0,435000.0,100.0,44-49,2,0,7.25
+SYN-0745,TRUE,2 or more minority races,Hispanic or Latino,Male,65-74,3,91.0,385000.0,385000.0,89.976,>60,2,0,4.99
+SYN-0746,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,1,130.0,275000.0,345000.0,80.0,36-43,2,0,7.5
+SYN-0747,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,147.0,265000.0,355000.0,76.5,36-43,2,0,5.75
+SYN-0748,TRUE,2 or more minority races,Joint,Joint,35-44,1,70.0,315000.0,345000.0,90.0,44-49,2,0,5.875
+SYN-0749,TRUE,2 or more minority races,Joint,Female,25-34,2,78.0,255000.0,255000.0,100.43,50-60,2,0,7.125
+SYN-0750,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,73.0,285000.0,295000.0,96.5,44-49,2,0,4.992
+SYN-0751,TRUE,2 or more minority races,Not Hispanic or Latino,Joint,25-34,2,155.0,335000.0,345000.0,96.5,36-43,2,0,4.75
+SYN-0752,TRUE,2 or more minority races,Hispanic or Latino,Female,>74,1,199.0,505000.0,555000.0,91.17,36-43,2,0,7.49
+SYN-0753,TRUE,2 or more minority races,Not Hispanic or Latino,Joint,45-54,2,90.0,295000.0,295000.0,96.5,44-49,2,0,4.99
+SYN-0754,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,2,99.0,325000.0,335000.0,100.0,44-49,2,0,6.75
+SYN-0755,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,2,76.0,305000.0,315000.0,96.5,50-60,2,0,4.99
+SYN-0756,TRUE,2 or more minority races,Hispanic or Latino,Joint,65-74,2,192.0,505000.0,635000.0,54.226,36-43,2,0,5.99
+SYN-0757,TRUE,2 or more minority races,Joint,Joint,25-34,2,186.0,635000.0,705000.0,71.549,44-49,2,0,5.625
+SYN-0758,TRUE,2 or more minority races,Joint,Female,65-74,1,37.0,185000.0,285000.0,60.0,50-60,2,1,
+SYN-0759,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,278.0,585000.0,855000.0,62.353,<36,2,0,6.625
+SYN-0760,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,32.0,205000.0,235000.0,85.0,>60,2,1,
+SYN-0761,TRUE,2 or more minority races,Joint,Female,25-34,2,78.0,395000.0,415000.0,95.0,>60,2,1,
+SYN-0762,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,92.0,265000.0,285000.0,95.0,<36,2,0,5.625
+SYN-0763,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,1,79.0,215000.0,305000.0,69.0,36-43,2,0,6.125
+SYN-0764,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,1,96.0,375000.0,535000.0,72.0,44-49,2,0,6.75
+SYN-0765,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,2,192.0,575000.0,645000.0,78.092,50-60,2,0,6.5
+SYN-0766,TRUE,2 or more minority races,Joint,Male,35-44,1,116.0,215000.0,485000.0,47.0,<36,2,0,6.999
+SYN-0767,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,143.0,455000.0,465000.0,96.5,44-49,2,0,4.99
+SYN-0768,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,168.0,535000.0,555000.0,85.54,50-60,2,0,6.625
+SYN-0769,TRUE,2 or more minority races,Not Hispanic or Latino,Female,65-74,1,85.0,285000.0,305000.0,93.0,36-43,2,0,7.0
+SYN-0770,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,111.0,305000.0,315000.0,95.0,50-60,2,1,
+SYN-0771,TRUE,2 or more minority races,Hispanic or Latino,Male,45-54,1,98.0,235000.0,295000.0,80.0,44-49,2,0,4.25
+SYN-0772,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,108.0,285000.0,295000.0,96.5,36-43,2,0,6.375
+SYN-0773,TRUE,2 or more minority races,Joint,Male,35-44,2,157.0,345000.0,355000.0,100.0,<36,2,0,4.875
+SYN-0774,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,1,146.0,485000.0,545000.0,90.0,50-60,2,0,4.75
+SYN-0775,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,58.0,145000.0,425000.0,31.818,<36,2,0,6.75
+SYN-0776,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,66.0,285000.0,295000.0,96.5,50-60,2,0,6.125
+SYN-0777,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,66.0,255000.0,245000.0,100.0,36-43,2,0,7.99
+SYN-0778,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,241.0,645000.0,765000.0,90.0,44-49,2,0,5.99
+SYN-0779,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,143.0,265000.0,265000.0,90.909,50-60,2,1,
+SYN-0780,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,1,87.0,265000.0,295000.0,89.989,44-49,2,0,5.5
+SYN-0781,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,166.0,335000.0,375000.0,90.0,36-43,2,0,5.5
+SYN-0782,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,92.0,325000.0,345000.0,95.0,44-49,2,0,6.75
+SYN-0783,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,166.0,435000.0,455000.0,96.5,50-60,2,0,5.5
+SYN-0784,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,67.0,205000.0,235000.0,90.0,36-43,2,0,6.375
+SYN-0785,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,3,162.0,345000.0,345000.0,100.0,50-60,2,0,7.625
+SYN-0786,TRUE,2 or more minority races,Joint,Joint,35-44,1,70.0,365000.0,435000.0,80.0,>60,2,1,
+SYN-0787,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,140.0,345000.0,365000.0,95.0,44-49,2,0,6.624
+SYN-0788,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,126.0,235000.0,255000.0,95.0,<36,2,0,6.75
+SYN-0789,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,102.0,345000.0,445000.0,80.0,44-49,2,0,6.375
+SYN-0790,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,92.0,315000.0,315000.0,96.5,44-49,2,1,
+SYN-0791,TRUE,2 or more minority races,Joint,Female,55-64,2,134.0,315000.0,325000.0,96.5,44-49,2,0,5.0
+SYN-0792,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,2,90.0,335000.0,345000.0,96.5,36-43,2,0,5.5
+SYN-0793,TRUE,2 or more minority races,Ethnicity Not Available,Female,35-44,2,137.0,395000.0,405000.0,96.5,44-49,2,0,7.375
+SYN-0794,TRUE,2 or more minority races,Joint,Joint,35-44,2,56.0,205000.0,255000.0,78.0,44-49,2,0,4.99
+SYN-0795,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,1,250.0,345000.0,365000.0,95.0,<36,2,0,5.5
+SYN-0796,TRUE,2 or more minority races,Joint,Female,25-34,3,134.0,375000.0,365000.0,93.206,50-60,2,0,6.875
+SYN-0797,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,58.0,145000.0,345000.0,43.69,36-43,2,0,6.875
+SYN-0798,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,175.0,405000.0,415000.0,96.5,50-60,2,0,5.75
+SYN-0799,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,2,67.0,265000.0,265000.0,96.5,50-60,2,0,4.99
+SYN-0800,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,2,110.0,435000.0,455000.0,96.5,>60,2,1,
+SYN-0801,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,134.0,425000.0,435000.0,96.5,50-60,2,0,5.5
+SYN-0802,TRUE,2 or more minority races,Joint,Joint,25-34,2,109.0,415000.0,415000.0,96.5,50-60,2,0,5.75
+SYN-0803,TRUE,2 or more minority races,Joint,Male,55-64,1,116.0,205000.0,335000.0,59.701,36-43,2,0,6.0
+SYN-0804,TRUE,2 or more minority races,Joint,Joint,35-44,2,148.0,365000.0,405000.0,90.0,<36,2,0,5.6
+SYN-0805,TRUE,2 or more minority races,Hispanic or Latino,Female,25-34,3,67.0,345000.0,345000.0,94.253,44-49,2,0,4.25
+SYN-0806,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,32.0,305000.0,375000.0,80.0,>60,2,1,
+SYN-0807,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,3,62.0,285000.0,285000.0,100.0,36-43,2,0,5.125
+SYN-0808,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,258.0,645000.0,715000.0,89.693,36-43,2,0,6.99
+SYN-0809,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,2,67.0,195000.0,145000.0,96.5,50-60,2,0,6.5
+SYN-0810,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,1,105.0,475000.0,585000.0,79.45,44-49,2,0,6.625
+SYN-0811,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,103.0,375000.0,455000.0,80.0,<36,2,0,5.625
+SYN-0812,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,1,45.0,175000.0,185000.0,91.892,44-49,2,1,
+SYN-0813,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,79.0,155000.0,205000.0,80.0,<36,2,0,7.499
+SYN-0814,TRUE,2 or more minority races,Hispanic or Latino,Male,45-54,2,54.0,245000.0,245000.0,96.5,36-43,2,0,6.625
+SYN-0815,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,100.0,335000.0,405000.0,75.0,<36,1,0,5.375
+SYN-0816,TRUE,2 or more minority races,Joint,Male,35-44,1,202.0,295000.0,385000.0,78.378,<36,2,0,7.5
+SYN-0817,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,137.0,435000.0,445000.0,96.5,44-49,2,0,6.75
+SYN-0818,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,134.0,315000.0,325000.0,95.0,44-49,1,0,6.563
+SYN-0819,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,258.0,705000.0,925000.0,75.459,36-43,2,0,4.75
+SYN-0820,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,2,273.0,385000.0,415000.0,96.5,50-60,2,0,5.25
+SYN-0821,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,275000.0,315000.0,88.039,36-43,2,0,5.75
+SYN-0822,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,2,65.0,275000.0,285000.0,96.5,50-60,2,0,5.5
+SYN-0823,TRUE,2 or more minority races,Not Hispanic or Latino,Female,55-64,2,166.0,115000.0,215000.0,,50-60,2,0,5.75
+SYN-0824,TRUE,2 or more minority races,Not Hispanic or Latino,Female,55-64,2,66.0,255000.0,275000.0,96.5,50-60,2,0,4.99
+SYN-0825,TRUE,2 or more minority races,Hispanic or Latino,Female,55-64,2,87.0,305000.0,315000.0,96.5,36-43,2,0,5.99
+SYN-0826,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,2,175.0,515000.0,695000.0,51.321,44-49,2,0,5.875
+SYN-0827,TRUE,2 or more minority races,Joint,Joint,35-44,4,129.0,395000.0,395000.0,96.5,50-60,1,0,7.125
+SYN-0828,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,1,359.0,645000.0,685000.0,95.0,36-43,2,0,6.25
+SYN-0829,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,2,175.0,515000.0,695000.0,66.533,44-49,2,0,5.75
+SYN-0830,TRUE,2 or more minority races,Not Hispanic or Latino,Female,65-74,1,202.0,365000.0,525000.0,70.0,44-49,2,0,5.875
+SYN-0831,TRUE,2 or more minority races,Hispanic or Latino,Male,35-44,1,120.0,255000.0,345000.0,75.0,<36,2,0,7.0
+SYN-0832,TRUE,2 or more minority races,Joint,Female,35-44,2,66.0,245000.0,245000.0,96.5,50-60,2,0,5.5
+SYN-0833,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,168.0,455000.0,485000.0,90.0,36-43,2,0,6.125
+SYN-0834,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,73.0,285000.0,295000.0,98.463,44-49,2,0,7.0
+SYN-0835,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,2,104.0,295000.0,295000.0,96.5,36-43,2,0,5.0
+SYN-0836,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,85.0,345000.0,385000.0,90.0,44-49,2,0,7.875
+SYN-0837,TRUE,2 or more minority races,Joint,Female,45-54,2,66.0,195000.0,205000.0,90.0,50-60,2,0,5.875
+SYN-0838,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,278.0,455000.0,615000.0,75.0,<36,2,0,6.5
+SYN-0839,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,2,100.0,285000.0,295000.0,96.5,36-43,2,0,6.0
+SYN-0840,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,137.0,305000.0,315000.0,96.5,44-49,2,0,6.0
+SYN-0841,TRUE,2 or more minority races,Hispanic or Latino,Male,45-54,1,525.0,805000.0,1005000.0,80.0,<36,2,0,9.125
+SYN-0842,TRUE,2 or more minority races,Ethnicity Not Available,Female,25-34,1,90.0,295000.0,295000.0,100.0,36-43,2,0,5.875
+SYN-0843,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,92.0,405000.0,415000.0,97.0,>60,2,1,
+SYN-0844,TRUE,2 or more minority races,Joint,Male,55-64,1,78.0,215000.0,295000.0,69.0,36-43,2,0,5.875
+SYN-0845,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,147.0,395000.0,425000.0,95.0,36-43,2,0,7.0
+SYN-0846,TRUE,2 or more minority races,Ethnicity Not Available,Male,55-64,1,201.0,365000.0,605000.0,62.295,36-43,2,0,6.49
+SYN-0847,TRUE,2 or more minority races,Not Hispanic or Latino,Male,45-54,1,67.0,205000.0,385000.0,51.282,44-49,2,0,6.5
+SYN-0848,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,77.0,265000.0,275000.0,96.453,50-60,2,0,4.75
+SYN-0849,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,92.0,295000.0,295000.0,100.0,36-43,2,0,6.375
+SYN-0850,TRUE,2 or more minority races,Ethnicity Not Available,Joint,35-44,4,140.0,325000.0,335000.0,96.5,36-43,2,0,6.079
+SYN-0851,TRUE,2 or more minority races,Hispanic or Latino,Female,55-64,2,58.0,225000.0,265000.0,88.0,44-49,2,0,4.5
+SYN-0852,TRUE,2 or more minority races,Joint,Male,55-64,1,141.0,255000.0,355000.0,71.429,<36,2,1,
+SYN-0853,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,1,96.0,295000.0,315000.0,95.0,36-43,2,0,7.375
+SYN-0854,TRUE,2 or more minority races,Hispanic or Latino,Joint,45-54,1,96.0,445000.0,635000.0,69.0,50-60,2,0,5.25
+SYN-0855,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,102.0,345000.0,425000.0,80.0,<36,2,0,5.625
+SYN-0856,TRUE,2 or more minority races,Hispanic or Latino,Joint,55-64,2,145.0,605000.0,745000.0,52.585,44-49,2,0,7.125
+SYN-0857,TRUE,2 or more minority races,Hispanic or Latino,Female,>74,1,111.0,295000.0,355000.0,85.0,44-49,2,0,6.125
+SYN-0858,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,74.0,255000.0,255000.0,96.5,36-43,2,0,4.99
+SYN-0859,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,114.0,305000.0,305000.0,96.5,36-43,2,0,4.5
+SYN-0860,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,2,192.0,525000.0,555000.0,85.53,<36,2,0,6.625
+SYN-0861,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,143.0,455000.0,495000.0,90.0,>60,2,1,
+SYN-0862,TRUE,2 or more minority races,Joint,Male,55-64,1,116.0,205000.0,485000.0,41.675,36-43,2,0,5.625
+SYN-0863,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,1,79.0,255000.0,275000.0,95.0,36-43,2,0,6.125
+SYN-0864,TRUE,2 or more minority races,Joint,Female,45-54,2,66.0,245000.0,245000.0,96.5,50-60,2,0,4.99
+SYN-0865,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,160.0,725000.0,905000.0,80.0,44-49,2,0,6.107
+SYN-0866,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,69.0,275000.0,275000.0,96.5,44-49,2,0,6.75
+SYN-0867,TRUE,2 or more minority races,Joint,Male,35-44,2,157.0,465000.0,,,44-49,2,1,
+SYN-0868,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,140.0,385000.0,455000.0,85.0,36-43,2,0,7.875
+SYN-0869,TRUE,2 or more minority races,Not Hispanic or Latino,Male,25-34,2,69.0,275000.0,285000.0,96.5,50-60,2,0,6.75
+SYN-0870,TRUE,2 or more minority races,Ethnicity Not Available,Male,35-44,4,175.0,355000.0,365000.0,96.5,<36,2,0,6.25
+SYN-0871,TRUE,2 or more minority races,Joint,Male,35-44,2,79.0,285000.0,295000.0,96.5,50-60,2,0,4.99
+SYN-0872,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,102.0,365000.0,455000.0,80.0,44-49,2,0,7.5
+SYN-0873,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,132.0,255000.0,325000.0,79.688,<36,2,0,5.875
+SYN-0874,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,295000.0,375000.0,80.0,36-43,2,0,7.0
+SYN-0875,TRUE,2 or more minority races,Hispanic or Latino,Female,35-44,1,61.0,255000.0,325000.0,77.231,44-49,2,0,10.125
+SYN-0876,TRUE,2 or more minority races,Joint,Male,35-44,1,90.0,345000.0,435000.0,80.0,36-43,2,0,6.5
+SYN-0877,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,2,76.0,305000.0,315000.0,53.92,50-60,2,0,6.625
+SYN-0878,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,3,65.0,245000.0,255000.0,77.636,36-43,2,0,6.0
+SYN-0879,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,2,143.0,265000.0,275000.0,94.33,36-43,2,0,7.875
+SYN-0880,TRUE,2 or more minority races,Joint,Female,65-74,1,,225000.0,255000.0,,missing,2,0,9.5
+SYN-0881,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,1,278.0,455000.0,615000.0,75.0,<36,2,0,6.5
+SYN-0882,TRUE,2 or more minority races,Hispanic or Latino,Joint,<25,2,139.0,435000.0,445000.0,96.5,44-49,2,1,
+SYN-0883,TRUE,2 or more minority races,Hispanic or Latino,Joint,55-64,2,103.0,345000.0,345000.0,96.5,50-60,2,0,5.25
+SYN-0884,TRUE,2 or more minority races,Joint,Female,65-74,1,72.0,175000.0,315000.0,53.968,36-43,2,0,5.25
+SYN-0885,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,405000.0,435000.0,94.186,50-60,2,0,5.25
+SYN-0886,TRUE,2 or more minority races,Joint,Male,55-64,1,90.0,335000.0,345000.0,97.0,36-43,2,0,6.5
+SYN-0887,TRUE,2 or more minority races,Joint,Male,35-44,1,13.0,235000.0,315000.0,75.0,36-43,2,1,
+SYN-0888,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,1,124.0,395000.0,445000.0,90.0,44-49,2,0,5.99
+SYN-0889,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,1,125.0,435000.0,635000.0,69.189,44-49,2,0,6.5
+SYN-0890,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,104.0,285000.0,355000.0,80.0,36-43,2,0,6.5
+SYN-0891,TRUE,2 or more minority races,Not Hispanic or Latino,Female,45-54,2,77.0,255000.0,265000.0,100.427,44-49,2,0,8.5
+SYN-0892,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,175.0,345000.0,385000.0,90.0,<36,2,0,7.75
+SYN-0893,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,3,137.0,275000.0,265000.0,100.0,50-60,2,0,4.99
+SYN-0894,TRUE,2 or more minority races,Not Hispanic or Latino,Female,35-44,1,95.0,405000.0,415000.0,100.0,50-60,1,0,6.75
+SYN-0895,TRUE,2 or more minority races,Hispanic or Latino,Male,25-34,2,90.0,375000.0,385000.0,96.5,50-60,2,0,5.25
+SYN-0896,TRUE,2 or more minority races,Hispanic or Latino,Joint,35-44,1,160.0,485000.0,645000.0,75.781,36-43,2,0,10.125
+SYN-0897,TRUE,2 or more minority races,Joint,Male,35-44,1,116.0,355000.0,395000.0,87.77,44-49,2,0,4.99
+SYN-0898,TRUE,2 or more minority races,Not Hispanic or Latino,Female,25-34,2,74.0,315000.0,335000.0,95.0,50-60,2,1,
+SYN-0899,TRUE,2 or more minority races,Hispanic or Latino,Female,55-64,1,60.0,175000.0,215000.0,80.0,36-43,2,0,5.75
+SYN-0900,TRUE,2 or more minority races,Not Hispanic or Latino,Male,35-44,2,111.0,425000.0,445000.0,94.112,44-49,2,1,
+SYN-0901,TRUE,White,Not Hispanic or Latino,Male,45-54,1,158.0,545000.0,585000.0,95.0,44-49,2,0,5.874
+SYN-0902,TRUE,White,Not Hispanic or Latino,Female,25-34,1,61.0,245000.0,305000.0,80.0,44-49,2,0,5.625
+SYN-0903,TRUE,White,Not Hispanic or Latino,Male,25-34,2,94.0,255000.0,265000.0,96.5,44-49,2,0,5.625
+SYN-0904,TRUE,White,Hispanic or Latino,Joint,35-44,1,346.0,455000.0,585000.0,80.0,<36,2,0,7.125
+SYN-0905,TRUE,White,Ethnicity Not Available,Female,65-74,3,92.0,295000.0,295000.0,,44-49,2,0,7.875
+SYN-0906,TRUE,White,Hispanic or Latino,Joint,45-54,1,117.0,355000.0,395000.0,90.0,44-49,2,0,5.75
+SYN-0907,TRUE,White,Not Hispanic or Latino,Male,55-64,1,167.0,365000.0,435000.0,80.0,44-49,1,0,7.25
+SYN-0908,TRUE,White,Not Hispanic or Latino,Male,45-54,2,164.0,515000.0,695000.0,66.533,50-60,2,0,6.375
+SYN-0909,TRUE,White,Hispanic or Latino,Male,45-54,1,185.0,395000.0,495000.0,80.0,36-43,2,0,6.625
+SYN-0910,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,308.0,655000.0,675000.0,97.0,36-43,2,0,6.99
+SYN-0911,TRUE,White,Joint,Joint,35-44,3,88.0,315000.0,315000.0,,44-49,2,0,6.99
+SYN-0912,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,191.0,305000.0,485000.0,59.426,<36,2,0,6.99
+SYN-0913,TRUE,White,Not Hispanic or Latino,Male,45-54,1,411.0,1285000.0,1555000.0,79.268,36-43,2,0,7.875
+SYN-0914,TRUE,White,Hispanic or Latino,Joint,<25,2,91.0,295000.0,305000.0,96.5,44-49,2,0,4.99
+SYN-0915,TRUE,White,Not Hispanic or Latino,Male,25-34,1,143.0,315000.0,325000.0,95.0,<36,2,0,7.625
+SYN-0916,TRUE,White,Hispanic or Latino,Male,25-34,1,65.0,255000.0,275000.0,95.0,36-43,2,0,4.99
+SYN-0917,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,167.0,435000.0,565000.0,75.0,36-43,2,0,6.99
+SYN-0918,TRUE,White,Hispanic or Latino,Male,25-34,1,63.0,145000.0,165000.0,75.0,36-43,2,1,
+SYN-0919,TRUE,White,Hispanic or Latino,Joint,25-34,2,67.0,305000.0,305000.0,96.5,50-60,2,0,4.25
+SYN-0920,TRUE,White,Hispanic or Latino,Joint,35-44,1,222.0,275000.0,305000.0,90.0,36-43,2,0,5.75
+SYN-0921,TRUE,White,Not Hispanic or Latino,Male,55-64,1,161.0,275000.0,505000.0,60.0,<36,1,0,8.0
+SYN-0922,TRUE,White,Not Hispanic or Latino,Joint,55-64,1,312.0,355000.0,405000.0,90.0,36-43,2,0,6.875
+SYN-0923,TRUE,White,Hispanic or Latino,Female,45-54,2,74.0,285000.0,435000.0,56.52,44-49,2,0,6.5
+SYN-0924,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,171.0,625000.0,625000.0,97.0,44-49,2,0,5.25
+SYN-0925,TRUE,White,Hispanic or Latino,Joint,25-34,1,94.0,245000.0,315000.0,80.0,<36,2,0,4.99
+SYN-0926,TRUE,White,Hispanic or Latino,Male,35-44,1,78.0,295000.0,495000.0,60.417,44-49,2,1,
+SYN-0927,TRUE,White,Not Hispanic or Latino,Joint,55-64,1,196.0,295000.0,685000.0,40.8,44-49,2,0,7.375
+SYN-0928,TRUE,White,Hispanic or Latino,Male,35-44,1,281.0,245000.0,245000.0,95.0,36-43,2,0,5.799
+SYN-0929,TRUE,White,Not Hispanic or Latino,Female,45-54,1,89.0,265000.0,345000.0,80.0,36-43,2,0,5.5
+SYN-0930,TRUE,White,Hispanic or Latino,Joint,25-34,1,133.0,365000.0,405000.0,90.0,36-43,2,0,6.5
+SYN-0931,TRUE,White,Hispanic or Latino,Joint,<25,2,108.0,315000.0,325000.0,96.5,50-60,2,0,4.75
+SYN-0932,TRUE,White,Not Hispanic or Latino,Female,55-64,1,,415000.0,705000.0,60.0,missing,2,0,7.0
+SYN-0933,TRUE,White,Not Hispanic or Latino,Female,25-34,1,112.0,345000.0,425000.0,80.0,36-43,2,0,6.5
+SYN-0934,TRUE,White,Hispanic or Latino,Joint,35-44,2,93.0,325000.0,335000.0,96.5,50-60,2,0,4.99
+SYN-0935,TRUE,White,Hispanic or Latino,Joint,55-64,2,45.0,215000.0,215000.0,96.5,>60,2,1,
+SYN-0936,TRUE,White,Hispanic or Latino,Joint,35-44,2,109.0,375000.0,385000.0,98.189,50-60,2,0,7.125
+SYN-0937,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,214.0,325000.0,455000.0,75.0,<36,2,0,5.875
+SYN-0938,TRUE,White,Not Hispanic or Latino,Joint,55-64,1,192.0,345000.0,435000.0,80.0,44-49,2,0,6.999
+SYN-0939,TRUE,White,Not Hispanic or Latino,Male,25-34,3,115.0,345000.0,345000.0,100.0,44-49,2,0,4.99
+SYN-0940,TRUE,White,Not Hispanic or Latino,Female,25-34,1,79.0,215000.0,275000.0,80.0,36-43,2,0,4.99
+SYN-0941,TRUE,White,Hispanic or Latino,Joint,25-34,2,64.0,285000.0,295000.0,96.5,50-60,2,0,4.5
+SYN-0942,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,425.0,1035000.0,1055000.0,80.0,<36,2,0,6.875
+SYN-0943,TRUE,White,Not Hispanic or Latino,Joint,55-64,1,380.0,255000.0,315000.0,80.0,<36,2,0,5.75
+SYN-0944,TRUE,White,Not Hispanic or Latino,Male,25-34,1,95.0,345000.0,495000.0,69.88,44-49,2,0,7.625
+SYN-0945,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,265.0,355000.0,375000.0,97.0,<36,2,0,7.375
+SYN-0946,TRUE,White,Hispanic or Latino,Joint,55-64,1,230.0,485000.0,615000.0,80.0,<36,2,0,6.373
+SYN-0947,TRUE,White,Hispanic or Latino,Female,35-44,1,72.0,205000.0,285000.0,70.17,36-43,2,0,5.875
+SYN-0948,TRUE,White,Not Hispanic or Latino,Joint,45-54,2,252.0,285000.0,295000.0,96.5,<36,2,0,7.125
+SYN-0949,TRUE,White,Not Hispanic or Latino,Joint,>74,1,128.0,355000.0,435000.0,80.0,36-43,2,0,6.375
+SYN-0950,TRUE,White,Not Hispanic or Latino,Joint,>74,1,69.0,205000.0,325000.0,62.0,44-49,2,0,5.875
+SYN-0951,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,206.0,515000.0,575000.0,90.0,36-43,2,0,7.99
+SYN-0952,TRUE,White,Hispanic or Latino,Male,35-44,1,154.0,405000.0,495000.0,80.0,<36,2,0,5.875
+SYN-0953,TRUE,White,Hispanic or Latino,Joint,25-34,1,120.0,325000.0,365000.0,90.0,36-43,2,0,4.99
+SYN-0954,TRUE,White,Hispanic or Latino,Joint,55-64,2,96.0,275000.0,275000.0,99.446,50-60,2,0,7.125
+SYN-0955,TRUE,White,Hispanic or Latino,Female,45-54,1,66.0,265000.0,325000.0,80.0,50-60,2,0,4.75
+SYN-0956,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,179.0,285000.0,475000.0,60.0,36-43,1,0,5.375
+SYN-0957,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,255.0,625000.0,745000.0,85.0,44-49,2,0,6.99
+SYN-0958,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,145.0,425000.0,535000.0,80.0,44-49,1,0,6.875
+SYN-0959,TRUE,White,Hispanic or Latino,Joint,25-34,2,86.0,245000.0,245000.0,100.428,44-49,2,0,6.25
+SYN-0960,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,261.0,565000.0,645000.0,84.996,44-49,2,0,6.99
+SYN-0961,TRUE,White,Not Hispanic or Latino,Female,35-44,1,185.0,665000.0,695000.0,94.99,44-49,2,0,7.375
+SYN-0962,TRUE,White,Not Hispanic or Latino,Joint,55-64,1,228.0,545000.0,745000.0,70.546,44-49,2,0,7.0
+SYN-0963,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,161.0,445000.0,565000.0,80.0,44-49,2,0,6.99
+SYN-0964,TRUE,White,Hispanic or Latino,Female,35-44,2,87.0,395000.0,415000.0,96.5,50-60,1,0,5.125
+SYN-0965,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,161.0,255000.0,365000.0,71.429,<36,2,0,5.875
+SYN-0966,TRUE,White,Not Hispanic or Latino,Male,45-54,2,100.0,425000.0,465000.0,85.0,50-60,2,0,7.0
+SYN-0967,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,254.0,485000.0,495000.0,95.0,44-49,1,0,6.5
+SYN-0968,TRUE,White,Hispanic or Latino,Female,35-44,2,107.0,365000.0,375000.0,96.5,36-43,2,0,5.125
+SYN-0969,TRUE,White,Not Hispanic or Latino,Male,35-44,1,247.0,345000.0,525000.0,64.083,36-43,2,0,5.375
+SYN-0970,TRUE,White,Not Hispanic or Latino,Male,25-34,1,116.0,305000.0,385000.0,80.0,36-43,2,0,6.625
+SYN-0971,TRUE,White,Hispanic or Latino,Male,35-44,1,230.0,535000.0,555000.0,97.0,<36,2,0,5.99
+SYN-0972,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,96.0,105000.0,365000.0,25.974,<36,2,0,6.5
+SYN-0973,TRUE,White,Hispanic or Latino,Male,55-64,1,55.0,185000.0,225000.0,80.0,44-49,2,0,6.875
+SYN-0974,TRUE,White,Hispanic or Latino,Joint,25-34,2,95.0,285000.0,295000.0,96.5,50-60,2,0,7.5
+SYN-0975,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,100.0,335000.0,375000.0,90.0,36-43,2,0,6.25
+SYN-0976,TRUE,White,Hispanic or Latino,Female,35-44,2,73.0,245000.0,255000.0,,44-49,2,0,6.99
+SYN-0977,TRUE,White,Hispanic or Latino,Female,55-64,2,70.0,315000.0,325000.0,96.5,50-60,2,0,6.125
+SYN-0978,TRUE,White,Not Hispanic or Latino,Male,35-44,1,115.0,305000.0,345000.0,88.538,<36,2,0,7.375
+SYN-0979,TRUE,White,Not Hispanic or Latino,Male,35-44,1,267.0,535000.0,645000.0,85.0,44-49,2,0,6.625
+SYN-0980,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,178.0,445000.0,545000.0,80.0,36-43,2,0,6.999
+SYN-0981,TRUE,White,Hispanic or Latino,Male,35-44,1,230.0,235000.0,305000.0,80.0,36-43,2,0,6.125
+SYN-0982,TRUE,White,Not Hispanic or Latino,Joint,35-44,3,149.0,375000.0,365000.0,100.0,50-60,1,0,6.625
+SYN-0983,TRUE,White,Not Hispanic or Latino,Male,35-44,1,146.0,635000.0,635000.0,95.0,44-49,2,0,6.999
+SYN-0984,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,252.0,655000.0,905000.0,68.224,44-49,2,0,5.25
+SYN-0985,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,139.0,315000.0,455000.0,70.769,36-43,2,0,7.375
+SYN-0986,TRUE,White,Hispanic or Latino,Male,35-44,2,83.0,355000.0,365000.0,96.5,44-49,2,0,4.5
+SYN-0987,TRUE,White,Hispanic or Latino,Male,45-54,2,,325000.0,345000.0,96.5,50-60,2,1,
+SYN-0988,TRUE,White,Not Hispanic or Latino,Joint,55-64,3,198.0,385000.0,395000.0,97.37,44-49,2,0,7.75
+SYN-0989,TRUE,White,Not Hispanic or Latino,Female,35-44,2,107.0,245000.0,255000.0,96.5,50-60,2,0,6.75
+SYN-0990,TRUE,White,Hispanic or Latino,Joint,25-34,2,92.0,335000.0,345000.0,96.5,44-49,2,0,4.99
+SYN-0991,TRUE,White,Not Hispanic or Latino,Joint,25-34,2,78.0,265000.0,265000.0,99.446,50-60,1,0,6.625
+SYN-0992,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,101.0,215000.0,345000.0,68.847,44-49,1,0,5.99
+SYN-0993,TRUE,White,Hispanic or Latino,Joint,45-54,1,215.0,575000.0,645000.0,90.0,36-43,2,0,6.625
+SYN-0994,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,120.0,275000.0,355000.0,80.0,<36,2,0,6.625
+SYN-0995,TRUE,White,Hispanic or Latino,Joint,<25,1,157.0,275000.0,325000.0,86.111,<36,2,0,7.375
+SYN-0996,TRUE,White,Ethnicity Not Available,Female,45-54,1,233.0,535000.0,665000.0,80.0,<36,2,0,5.99
+SYN-0997,TRUE,White,Hispanic or Latino,Male,25-34,1,50.0,215000.0,225000.0,97.0,50-60,2,0,6.625
+SYN-0998,TRUE,White,Not Hispanic or Latino,Joint,65-74,1,86.0,395000.0,415000.0,95.0,44-49,2,0,5.998
+SYN-0999,TRUE,White,Hispanic or Latino,Male,35-44,2,100.0,295000.0,305000.0,96.5,50-60,2,0,6.625
+SYN-1000,TRUE,White,Hispanic or Latino,Female,25-34,2,65.0,195000.0,195000.0,101.41,50-60,2,0,7.375
+SYN-1001,TRUE,White,Hispanic or Latino,Male,35-44,1,311.0,515000.0,575000.0,90.0,50-60,2,0,5.999
+SYN-1002,TRUE,White,Hispanic or Latino,Male,45-54,2,67.0,235000.0,235000.0,96.5,44-49,2,0,6.125
+SYN-1003,TRUE,White,Hispanic or Latino,Joint,45-54,1,591.0,455000.0,855000.0,80.0,<36,2,0,7.125
+SYN-1004,TRUE,White,Not Hispanic or Latino,Male,45-54,1,252.0,495000.0,525000.0,95.0,44-49,2,0,6.5
+SYN-1005,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,174.0,385000.0,625000.0,60.0,44-49,2,0,6.375
+SYN-1006,TRUE,White,Hispanic or Latino,Male,25-34,1,102.0,285000.0,305000.0,95.0,<36,2,1,
+SYN-1007,TRUE,White,Not Hispanic or Latino,Male,65-74,1,82.0,245000.0,355000.0,65.753,44-49,2,0,6.625
+SYN-1008,TRUE,White,Not Hispanic or Latino,Male,65-74,3,178.0,625000.0,605000.0,100.0,44-49,2,0,5.35
+SYN-1009,TRUE,White,Hispanic or Latino,Male,25-34,2,137.0,345000.0,355000.0,96.5,36-43,2,0,7.249
+SYN-1010,TRUE,White,Hispanic or Latino,Female,35-44,1,128.0,205000.0,245000.0,79.167,36-43,2,0,6.5
+SYN-1011,TRUE,White,Not Hispanic or Latino,Male,45-54,1,64.0,245000.0,355000.0,70.0,44-49,2,0,4.75
+SYN-1012,TRUE,White,Not Hispanic or Latino,Male,25-34,1,98.0,245000.0,365000.0,69.01,44-49,2,0,5.875
+SYN-1013,TRUE,White,Joint,Joint,25-34,2,77.0,325000.0,335000.0,96.5,>60,2,1,
+SYN-1014,TRUE,White,Not Hispanic or Latino,Female,35-44,1,75.0,165000.0,375000.0,40.238,36-43,2,0,6.875
+SYN-1015,TRUE,White,Hispanic or Latino,Female,35-44,1,86.0,205000.0,255000.0,80.0,36-43,2,0,6.25
+SYN-1016,TRUE,White,Hispanic or Latino,Joint,35-44,1,201.0,335000.0,335000.0,100.0,<36,2,0,6.125
+SYN-1017,TRUE,White,Hispanic or Latino,Joint,<25,2,103.0,395000.0,405000.0,96.5,50-60,2,0,5.875
+SYN-1018,TRUE,White,Hispanic or Latino,Joint,<25,1,69.0,215000.0,235000.0,95.0,44-49,2,0,7.75
+SYN-1019,TRUE,White,Not Hispanic or Latino,Male,<25,2,90.0,265000.0,265000.0,96.5,44-49,2,0,5.625
+SYN-1020,TRUE,White,Not Hispanic or Latino,Male,45-54,1,55.0,245000.0,275000.0,88.188,36-43,2,0,6.5
+SYN-1021,TRUE,White,Hispanic or Latino,Joint,25-34,2,85.0,275000.0,285000.0,96.5,44-49,2,0,6.0
+SYN-1022,TRUE,White,Not Hispanic or Latino,Joint,>74,1,117.0,355000.0,485000.0,72.755,36-43,2,0,6.5
+SYN-1023,TRUE,White,Hispanic or Latino,Male,55-64,2,60.0,255000.0,265000.0,96.5,50-60,2,0,4.5
+SYN-1024,TRUE,White,Not Hispanic or Latino,Female,25-34,1,114.0,305000.0,325000.0,96.5,36-43,2,0,6.999
+SYN-1025,TRUE,White,Not Hispanic or Latino,Joint,<25,1,107.0,275000.0,365000.0,76.712,36-43,2,0,6.5
+SYN-1026,TRUE,White,Hispanic or Latino,Female,25-34,2,67.0,125000.0,145000.0,95.0,<36,2,0,5.625
+SYN-1027,TRUE,White,Hispanic or Latino,Joint,55-64,2,57.0,345000.0,385000.0,84.962,>60,2,1,
+SYN-1028,TRUE,White,Not Hispanic or Latino,Female,25-34,1,136.0,375000.0,395000.0,97.0,44-49,2,0,6.5
+SYN-1029,TRUE,White,Hispanic or Latino,Male,<25,1,330.0,265000.0,385000.0,68.421,<36,2,0,7.5
+SYN-1030,TRUE,White,Not Hispanic or Latino,Female,35-44,2,81.0,315000.0,315000.0,96.5,50-60,2,0,4.99
+SYN-1031,TRUE,White,Not Hispanic or Latino,Joint,35-44,2,209.0,325000.0,315000.0,96.5,<36,2,0,6.75
+SYN-1032,TRUE,White,Not Hispanic or Latino,Joint,55-64,1,194.0,725000.0,775000.0,94.286,44-49,2,0,6.625
+SYN-1033,TRUE,White,Not Hispanic or Latino,Male,45-54,1,142.0,315000.0,455000.0,70.0,<36,2,0,6.625
+SYN-1034,TRUE,White,Hispanic or Latino,Male,45-54,1,181.0,405000.0,625000.0,57.0,50-60,2,0,7.999
+SYN-1035,TRUE,White,Not Hispanic or Latino,Female,25-34,1,90.0,295000.0,335000.0,88.0,36-43,2,0,6.625
+SYN-1036,TRUE,White,Hispanic or Latino,Female,55-64,1,148.0,75000.0,335000.0,19.916,44-49,2,0,6.25
+SYN-1037,TRUE,White,Not Hispanic or Latino,Male,35-44,1,144.0,285000.0,375000.0,75.0,36-43,2,0,7.375
+SYN-1038,TRUE,White,Not Hispanic or Latino,Female,25-34,1,306.0,135000.0,315000.0,43.728,36-43,2,0,5.25
+SYN-1039,TRUE,White,Not Hispanic or Latino,Male,25-34,1,96.0,285000.0,305000.0,95.0,44-49,2,0,5.25
+SYN-1040,TRUE,White,Not Hispanic or Latino,Male,45-54,1,75.0,465000.0,665000.0,69.697,>60,2,0,6.75
+SYN-1041,TRUE,White,Hispanic or Latino,Female,45-54,1,,175000.0,,,missing,2,0,9.5
+SYN-1042,TRUE,White,Hispanic or Latino,Joint,45-54,1,120.0,405000.0,585000.0,70.0,36-43,2,0,5.75
+SYN-1043,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,175.0,615000.0,725000.0,85.0,44-49,2,1,
+SYN-1044,TRUE,White,Hispanic or Latino,Male,25-34,1,146.0,315000.0,365000.0,86.111,<36,2,0,7.875
+SYN-1045,TRUE,White,Joint,Joint,25-34,1,150.0,335000.0,345000.0,95.0,<36,2,0,7.25
+SYN-1046,TRUE,White,Not Hispanic or Latino,Female,45-54,1,153.0,375000.0,595000.0,64.66,36-43,1,0,7.625
+SYN-1047,TRUE,White,Hispanic or Latino,Joint,35-44,2,99.0,295000.0,305000.0,96.5,44-49,2,0,6.625
+SYN-1048,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,247.0,685000.0,855000.0,80.0,<36,2,0,5.75
+SYN-1049,TRUE,White,Not Hispanic or Latino,Female,65-74,1,48.0,105000.0,315000.0,33.006,50-60,2,1,
+SYN-1050,TRUE,White,Hispanic or Latino,Male,35-44,1,135.0,445000.0,555000.0,80.0,44-49,2,1,
+SYN-1051,TRUE,White,Not Hispanic or Latino,Male,35-44,1,123.0,335000.0,425000.0,80.0,44-49,2,0,6.5
+SYN-1052,TRUE,White,Not Hispanic or Latino,Male,>74,1,101.0,295000.0,485000.0,60.0,44-49,2,0,7.75
+SYN-1053,TRUE,White,Hispanic or Latino,Female,25-34,2,72.0,215000.0,215000.0,98.464,36-43,2,1,
+SYN-1054,TRUE,White,Hispanic or Latino,Male,25-34,1,268.0,545000.0,555000.0,95.0,36-43,2,1,
+SYN-1055,TRUE,White,Hispanic or Latino,Female,25-34,2,150.0,385000.0,395000.0,96.5,50-60,2,0,6.0
+SYN-1056,TRUE,White,Not Hispanic or Latino,Joint,<25,1,201.0,285000.0,315000.0,90.0,44-49,2,0,6.5
+SYN-1057,TRUE,White,Not Hispanic or Latino,Female,25-34,1,75.0,255000.0,285000.0,95.0,36-43,2,0,5.999
+SYN-1058,TRUE,White,Hispanic or Latino,Male,35-44,2,90.0,335000.0,335000.0,96.5,50-60,2,0,5.375
+SYN-1059,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,467.0,725000.0,955000.0,77.26,<36,2,0,6.99
+SYN-1060,TRUE,White,Not Hispanic or Latino,Female,35-44,1,85.0,245000.0,265000.0,97.85,44-49,2,0,7.375
+SYN-1061,TRUE,White,Not Hispanic or Latino,Male,45-54,1,436.0,725000.0,755000.0,95.0,36-43,2,0,6.25
+SYN-1062,TRUE,White,Joint,Joint,55-64,2,89.0,315000.0,315000.0,98.46,36-43,2,0,7.124
+SYN-1063,TRUE,White,Hispanic or Latino,Joint,25-34,3,153.0,395000.0,395000.0,100.0,50-60,2,0,5.75
+SYN-1064,TRUE,White,Ethnicity Not Available,Female,25-34,1,174.0,495000.0,555000.0,90.0,36-43,2,0,6.625
+SYN-1065,TRUE,White,Hispanic or Latino,Male,45-54,1,237.0,285000.0,355000.0,80.0,44-49,2,0,6.25
+SYN-1066,TRUE,White,Hispanic or Latino,Joint,25-34,2,92.0,285000.0,295000.0,94.77,50-60,2,0,7.5
+SYN-1067,TRUE,White,Not Hispanic or Latino,Male,25-34,1,172.0,525000.0,705000.0,76.122,44-49,2,0,7.625
+SYN-1068,TRUE,White,Not Hispanic or Latino,Male,35-44,1,126.0,495000.0,615000.0,80.0,36-43,2,0,6.625
+SYN-1069,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,467.0,595000.0,745000.0,80.0,<36,2,0,6.75
+SYN-1070,TRUE,White,Hispanic or Latino,Female,25-34,2,41.0,75000.0,,,missing,2,1,
+SYN-1071,TRUE,White,Ethnicity Not Available,Male,35-44,2,136.0,365000.0,395000.0,90.0,50-60,2,0,6.25
+SYN-1072,TRUE,White,Ethnicity Not Available,Joint,25-34,1,178.0,325000.0,405000.0,80.0,36-43,2,0,4.99
+SYN-1073,TRUE,White,Hispanic or Latino,Female,35-44,1,62.0,245000.0,315000.0,80.0,44-49,2,0,7.375
+SYN-1074,TRUE,White,Hispanic or Latino,Male,35-44,2,92.0,335000.0,335000.0,96.5,50-60,2,0,6.25
+SYN-1075,TRUE,White,Not Hispanic or Latino,Female,25-34,2,67.0,275000.0,285000.0,96.5,36-43,2,0,6.75
+SYN-1076,TRUE,White,Hispanic or Latino,Joint,25-34,1,128.0,345000.0,425000.0,,<36,2,0,6.375
+SYN-1077,TRUE,White,Ethnicity Not Available,Joint,35-44,1,97.0,255000.0,375000.0,70.0,44-49,1,0,7.125
+SYN-1078,TRUE,White,Hispanic or Latino,Male,<25,2,96.0,295000.0,295000.0,99.446,50-60,2,0,6.875
+SYN-1079,TRUE,White,Not Hispanic or Latino,Male,25-34,3,149.0,665000.0,685000.0,100.0,50-60,2,0,7.5
+SYN-1080,TRUE,White,Not Hispanic or Latino,Male,25-34,1,215.0,455000.0,475000.0,95.0,<36,2,0,6.375
+SYN-1081,TRUE,White,Hispanic or Latino,Male,35-44,2,43.0,195000.0,235000.0,85.0,44-49,2,0,4.875
+SYN-1082,TRUE,White,Hispanic or Latino,Male,45-54,1,289.0,395000.0,885000.0,47.059,<36,2,0,6.125
+SYN-1083,TRUE,White,Hispanic or Latino,Joint,35-44,2,89.0,265000.0,275000.0,99.45,36-43,2,1,
+SYN-1084,TRUE,White,Not Hispanic or Latino,Joint,45-54,2,158.0,315000.0,325000.0,95.0,<36,2,1,
+SYN-1085,TRUE,White,Joint,Joint,55-64,1,55.0,265000.0,285000.0,90.0,>60,2,1,
+SYN-1086,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,273.0,415000.0,435000.0,95.0,36-43,2,0,7.375
+SYN-1087,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,97.0,295000.0,355000.0,83.329,44-49,2,0,11.125
+SYN-1088,TRUE,White,Hispanic or Latino,Male,25-34,2,106.0,485000.0,595000.0,90.78,50-60,2,0,6.875
+SYN-1089,TRUE,White,Hispanic or Latino,Male,25-34,2,174.0,355000.0,355000.0,96.5,36-43,2,0,5.5
+SYN-1090,TRUE,White,Not Hispanic or Latino,Male,25-34,2,72.0,295000.0,305000.0,96.5,44-49,2,0,5.5
+SYN-1091,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,262.0,355000.0,435000.0,85.0,<36,2,0,6.499
+SYN-1092,TRUE,White,Hispanic or Latino,Joint,35-44,2,72.0,225000.0,225000.0,96.5,50-60,2,0,6.802
+SYN-1093,TRUE,White,Hispanic or Latino,Male,25-34,2,90.0,235000.0,245000.0,96.5,50-60,2,0,5.125
+SYN-1094,TRUE,White,Hispanic or Latino,Female,25-34,1,78.0,295000.0,285000.0,100.0,44-49,2,0,6.375
+SYN-1095,TRUE,White,Hispanic or Latino,Joint,35-44,2,69.0,285000.0,295000.0,96.5,50-60,2,0,5.5
+SYN-1096,TRUE,White,Not Hispanic or Latino,Male,45-54,2,129.0,435000.0,445000.0,96.5,44-49,2,0,6.625
+SYN-1097,TRUE,White,Joint,Joint,35-44,3,249.0,745000.0,725000.0,82.46,50-60,2,0,8.625
+SYN-1098,TRUE,White,Joint,Joint,25-34,1,180.0,375000.0,395000.0,95.0,<36,2,0,6.625
+SYN-1099,TRUE,White,Hispanic or Latino,Male,35-44,2,90.0,335000.0,335000.0,96.5,50-60,2,0,5.5
+SYN-1100,TRUE,White,Not Hispanic or Latino,Female,65-74,1,165.0,455000.0,745000.0,60.474,44-49,2,0,6.125
+SYN-1101,TRUE,White,Not Hispanic or Latino,Joint,25-34,2,88.0,335000.0,345000.0,98.464,50-60,2,0,6.75
+SYN-1102,TRUE,White,Hispanic or Latino,Female,25-34,2,86.0,285000.0,295000.0,96.5,50-60,2,0,7.0
+SYN-1103,TRUE,White,Not Hispanic or Latino,Male,45-54,2,100.0,425000.0,435000.0,96.5,44-49,2,1,
+SYN-1104,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,171.0,335000.0,455000.0,76.99,36-43,2,0,6.99
+SYN-1105,TRUE,White,Hispanic or Latino,Joint,35-44,2,106.0,365000.0,375000.0,96.5,36-43,2,1,
+SYN-1106,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,332.0,325000.0,625000.0,52.0,<36,2,0,6.375
+SYN-1107,TRUE,White,Joint,Joint,45-54,1,250.0,455000.0,605000.0,71.421,<36,2,0,5.99
+SYN-1108,TRUE,White,Not Hispanic or Latino,Male,<25,1,557.0,225000.0,285000.0,79.85,<36,2,0,4.99
+SYN-1109,TRUE,White,Hispanic or Latino,Female,25-34,1,84.0,385000.0,395000.0,96.5,50-60,2,0,4.875
+SYN-1110,TRUE,White,Not Hispanic or Latino,Joint,65-74,1,120.0,195000.0,415000.0,46.341,44-49,2,0,5.5
+SYN-1111,TRUE,White,Hispanic or Latino,Female,55-64,2,81.0,295000.0,365000.0,80.0,44-49,2,0,6.75
+SYN-1112,TRUE,White,Hispanic or Latino,Male,45-54,2,67.0,275000.0,275000.0,96.5,50-60,2,0,5.375
+SYN-1113,TRUE,White,Not Hispanic or Latino,Male,<25,2,74.0,275000.0,295000.0,93.872,50-60,2,1,
+SYN-1114,TRUE,White,Not Hispanic or Latino,Female,65-74,1,140.0,315000.0,355000.0,90.0,44-49,2,1,
+SYN-1115,TRUE,White,Not Hispanic or Latino,Male,55-64,1,171.0,335000.0,455000.0,73.33,44-49,1,0,7.625
+SYN-1116,TRUE,White,Hispanic or Latino,Male,35-44,2,94.0,325000.0,335000.0,96.5,50-60,2,0,5.5
+SYN-1117,TRUE,White,Not Hispanic or Latino,Male,<25,1,114.0,245000.0,315000.0,80.0,<36,2,0,5.5
+SYN-1118,TRUE,White,Hispanic or Latino,Joint,35-44,1,457.0,305000.0,765000.0,40.343,<36,2,0,6.75
+SYN-1119,TRUE,White,Not Hispanic or Latino,Male,25-34,1,85.0,325000.0,345000.0,95.0,36-43,2,0,5.625
+SYN-1120,TRUE,White,Not Hispanic or Latino,Female,55-64,1,169.0,265000.0,385000.0,69.87,<36,2,0,5.875
+SYN-1121,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,139.0,645000.0,875000.0,73.89,44-49,2,0,7.125
+SYN-1122,TRUE,White,Hispanic or Latino,Joint,35-44,2,105.0,295000.0,305000.0,98.46,50-60,2,1,
+SYN-1123,TRUE,White,Not Hispanic or Latino,Female,45-54,1,87.0,205000.0,295000.0,70.17,36-43,2,0,5.5
+SYN-1124,TRUE,White,Not Hispanic or Latino,Male,35-44,1,114.0,425000.0,455000.0,93.39,44-49,2,0,6.99
+SYN-1125,TRUE,White,Not Hispanic or Latino,Male,25-34,1,192.0,315000.0,415000.0,80.0,<36,2,0,5.92
+SYN-1126,TRUE,White,Not Hispanic or Latino,Male,35-44,1,126.0,255000.0,355000.0,71.429,<36,2,0,4.75
+SYN-1127,TRUE,White,Not Hispanic or Latino,Female,35-44,1,175.0,355000.0,395000.0,90.0,36-43,2,0,6.5
+SYN-1128,TRUE,White,Hispanic or Latino,Male,<25,1,50.0,145000.0,325000.0,43.662,36-43,2,0,4.99
+SYN-1129,TRUE,White,Not Hispanic or Latino,Male,35-44,2,92.0,385000.0,395000.0,96.5,50-60,2,0,4.99
+SYN-1130,TRUE,White,Hispanic or Latino,Female,25-34,2,45.0,185000.0,235000.0,80.0,50-60,2,0,5.944
+SYN-1131,TRUE,White,Not Hispanic or Latino,Male,25-34,1,185.0,605000.0,645000.0,95.0,36-43,2,0,6.5
+SYN-1132,TRUE,White,Hispanic or Latino,Male,65-74,3,59.0,195000.0,485000.0,38.776,50-60,1,1,
+SYN-1133,TRUE,White,Not Hispanic or Latino,Male,25-34,1,65.0,235000.0,255000.0,97.0,36-43,2,0,6.125
+SYN-1134,TRUE,White,Hispanic or Latino,Female,35-44,2,88.0,265000.0,275000.0,95.0,50-60,2,0,4.99
+SYN-1135,TRUE,White,Not Hispanic or Latino,Female,25-34,1,100.0,305000.0,325000.0,95.0,44-49,2,0,6.625
+SYN-1136,TRUE,White,Not Hispanic or Latino,Male,45-54,1,146.0,375000.0,485000.0,75.0,36-43,2,0,6.499
+SYN-1137,TRUE,White,Hispanic or Latino,Female,45-54,1,71.0,125000.0,375000.0,32.432,36-43,2,0,7.375
+SYN-1138,TRUE,White,Not Hispanic or Latino,Female,55-64,1,120.0,355000.0,475000.0,75.0,36-43,1,0,6.625
+SYN-1139,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,262.0,645000.0,715000.0,90.0,36-43,2,0,5.875
+SYN-1140,TRUE,White,Hispanic or Latino,Female,25-34,2,49.0,155000.0,205000.0,80.0,50-60,2,0,6.375
+SYN-1141,TRUE,White,Not Hispanic or Latino,Female,55-64,2,130.0,485000.0,495000.0,95.768,36-43,2,0,4.25
+SYN-1142,TRUE,White,Hispanic or Latino,Male,35-44,1,172.0,495000.0,515000.0,95.0,44-49,2,0,5.625
+SYN-1143,TRUE,White,Hispanic or Latino,Joint,25-34,1,127.0,315000.0,355000.0,90.0,36-43,2,0,8.0
+SYN-1144,TRUE,White,Not Hispanic or Latino,Male,65-74,3,104.0,415000.0,405000.0,,50-60,2,0,6.625
+SYN-1145,TRUE,White,Not Hispanic or Latino,Joint,>74,1,95.0,155000.0,385000.0,40.0,44-49,2,0,5.5
+SYN-1146,TRUE,White,Ethnicity Not Available,Male,35-44,1,400.0,1475000.0,1525000.0,80.0,36-43,1,0,5.75
+SYN-1147,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,120.0,395000.0,495000.0,80.0,<36,2,0,6.5
+SYN-1148,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,,325000.0,345000.0,95.0,44-49,2,0,6.5
+SYN-1149,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,159.0,295000.0,485000.0,59.759,44-49,2,0,5.625
+SYN-1150,TRUE,White,Hispanic or Latino,Joint,25-34,2,128.0,435000.0,475000.0,95.0,36-43,2,0,6.125
+SYN-1151,TRUE,White,Not Hispanic or Latino,Joint,35-44,1,98.0,275000.0,355000.0,78.571,36-43,2,0,11.125
+SYN-1152,TRUE,White,Hispanic or Latino,Female,35-44,1,165.0,325000.0,405000.0,80.0,36-43,2,0,7.625
+SYN-1153,TRUE,White,Hispanic or Latino,Female,35-44,1,102.0,305000.0,405000.0,75.0,36-43,2,0,7.875
+SYN-1154,TRUE,White,Not Hispanic or Latino,Female,25-34,1,79.0,215000.0,275000.0,80.0,36-43,2,0,5.5
+SYN-1155,TRUE,White,Not Hispanic or Latino,Female,45-54,2,75.0,275000.0,285000.0,96.5,50-60,2,0,4.99
+SYN-1156,TRUE,White,Hispanic or Latino,Female,25-34,1,141.0,255000.0,355000.0,71.429,<36,2,0,6.875
+SYN-1157,TRUE,White,Not Hispanic or Latino,Female,35-44,1,485.0,935000.0,935000.0,100.0,<36,2,0,6.3
+SYN-1158,TRUE,White,Not Hispanic or Latino,Female,35-44,1,72.0,225000.0,225000.0,97.0,36-43,2,0,6.875
+SYN-1159,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,168.0,325000.0,415000.0,80.0,44-49,2,0,7.49
+SYN-1160,TRUE,White,Joint,Joint,35-44,2,118.0,265000.0,275000.0,96.5,36-43,2,0,5.5
+SYN-1161,TRUE,White,Not Hispanic or Latino,Joint,65-74,1,367.0,565000.0,595000.0,95.0,<36,2,0,6.999
+SYN-1162,TRUE,White,Not Hispanic or Latino,Male,45-54,2,84.0,225000.0,235000.0,96.5,50-60,2,0,6.25
+SYN-1163,TRUE,White,Hispanic or Latino,Joint,65-74,2,64.0,225000.0,485000.0,72.73,50-60,2,0,6.625
+SYN-1164,TRUE,White,Hispanic or Latino,Joint,25-34,1,154.0,295000.0,325000.0,90.0,<36,2,0,6.125
+SYN-1165,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,157.0,385000.0,415000.0,95.0,36-43,2,0,7.125
+SYN-1166,TRUE,White,Not Hispanic or Latino,Joint,25-34,2,202.0,455000.0,475000.0,96.5,50-60,2,0,6.25
+SYN-1167,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,440.0,865000.0,945000.0,90.0,36-43,2,0,5.875
+SYN-1168,TRUE,White,Hispanic or Latino,Male,35-44,2,130.0,295000.0,295000.0,101.5,36-43,2,0,8.5
+SYN-1169,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,235.0,675000.0,855000.0,80.0,<36,2,0,6.75
+SYN-1170,TRUE,White,Hispanic or Latino,Female,25-34,1,100.0,305000.0,315000.0,100.0,36-43,2,0,5.875
+SYN-1171,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,155.0,295000.0,525000.0,60.0,<36,1,0,5.25
+SYN-1172,TRUE,White,Hispanic or Latino,Female,45-54,1,106.0,375000.0,385000.0,96.92,36-43,2,0,5.25
+SYN-1173,TRUE,White,Not Hispanic or Latino,Male,35-44,1,175.0,485000.0,505000.0,96.585,<36,2,0,6.125
+SYN-1174,TRUE,White,Hispanic or Latino,Female,55-64,1,60.0,265000.0,325000.0,80.0,44-49,2,0,6.75
+SYN-1175,TRUE,White,Not Hispanic or Latino,Male,55-64,1,220.0,435000.0,455000.0,95.0,<36,1,0,5.75
+SYN-1176,TRUE,White,Hispanic or Latino,Joint,35-44,1,115.0,295000.0,355000.0,85.0,<36,2,0,5.5
+SYN-1177,TRUE,White,Not Hispanic or Latino,Joint,25-34,1,213.0,315000.0,395000.0,80.0,<36,2,0,7.375
+SYN-1178,TRUE,White,Hispanic or Latino,Joint,45-54,1,166.0,465000.0,565000.0,90.0,36-43,2,0,6.99
+SYN-1179,TRUE,White,Not Hispanic or Latino,Male,35-44,1,175.0,515000.0,735000.0,70.0,50-60,2,1,
+SYN-1180,TRUE,White,Hispanic or Latino,Female,25-34,2,41.0,125000.0,155000.0,95.0,50-60,2,0,6.25
+SYN-1181,TRUE,White,Hispanic or Latino,Female,25-34,2,45.0,155000.0,165000.0,89.489,44-49,2,0,5.375
+SYN-1182,TRUE,White,Joint,Joint,25-34,1,110.0,255000.0,315000.0,79.401,<36,2,0,4.99
+SYN-1183,TRUE,White,Not Hispanic or Latino,Joint,>74,1,65.0,275000.0,305000.0,90.0,44-49,2,0,5.875
+SYN-1184,TRUE,White,Hispanic or Latino,Joint,25-34,1,210.0,435000.0,465000.0,,<36,2,0,6.49
+SYN-1185,TRUE,White,Hispanic or Latino,Female,25-34,2,85.0,295000.0,305000.0,96.5,50-60,2,0,5.99
+SYN-1186,TRUE,White,Not Hispanic or Latino,Male,35-44,1,152.0,355000.0,375000.0,95.0,36-43,1,0,5.625
+SYN-1187,TRUE,White,Not Hispanic or Latino,Female,55-64,1,142.0,375000.0,465000.0,80.0,44-49,2,0,7.375
+SYN-1188,TRUE,White,Hispanic or Latino,Female,45-54,2,91.0,315000.0,325000.0,96.5,50-60,2,0,4.99
+SYN-1189,TRUE,White,Hispanic or Latino,Female,35-44,1,138.0,235000.0,325000.0,69.788,<36,2,0,6.45
+SYN-1190,TRUE,White,Not Hispanic or Latino,Female,55-64,1,67.0,295000.0,305000.0,97.0,44-49,2,0,5.99
+SYN-1191,TRUE,White,Hispanic or Latino,Joint,35-44,1,156.0,415000.0,515000.0,80.0,36-43,2,0,5.875
+SYN-1192,TRUE,White,Hispanic or Latino,Joint,55-64,2,102.0,315000.0,325000.0,96.5,36-43,2,0,7.0
+SYN-1193,TRUE,White,Not Hispanic or Latino,Male,25-34,1,153.0,515000.0,555000.0,95.0,44-49,2,0,6.875
+SYN-1194,TRUE,White,Not Hispanic or Latino,Female,45-54,1,127.0,425000.0,545000.0,79.439,44-49,2,0,6.99
+SYN-1195,TRUE,White,Hispanic or Latino,Male,45-54,2,105.0,395000.0,415000.0,96.5,50-60,2,0,6.625
+SYN-1196,TRUE,White,Not Hispanic or Latino,Joint,45-54,1,163.0,255000.0,345000.0,75.0,36-43,2,0,6.375
+SYN-1197,TRUE,White,Hispanic or Latino,Joint,25-34,1,160.0,215000.0,165000.0,100.0,36-43,2,0,6.575
+SYN-1198,TRUE,White,Not Hispanic or Latino,Male,45-54,2,129.0,435000.0,445000.0,96.5,44-49,1,0,6.0
+SYN-1199,TRUE,White,Hispanic or Latino,Joint,25-34,1,120.0,325000.0,405000.0,80.0,36-43,2,0,6.624
+SYN-1200,TRUE,White,Hispanic or Latino,Joint,25-34,2,78.0,365000.0,375000.0,99.446,>60,2,1,
+SYN-1201,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,1,124.0,235000.0,415000.0,55.947,<36,2,0,6.25
+SYN-1202,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,86.0,305000.0,315000.0,98.94,36-43,2,0,5.875
+SYN-1203,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,2,102.0,335000.0,355000.0,95.0,50-60,2,0,5.5
+SYN-1204,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,1,362.0,495000.0,635000.0,80.0,<36,2,0,6.125
+SYN-1205,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,149.0,315000.0,415000.0,80.0,36-43,2,0,7.375
+SYN-1206,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,1,45.0,165000.0,265000.0,63.0,44-49,1,0,5.75
+SYN-1207,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,2,136.0,475000.0,535000.0,86.92,36-43,2,0,6.25
+SYN-1208,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,67.0,295000.0,335000.0,90.0,44-49,2,0,6.5
+SYN-1209,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,126.0,305000.0,305000.0,96.5,44-49,2,0,5.875
+SYN-1210,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,97.0,395000.0,395000.0,96.5,50-60,2,0,5.5
+SYN-1211,TRUE,Black or African American,Ethnicity Not Available,Female,45-54,2,87.0,375000.0,385000.0,95.0,50-60,2,1,
+SYN-1212,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,52.0,215000.0,315000.0,70.0,>60,2,1,
+SYN-1213,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,179.0,305000.0,355000.0,85.714,<36,2,0,5.5
+SYN-1214,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,2,112.0,365000.0,375000.0,96.5,50-60,2,0,5.625
+SYN-1215,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,87.0,385000.0,395000.0,96.5,50-60,2,0,4.99
+SYN-1216,TRUE,Black or African American,Not Hispanic or Latino,Female,65-74,2,148.0,355000.0,435000.0,80.92,50-60,2,1,
+SYN-1217,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,1,210.0,385000.0,485000.0,80.0,<36,2,0,8.25
+SYN-1218,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,1,110.0,215000.0,345000.0,68.84,<36,2,0,6.875
+SYN-1219,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,62.0,255000.0,255000.0,96.5,50-60,2,0,4.99
+SYN-1220,TRUE,Black or African American,Not Hispanic or Latino,Female,65-74,1,272.0,725000.0,1085000.0,67.0,44-49,2,0,6.99
+SYN-1221,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,249.0,345000.0,365000.0,95.0,<36,2,0,6.125
+SYN-1222,TRUE,Black or African American,Ethnicity Not Available,Male,35-44,3,109.0,435000.0,435000.0,100.0,36-43,2,0,5.625
+SYN-1223,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,93.0,435000.0,545000.0,80.0,>60,2,1,
+SYN-1224,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,135.0,485000.0,505000.0,93.47,36-43,2,0,6.25
+SYN-1225,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,104.0,375000.0,385000.0,97.0,44-49,2,0,5.75
+SYN-1226,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,68.0,235000.0,235000.0,96.5,50-60,2,0,7.25
+SYN-1227,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,54.0,355000.0,355000.0,96.5,>60,2,1,
+SYN-1228,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,118.0,305000.0,315000.0,98.19,44-49,2,0,6.625
+SYN-1229,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,81.0,345000.0,355000.0,96.057,50-60,2,0,4.99
+SYN-1230,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,1,152.0,465000.0,505000.0,95.0,36-43,2,0,5.75
+SYN-1231,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,3,96.0,285000.0,295000.0,100.0,36-43,2,1,
+SYN-1232,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,498.0,555000.0,825000.0,95.0,44-49,2,0,6.875
+SYN-1233,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,277.0,1105000.0,1455000.0,70.0,44-49,1,0,6.0
+SYN-1234,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,86.0,355000.0,355000.0,96.5,50-60,2,0,4.99
+SYN-1235,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,109.0,405000.0,465000.0,83.871,50-60,2,0,5.25
+SYN-1236,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,1,89.0,345000.0,465000.0,75.0,44-49,2,0,5.25
+SYN-1237,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,217.0,585000.0,725000.0,80.0,36-43,2,1,
+SYN-1238,TRUE,Black or African American,Not Hispanic or Latino,Male,65-74,3,75.0,215000.0,245000.0,100.0,50-60,2,0,5.75
+SYN-1239,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,114.0,255000.0,255000.0,96.5,44-49,2,0,6.75
+SYN-1240,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,96.0,285000.0,315000.0,89.063,<36,2,1,
+SYN-1241,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,125.0,425000.0,535000.0,80.0,44-49,2,0,5.999
+SYN-1242,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,1,105.0,175000.0,245000.0,75.0,<36,2,0,5.999
+SYN-1243,TRUE,Black or African American,Joint,Joint,35-44,1,,335000.0,345000.0,95.0,36-43,2,0,5.25
+SYN-1244,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,2,68.0,275000.0,285000.0,96.5,44-49,2,0,5.5
+SYN-1245,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,3,123.0,305000.0,295000.0,99.119,36-43,2,0,5.5
+SYN-1246,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,,405000.0,405000.0,96.5,<36,2,1,
+SYN-1247,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,2,106.0,325000.0,335000.0,96.5,50-60,2,0,5.5
+SYN-1248,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,147.0,415000.0,415000.0,100.0,36-43,2,0,5.75
+SYN-1249,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,311.0,645000.0,915000.0,75.0,<36,2,0,7.375
+SYN-1250,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,91.0,345000.0,355000.0,96.5,50-60,1,0,6.5
+SYN-1251,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,231.0,715000.0,785000.0,90.0,44-49,2,0,5.25
+SYN-1252,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,268.0,665000.0,715000.0,95.0,36-43,2,1,
+SYN-1253,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,1,168.0,515000.0,545000.0,95.0,36-43,2,0,6.875
+SYN-1254,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,119.0,295000.0,305000.0,96.5,<36,2,0,5.75
+SYN-1255,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,3,86.0,255000.0,245000.0,100.0,36-43,2,0,5.625
+SYN-1256,TRUE,Black or African American,Free Form Text Only,Joint,35-44,2,138.0,235000.0,255000.0,90.0,<36,2,1,
+SYN-1257,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,2,173.0,395000.0,405000.0,96.5,36-43,2,0,6.75
+SYN-1258,TRUE,Black or African American,Ethnicity Not Available,Female,35-44,1,125.0,435000.0,445000.0,95.0,44-49,2,0,6.624
+SYN-1259,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,157.0,365000.0,455000.0,80.0,<36,2,0,5.5
+SYN-1260,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,173.0,375000.0,385000.0,96.5,50-60,2,0,7.0
+SYN-1261,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,64.0,245000.0,255000.0,97.0,44-49,2,0,6.5
+SYN-1262,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,151.0,375000.0,385000.0,96.5,>60,2,1,
+SYN-1263,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,97.0,325000.0,335000.0,95.0,44-49,1,0,5.75
+SYN-1264,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,270.0,435000.0,735000.0,58.17,<36,2,0,5.99
+SYN-1265,TRUE,Black or African American,Not Hispanic or Latino,Joint,65-74,2,109.0,305000.0,315000.0,96.5,50-60,2,0,5.25
+SYN-1266,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,96.0,375000.0,375000.0,96.5,36-43,2,0,5.625
+SYN-1267,TRUE,Black or African American,Not Hispanic or Latino,Female,<25,2,89.0,305000.0,305000.0,96.5,36-43,2,0,4.99
+SYN-1268,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,164.0,555000.0,735000.0,74.904,44-49,2,0,6.49
+SYN-1269,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,3,204.0,435000.0,435000.0,100.0,36-43,2,0,6.1
+SYN-1270,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,84.0,295000.0,295000.0,96.5,50-60,2,0,6.125
+SYN-1271,TRUE,Black or African American,Not Hispanic or Latino,Male,>74,3,88.0,215000.0,225000.0,100.0,50-60,1,0,6.75
+SYN-1272,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,3,162.0,495000.0,485000.0,100.0,44-49,2,0,5.77
+SYN-1273,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,79.0,365000.0,375000.0,95.0,44-49,2,0,4.99
+SYN-1274,TRUE,Black or African American,Not Hispanic or Latino,Joint,>74,1,199.0,415000.0,405000.0,100.0,36-43,2,0,5.999
+SYN-1275,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,232.0,425000.0,425000.0,96.5,<36,2,0,6.625
+SYN-1276,TRUE,Black or African American,Not Hispanic or Latino,Male,65-74,3,92.0,265000.0,255000.0,100.0,44-49,2,0,6.25
+SYN-1277,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,119.0,345000.0,385000.0,96.5,36-43,2,0,4.99
+SYN-1278,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,2,135.0,355000.0,365000.0,96.5,36-43,2,0,6.375
+SYN-1279,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,60.0,275000.0,275000.0,96.5,50-60,2,0,5.0
+SYN-1280,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,1,36.0,175000.0,225000.0,69.125,44-49,2,0,7.5
+SYN-1281,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,161.0,495000.0,625000.0,80.0,36-43,2,0,5.875
+SYN-1282,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,118.0,325000.0,335000.0,96.5,50-60,2,0,7.125
+SYN-1283,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,123.0,415000.0,425000.0,96.5,50-60,2,0,5.375
+SYN-1284,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,164.0,435000.0,435000.0,95.0,50-60,2,0,6.25
+SYN-1285,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,80.0,325000.0,355000.0,92.286,50-60,2,0,4.99
+SYN-1286,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,195.0,335000.0,345000.0,95.0,<36,2,0,7.125
+SYN-1287,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,3,246.0,525000.0,555000.0,87.435,<36,2,0,6.625
+SYN-1288,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,1,63.0,105000.0,275000.0,63.0,36-43,2,0,5.75
+SYN-1289,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,71.0,275000.0,285000.0,95.0,50-60,2,1,
+SYN-1290,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,135.0,485000.0,495000.0,95.768,<36,2,0,6.25
+SYN-1291,TRUE,Black or African American,Not Hispanic or Latino,Male,65-74,1,77.0,295000.0,365000.0,80.0,44-49,1,0,5.625
+SYN-1292,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,2,188.0,525000.0,615000.0,72.684,>60,2,1,
+SYN-1293,TRUE,Black or African American,Not Hispanic or Latino,Male,65-74,1,145.0,465000.0,675000.0,69.697,36-43,2,0,5.625
+SYN-1294,TRUE,Black or African American,Not Hispanic or Latino,Male,65-74,2,69.0,165000.0,245000.0,60.0,<36,2,0,5.5
+SYN-1295,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,2,97.0,305000.0,305000.0,98.464,50-60,2,0,7.625
+SYN-1296,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,82.0,305000.0,315000.0,96.5,>60,2,1,
+SYN-1297,TRUE,Black or African American,Not Hispanic or Latino,Female,65-74,1,131.0,195000.0,295000.0,66.603,36-43,2,0,5.99
+SYN-1298,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,93.0,265000.0,265000.0,100.0,<36,2,0,5.75
+SYN-1299,TRUE,Black or African American,Not Hispanic or Latino,Male,65-74,3,71.0,215000.0,275000.0,26.32,44-49,2,0,6.99
+SYN-1300,TRUE,Black or African American,Ethnicity Not Available,Male,35-44,1,82.0,185000.0,205000.0,90.0,36-43,2,0,7.625
+SYN-1301,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,2,152.0,265000.0,275000.0,96.5,44-49,2,0,7.75
+SYN-1302,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,204.0,675000.0,855000.0,80.25,36-43,2,0,10.0
+SYN-1303,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,2,146.0,475000.0,505000.0,90.0,36-43,2,0,6.25
+SYN-1304,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,143.0,415000.0,,,36-43,2,1,
+SYN-1305,TRUE,Black or African American,Ethnicity Not Available,Joint,35-44,2,121.0,475000.0,635000.0,54.226,50-60,2,0,5.5
+SYN-1306,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,3,76.0,275000.0,275000.0,100.0,44-49,2,0,4.25
+SYN-1307,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,498.0,535000.0,965000.0,57.145,<36,2,0,8.5
+SYN-1308,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,64.0,245000.0,305000.0,80.0,36-43,2,0,5.75
+SYN-1309,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,3,101.0,545000.0,575000.0,87.104,50-60,2,0,5.625
+SYN-1310,TRUE,Black or African American,Hispanic or Latino,Male,35-44,2,91.0,355000.0,365000.0,96.5,50-60,2,0,6.25
+SYN-1311,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,89.0,255000.0,265000.0,96.5,50-60,2,0,6.5
+SYN-1312,TRUE,Black or African American,Ethnicity Not Available,Female,35-44,1,108.0,435000.0,455000.0,95.0,<36,2,0,6.5
+SYN-1313,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,3,399.0,935000.0,,,<36,2,0,
+SYN-1314,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,154.0,315000.0,335000.0,96.5,36-43,2,0,7.25
+SYN-1315,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,1,63.0,235000.0,255000.0,97.0,44-49,2,0,6.25
+SYN-1316,TRUE,Black or African American,Ethnicity Not Available,Joint,55-64,2,173.0,575000.0,645000.0,81.642,44-49,2,0,6.5
+SYN-1317,TRUE,Black or African American,Not Hispanic or Latino,Male,65-74,1,145.0,465000.0,605000.0,75.892,36-43,2,0,7.375
+SYN-1318,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,2,215.0,485000.0,555000.0,85.53,44-49,2,0,6.5
+SYN-1319,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,1,116.0,275000.0,365000.0,76.712,<36,2,0,5.25
+SYN-1320,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,96.0,275000.0,275000.0,96.5,44-49,2,0,4.75
+SYN-1321,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,1,151.0,225000.0,275000.0,80.0,<36,2,0,7.0
+SYN-1322,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,2,80.0,255000.0,315000.0,73.437,50-60,1,0,5.25
+SYN-1323,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,156.0,395000.0,395000.0,96.5,36-43,2,1,
+SYN-1324,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,63.0,255000.0,255000.0,96.5,50-60,2,0,4.99
+SYN-1325,TRUE,Black or African American,Joint,Male,45-54,2,105.0,315000.0,315000.0,96.5,50-60,2,0,5.5
+SYN-1326,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,3,96.0,345000.0,345000.0,100.0,36-43,2,1,
+SYN-1327,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,106.0,275000.0,285000.0,96.5,50-60,2,0,5.99
+SYN-1328,TRUE,Black or African American,Not Hispanic or Latino,Female,65-74,1,40.0,165000.0,195000.0,80.0,44-49,1,0,7.5
+SYN-1329,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,72.0,335000.0,365000.0,90.0,44-49,2,0,6.125
+SYN-1330,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,200.0,395000.0,395000.0,96.5,44-49,2,0,7.125
+SYN-1331,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,66.0,245000.0,275000.0,90.0,50-60,2,0,6.95
+SYN-1332,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,3,81.0,275000.0,275000.0,100.0,44-49,2,0,5.125
+SYN-1333,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,66.0,265000.0,315000.0,80.0,50-60,2,0,6.125
+SYN-1334,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,1,124.0,285000.0,285000.0,100.0,44-49,2,1,
+SYN-1335,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,1,139.0,425000.0,705000.0,59.0,36-43,2,0,5.75
+SYN-1336,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,1,317.0,565000.0,695000.0,80.0,<36,2,0,7.5
+SYN-1337,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,131.0,225000.0,255000.0,96.5,44-49,1,0,6.125
+SYN-1338,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,68.0,295000.0,305000.0,96.5,50-60,2,0,4.875
+SYN-1339,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,294.0,365000.0,445000.0,80.0,<36,2,0,9.75
+SYN-1340,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,161.0,365000.0,375000.0,96.5,44-49,2,0,6.0
+SYN-1341,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,98.0,395000.0,425000.0,93.0,44-49,2,0,6.125
+SYN-1342,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,71.0,285000.0,295000.0,96.5,50-60,2,0,5.5
+SYN-1343,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,68.0,265000.0,255000.0,96.5,44-49,2,0,4.99
+SYN-1344,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,261.0,445000.0,715000.0,58.741,<36,2,0,8.375
+SYN-1345,TRUE,Black or African American,Not Hispanic or Latino,Male,25-34,1,71.0,355000.0,445000.0,85.0,50-60,2,0,6.625
+SYN-1346,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,81.0,255000.0,265000.0,96.5,36-43,2,1,
+SYN-1347,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,151.0,385000.0,395000.0,96.5,36-43,2,0,7.5
+SYN-1348,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,111.0,375000.0,375000.0,96.5,36-43,2,0,5.5
+SYN-1349,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,3,72.0,265000.0,265000.0,103.0,50-60,2,0,6.625
+SYN-1350,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,2,95.0,275000.0,295000.0,96.5,36-43,2,0,6.625
+SYN-1351,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,285.0,565000.0,615000.0,90.0,<36,2,0,5.625
+SYN-1352,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,70.0,325000.0,325000.0,96.5,50-60,2,1,
+SYN-1353,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,185.0,265000.0,335000.0,85.0,44-49,2,0,4.99
+SYN-1354,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,181.0,455000.0,455000.0,96.48,50-60,2,0,7.75
+SYN-1355,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,1,96.0,295000.0,315000.0,95.0,44-49,2,0,5.99
+SYN-1356,TRUE,Black or African American,Not Hispanic or Latino,Female,65-74,2,76.0,245000.0,165000.0,96.5,36-43,2,0,6.625
+SYN-1357,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,3,82.0,325000.0,325000.0,100.0,50-60,2,0,5.875
+SYN-1358,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,3,64.0,295000.0,385000.0,100.0,>60,2,1,
+SYN-1359,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,61.0,195000.0,,70.0,44-49,2,1,
+SYN-1360,TRUE,Black or African American,Not Hispanic or Latino,Male,<25,1,106.0,205000.0,255000.0,80.0,<36,2,0,6.375
+SYN-1361,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,165.0,405000.0,475000.0,85.0,<36,2,1,
+SYN-1362,TRUE,Black or African American,Not Hispanic or Latino,Joint,<25,1,235.0,305000.0,395000.0,75.0,36-43,2,0,7.0
+SYN-1363,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,51.0,305000.0,355000.0,96.5,>60,2,1,
+SYN-1364,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,2,114.0,325000.0,325000.0,96.5,50-60,2,0,5.75
+SYN-1365,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,126.0,385000.0,405000.0,95.0,36-43,2,0,6.99
+SYN-1366,TRUE,Black or African American,Joint,Female,25-34,2,78.0,335000.0,345000.0,96.5,50-60,2,0,5.625
+SYN-1367,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,71.0,285000.0,315000.0,86.708,44-49,2,0,4.99
+SYN-1368,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,3,97.0,365000.0,365000.0,100.0,50-60,1,0,6.125
+SYN-1369,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,113.0,315000.0,315000.0,96.5,44-49,2,0,5.125
+SYN-1370,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,68.0,285000.0,325000.0,91.39,50-60,2,0,4.75
+SYN-1371,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,139.0,245000.0,355000.0,70.0,36-43,2,0,5.99
+SYN-1372,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,163.0,525000.0,535000.0,95.0,44-49,2,0,6.25
+SYN-1373,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,199.0,405000.0,405000.0,100.0,<36,2,0,6.75
+SYN-1374,TRUE,Black or African American,Ethnicity Not Available,Male,55-64,2,154.0,375000.0,375000.0,95.0,44-49,2,0,7.25
+SYN-1375,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,2,86.0,275000.0,275000.0,96.5,50-60,2,0,4.99
+SYN-1376,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,161.0,725000.0,805000.0,90.0,44-49,2,0,7.875
+SYN-1377,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,67.0,275000.0,275000.0,96.5,36-43,2,1,
+SYN-1378,TRUE,Black or African American,Hispanic or Latino,Joint,25-34,1,173.0,335000.0,355000.0,95.0,36-43,2,0,4.875
+SYN-1379,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,135.0,335000.0,345000.0,96.5,50-60,2,0,5.5
+SYN-1380,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,72.0,305000.0,315000.0,96.5,50-60,2,1,
+SYN-1381,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,65.0,225000.0,255000.0,89.0,44-49,2,0,6.375
+SYN-1382,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,3,131.0,455000.0,455000.0,99.619,<36,2,0,6.75
+SYN-1383,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,92.0,375000.0,385000.0,96.5,50-60,2,0,5.99
+SYN-1384,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,58.0,225000.0,225000.0,100.428,50-60,2,0,8.25
+SYN-1385,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,113.0,395000.0,415000.0,96.5,44-49,2,1,
+SYN-1386,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,113.0,305000.0,315000.0,96.5,36-43,2,0,5.75
+SYN-1387,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,100.0,325000.0,335000.0,96.5,36-43,2,0,6.25
+SYN-1388,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,84.0,315000.0,315000.0,95.0,36-43,2,0,5.5
+SYN-1389,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,240.0,345000.0,385000.0,90.132,<36,2,0,6.75
+SYN-1390,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,43.0,185000.0,165000.0,99.445,44-49,2,0,7.5
+SYN-1391,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,148.0,645000.0,685000.0,94.99,44-49,2,0,5.875
+SYN-1392,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,104.0,345000.0,355000.0,96.5,44-49,2,0,5.75
+SYN-1393,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,104.0,275000.0,385000.0,71.688,44-49,2,0,5.125
+SYN-1394,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,94.0,385000.0,375000.0,96.5,50-60,2,0,4.75
+SYN-1395,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,2,215.0,505000.0,555000.0,85.529,<36,2,0,5.0
+SYN-1396,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,155.0,435000.0,415000.0,100.427,44-49,2,0,6.0
+SYN-1397,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,111.0,295000.0,295000.0,96.5,36-43,2,0,6.25
+SYN-1398,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,72.0,185000.0,305000.0,67.857,<36,2,0,6.375
+SYN-1399,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,1,97.0,235000.0,315000.0,77.0,44-49,2,0,4.25
+SYN-1400,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,3,76.0,325000.0,325000.0,100.0,50-60,2,0,5.625
+SYN-1401,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,127.0,385000.0,395000.0,96.5,50-60,2,0,6.625
+SYN-1402,TRUE,Black or African American,Not Hispanic or Latino,Joint,>74,2,98.0,335000.0,355000.0,94.334,44-49,2,1,
+SYN-1403,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,3,111.0,395000.0,385000.0,100.0,36-43,2,0,5.25
+SYN-1404,TRUE,Black or African American,Ethnicity Not Available,Male,35-44,2,78.0,295000.0,305000.0,96.5,50-60,2,0,5.25
+SYN-1405,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,2,95.0,445000.0,455000.0,96.662,50-60,2,1,
+SYN-1406,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,94.0,255000.0,255000.0,100.0,36-43,2,0,7.0
+SYN-1407,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,84.0,275000.0,295000.0,95.9,<36,2,1,
+SYN-1408,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,3,95.0,365000.0,365000.0,100.0,50-60,2,1,
+SYN-1409,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,89.0,255000.0,275000.0,96.5,44-49,2,0,6.99
+SYN-1410,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,3,99.0,385000.0,395000.0,100.0,50-60,2,0,6.375
+SYN-1411,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,82.0,215000.0,225000.0,97.0,36-43,2,0,7.25
+SYN-1412,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,215.0,985000.0,1265000.0,77.0,44-49,2,0,5.75
+SYN-1413,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,74.0,285000.0,295000.0,96.5,50-60,2,1,
+SYN-1414,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,127.0,415000.0,445000.0,95.0,44-49,2,0,5.99
+SYN-1415,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,83.0,315000.0,325000.0,100.43,44-49,2,1,
+SYN-1416,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,119.0,325000.0,335000.0,96.491,50-60,2,0,5.625
+SYN-1417,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,104.0,365000.0,395000.0,90.0,<36,2,0,5.875
+SYN-1418,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,117.0,365000.0,365000.0,96.5,50-60,2,0,4.75
+SYN-1419,TRUE,Black or African American,Hispanic or Latino,Female,45-54,2,58.0,245000.0,245000.0,98.464,50-60,2,0,6.75
+SYN-1420,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,88.0,315000.0,325000.0,96.5,50-60,2,0,5.25
+SYN-1421,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,66.0,245000.0,265000.0,95.0,50-60,2,0,6.875
+SYN-1422,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,102.0,285000.0,295000.0,98.189,50-60,2,0,6.875
+SYN-1423,TRUE,Black or African American,Hispanic or Latino,Joint,45-54,2,33.0,265000.0,255000.0,96.5,>60,2,1,
+SYN-1424,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,64.0,255000.0,315000.0,80.0,44-49,2,0,5.5
+SYN-1425,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,2,76.0,315000.0,325000.0,90.0,50-60,2,0,5.99
+SYN-1426,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,77.0,365000.0,465000.0,80.0,44-49,2,0,5.5
+SYN-1427,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,1,191.0,605000.0,805000.0,75.0,50-60,2,1,
+SYN-1428,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,115.0,335000.0,345000.0,96.5,44-49,2,0,4.875
+SYN-1429,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,3,71.0,325000.0,325000.0,100.0,50-60,2,0,5.625
+SYN-1430,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,243.0,345000.0,355000.0,96.5,36-43,2,0,7.25
+SYN-1431,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,1,171.0,545000.0,695000.0,78.049,36-43,2,0,6.5
+SYN-1432,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,61.0,265000.0,265000.0,96.5,50-60,2,0,5.49
+SYN-1433,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,240.0,665000.0,765000.0,90.0,36-43,2,0,7.25
+SYN-1434,TRUE,Black or African American,Not Hispanic or Latino,Female,>74,1,77.0,295000.0,305000.0,97.0,44-49,2,0,5.99
+SYN-1435,TRUE,Black or African American,Not Hispanic or Latino,Male,>74,3,101.0,405000.0,405000.0,100.0,50-60,2,0,5.5
+SYN-1436,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,1,524.0,1875000.0,2195000.0,91.41,50-60,2,1,
+SYN-1437,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,150.0,405000.0,415000.0,98.189,36-43,2,0,7.125
+SYN-1438,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,65.0,225000.0,255000.0,89.0,44-49,2,0,6.375
+SYN-1439,TRUE,Black or African American,Ethnicity Not Available,Joint,45-54,1,185.0,315000.0,365000.0,87.5,<36,2,0,4.99
+SYN-1440,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,66.0,285000.0,325000.0,90.0,44-49,2,0,6.5
+SYN-1441,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,1,81.0,415000.0,545000.0,80.0,>60,2,1,
+SYN-1442,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,156.0,325000.0,335000.0,96.998,<36,2,0,5.5
+SYN-1443,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,144.0,365000.0,415000.0,90.0,<36,2,0,7.5
+SYN-1444,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,298.0,335000.0,355000.0,95.0,<36,2,0,7.49
+SYN-1445,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,152.0,375000.0,385000.0,96.5,44-49,2,0,6.75
+SYN-1446,TRUE,Black or African American,Joint,Joint,25-34,3,60.0,295000.0,395000.0,,50-60,2,0,5.75
+SYN-1447,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,260.0,725000.0,825000.0,88.024,44-49,2,0,6.625
+SYN-1448,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,71.0,285000.0,295000.0,96.5,50-60,2,0,4.99
+SYN-1449,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,140.0,375000.0,375000.0,96.5,44-49,2,0,6.625
+SYN-1450,TRUE,Black or African American,Not Hispanic or Latino,Joint,>74,1,179.0,365000.0,465000.0,80.0,36-43,2,0,6.125
+SYN-1451,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,1,140.0,415000.0,515000.0,80.0,<36,2,0,5.75
+SYN-1452,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,1,223.0,495000.0,605000.0,80.0,36-43,2,0,7.625
+SYN-1453,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,1,96.0,325000.0,405000.0,80.0,36-43,2,0,5.75
+SYN-1454,TRUE,Black or African American,Not Hispanic or Latino,Joint,65-74,1,75.0,345000.0,425000.0,80.0,50-60,2,1,
+SYN-1455,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,86.0,285000.0,295000.0,96.5,50-60,2,0,4.99
+SYN-1456,TRUE,Black or African American,Joint,Joint,25-34,2,99.0,305000.0,355000.0,90.0,50-60,2,0,6.25
+SYN-1457,TRUE,Black or African American,Joint,Female,25-34,2,78.0,395000.0,415000.0,96.5,>60,2,1,
+SYN-1458,TRUE,Black or African American,Not Hispanic or Latino,Sex Not Available,35-44,2,120.0,275000.0,275000.0,96.5,>60,1,1,
+SYN-1459,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,1,297.0,455000.0,505000.0,90.0,44-49,2,0,6.875
+SYN-1460,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,122.0,385000.0,385000.0,96.5,36-43,2,0,6.125
+SYN-1461,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,3,177.0,615000.0,605000.0,,50-60,2,0,6.75
+SYN-1462,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,2,144.0,475000.0,535000.0,87.413,44-49,2,1,
+SYN-1463,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,2,173.0,575000.0,875000.0,61.303,50-60,2,0,6.5
+SYN-1464,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,89.0,305000.0,315000.0,96.5,36-43,2,1,
+SYN-1465,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,99.0,515000.0,515000.0,95.866,50-60,2,0,6.125
+SYN-1466,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,3,97.0,325000.0,335000.0,100.0,36-43,2,0,6.75
+SYN-1467,TRUE,Black or African American,Not Hispanic or Latino,Male,<25,1,96.0,285000.0,295000.0,94.984,44-49,2,1,
+SYN-1468,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,2,115.0,275000.0,275000.0,96.5,>60,2,1,
+SYN-1469,TRUE,Black or African American,Not Hispanic or Latino,Joint,45-54,1,72.0,265000.0,285000.0,95.0,36-43,2,0,6.625
+SYN-1470,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,49.0,315000.0,325000.0,96.5,>60,2,1,
+SYN-1471,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,582.0,1025000.0,1335000.0,72.148,<36,2,1,
+SYN-1472,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,175.0,415000.0,435000.0,95.0,36-43,2,0,6.375
+SYN-1473,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,130.0,335000.0,345000.0,96.5,50-60,2,0,4.99
+SYN-1474,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,100.0,395000.0,415000.0,95.0,>60,2,1,
+SYN-1475,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,156.0,465000.0,,95.0,44-49,2,1,
+SYN-1476,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,130.0,335000.0,345000.0,96.5,44-49,2,0,5.25
+SYN-1477,TRUE,Black or African American,Not Hispanic or Latino,Joint,55-64,2,92.0,315000.0,315000.0,96.5,36-43,2,0,7.25
+SYN-1478,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,3,78.0,265000.0,265000.0,85.0,44-49,2,0,6.25
+SYN-1479,TRUE,Black or African American,Ethnicity Not Available,Female,35-44,1,108.0,435000.0,445000.0,95.0,<36,2,0,6.375
+SYN-1480,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,3,98.0,295000.0,325000.0,100.0,44-49,2,0,7.25
+SYN-1481,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,126.0,485000.0,545000.0,87.41,50-60,2,0,4.875
+SYN-1482,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,1,1974.0,615000.0,725000.0,85.0,<36,2,0,6.5
+SYN-1483,TRUE,Black or African American,Joint,Joint,35-44,1,,945000.0,1385000.0,60.0,missing,2,0,6.5
+SYN-1484,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,85.0,385000.0,385000.0,96.5,50-60,2,0,6.25
+SYN-1485,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,126.0,465000.0,505000.0,94.0,44-49,2,0,5.625
+SYN-1486,TRUE,Black or African American,Not Hispanic or Latino,Male,55-64,1,360.0,805000.0,1085000.0,85.227,<36,2,0,8.249
+SYN-1487,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,70.0,275000.0,285000.0,96.5,50-60,2,0,4.99
+SYN-1488,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,2,84.0,235000.0,235000.0,98.464,50-60,2,0,6.25
+SYN-1489,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,1,228.0,395000.0,415000.0,97.0,<36,2,0,6.125
+SYN-1490,TRUE,Black or African American,Not Hispanic or Latino,Female,45-54,2,86.0,295000.0,305000.0,96.5,50-60,2,0,5.375
+SYN-1491,TRUE,Black or African American,Not Hispanic or Latino,Male,45-54,1,126.0,305000.0,255000.0,120.0,<36,2,1,
+SYN-1492,TRUE,Black or African American,Not Hispanic or Latino,Female,35-44,2,87.0,395000.0,405000.0,96.5,44-49,2,0,5.75
+SYN-1493,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,99.0,415000.0,425000.0,96.5,50-60,2,0,4.25
+SYN-1494,TRUE,Black or African American,Not Hispanic or Latino,Male,35-44,2,46.0,215000.0,195000.0,96.5,>60,2,1,
+SYN-1495,TRUE,Black or African American,Ethnicity Not Available,Male,45-54,1,133.0,225000.0,275000.0,80.0,<36,2,0,6.375
+SYN-1496,TRUE,Black or African American,Not Hispanic or Latino,Joint,25-34,2,229.0,485000.0,505000.0,,36-43,2,0,7.625
+SYN-1497,TRUE,Black or African American,Not Hispanic or Latino,Female,55-64,2,145.0,265000.0,275000.0,96.5,36-43,2,0,4.99
+SYN-1498,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,1,181.0,355000.0,385000.0,95.0,<36,2,0,6.25
+SYN-1499,TRUE,Black or African American,Not Hispanic or Latino,Joint,35-44,2,91.0,395000.0,435000.0,90.0,44-49,2,1,
+SYN-1500,TRUE,Black or African American,Not Hispanic or Latino,Female,25-34,1,66.0,305000.0,375000.0,80.0,44-49,2,0,6.99

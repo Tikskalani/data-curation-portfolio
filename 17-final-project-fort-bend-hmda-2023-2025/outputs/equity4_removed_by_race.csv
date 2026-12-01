@@ -1,0 +1,28 @@
+race,year,all_rows,kept,pct_of_group_removed
+2 or more minority races,2023,128,63,50.8
+American Indian or Alaska Native,2023,184,75,59.2
+Asian,2023,7028,3257,53.7
+Black or African American,2023,5541,2387,56.9
+Free Form Text Only,2023,15,3,80.0
+Joint,2023,579,343,40.8
+Native Hawaiian or Other Pacific Islander,2023,51,24,52.9
+Race Not Available,2023,9719,1967,79.8
+White,2023,9826,4449,54.7
+2 or more minority races,2024,129,58,55.0
+American Indian or Alaska Native,2024,218,100,54.1
+Asian,2024,7480,3389,54.7
+Black or African American,2024,5812,2510,56.8
+Free Form Text Only,2024,15,2,86.7
+Joint,2024,691,361,47.8
+Native Hawaiian or Other Pacific Islander,2024,80,23,71.2
+Race Not Available,2024,10628,1974,81.4
+White,2024,10668,4649,56.4
+2 or more minority races,2025,129,59,54.3
+American Indian or Alaska Native,2025,211,91,56.9
+Asian,2025,7740,3144,59.4
+Black or African American,2025,5717,2250,60.6
+Free Form Text Only,2025,16,2,87.5
+Joint,2025,676,334,50.6
+Native Hawaiian or Other Pacific Islander,2025,47,15,68.1
+Race Not Available,2025,11789,2052,82.6
+White,2025,11696,4927,57.9

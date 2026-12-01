@@ -1,0 +1,37 @@
+period,race,n,denied,rate_pct,ci95_low,ci95_high,compared,race_na_share_of_period_pct,worst_case_low,worst_case_high
+2023,2 or more minority races,63,8,12.7,6.6,23.1,False,15.7,0.4,81.2
+2023,American Indian or Alaska Native,75,12,16.0,9.4,25.9,False,15.7,0.7,79.3
+2023,Asian,3257,360,11.1,10.0,12.2,True,15.7,7.2,16.9
+2023,Black or African American,2387,391,16.4,14.9,17.9,True,15.7,9.5,23.7
+2023,Free Form Text Only,3,1,33.3,6.1,79.2,False,15.7,0.1,99.1
+2023,Joint,343,35,10.2,7.4,13.9,True,15.7,1.7,46.2
+2023,Native Hawaiian or Other Pacific Islander,24,7,29.2,14.9,49.2,False,15.7,0.4,93.3
+2023,Race Not Available,1967,230,11.7,10.3,13.2,True,15.7,,
+2023,White,4449,367,8.2,7.5,9.1,True,15.7,5.9,12.8
+2024,2 or more minority races,58,11,19.0,10.9,30.9,False,15.1,0.6,84.3
+2024,American Indian or Alaska Native,100,13,13.0,7.8,21.0,True,15.1,0.7,74.5
+2024,Asian,3389,387,11.4,10.4,12.5,True,15.1,7.6,17.3
+2024,Black or African American,2510,461,18.4,16.9,19.9,True,15.1,10.9,25.5
+2024,Free Form Text Only,2,0,0.0,0.0,65.8,False,15.1,0.0,99.2
+2024,Joint,361,24,6.6,4.5,9.7,True,15.1,1.1,44.0
+2024,Native Hawaiian or Other Pacific Islander,23,6,26.1,12.5,46.5,False,15.1,0.3,93.6
+2024,Race Not Available,1974,241,12.2,10.8,13.7,True,15.1,,
+2024,White,4649,421,9.1,8.3,9.9,True,15.1,6.6,13.5
+2025,2 or more minority races,59,7,11.9,5.9,22.5,False,15.9,0.4,84.0
+2025,American Indian or Alaska Native,91,14,15.4,9.4,24.2,False,15.9,0.7,78.5
+2025,Asian,3144,364,11.6,10.5,12.7,True,15.9,7.4,18.5
+2025,Black or African American,2250,389,17.3,15.8,18.9,True,15.9,9.6,26.1
+2025,Free Form Text Only,2,0,0.0,0.0,65.8,False,15.9,0.0,99.3
+2025,Joint,334,32,9.6,6.9,13.2,True,15.9,1.5,49.8
+2025,Native Hawaiian or Other Pacific Islander,15,4,26.7,10.9,52.0,False,15.9,0.2,96.1
+2025,Race Not Available,2052,267,13.0,11.6,14.5,True,15.9,,
+2025,White,4927,459,9.3,8.5,10.2,True,15.9,6.8,14.0
+pooled,2 or more minority races,180,26,14.4,10.1,20.3,True,15.6,0.5,83.2
+pooled,American Indian or Alaska Native,266,39,14.7,10.9,19.4,True,15.6,0.7,77.4
+pooled,Asian,9790,1111,11.3,10.7,12.0,True,15.6,7.4,17.6
+pooled,Black or African American,7147,1241,17.4,16.5,18.3,True,15.6,10.0,25.1
+pooled,Free Form Text Only,7,1,14.3,2.6,51.3,False,15.6,0.0,99.2
+pooled,Joint,1038,91,8.8,7.2,10.6,True,15.6,1.4,46.7
+pooled,Native Hawaiian or Other Pacific Islander,62,17,27.4,17.9,39.6,False,15.6,0.3,94.4
+pooled,Race Not Available,5993,738,12.3,11.5,13.2,True,15.6,,
+pooled,White,14025,1247,8.9,8.4,9.4,True,15.6,6.5,13.4

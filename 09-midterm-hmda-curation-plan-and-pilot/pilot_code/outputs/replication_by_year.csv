@@ -1,0 +1,4 @@
+file,activity_year,rows,subset_rows,pct_race_na_all_rows,pct_race_na_in_subset,black_rate_pct,white_rate_pct,gap_complete_case_pts,gap_drop_top5_na_lenders_pts,gap_worst_case_low_pts,gap_worst_case_high_pts
+fort_bend_2023.csv,2023,33071,12568,29.4,15.7,16.38,8.25,8.13,9.17,-3.28,17.8
+fort_bend_2024.csv,2024,35721,13066,29.8,15.1,18.37,9.06,9.31,10.29,-2.67,18.92
+fort_bend_2025.csv,2025,38021,12874,31.0,15.9,17.29,9.32,7.97,6.71,-4.34,19.22

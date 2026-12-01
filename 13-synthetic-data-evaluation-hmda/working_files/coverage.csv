@@ -1,0 +1,26 @@
+group,column,tvd_vs_real,real_levels_missing_in_syn,syn_levels_not_in_real_group
+American Indian or Alaska Native,derived_ethnicity,0.05,-,-
+American Indian or Alaska Native,derived_sex,0.03,-,-
+American Indian or Alaska Native,age_group,0.053,-,-
+American Indian or Alaska Native,loan_type,0.047,-,-
+American Indian or Alaska Native,dti_band,0.093,-,missing
+Native Hawaiian or Other Pacific Islander,derived_ethnicity,0.033,-,-
+Native Hawaiian or Other Pacific Islander,derived_sex,0.023,-,-
+Native Hawaiian or Other Pacific Islander,age_group,0.088,-,<25; >74
+Native Hawaiian or Other Pacific Islander,loan_type,0.162,-,4
+Native Hawaiian or Other Pacific Islander,dti_band,0.152,missing,-
+2 or more minority races,derived_ethnicity,0.025,-,-
+2 or more minority races,derived_sex,0.043,-,Sex Not Available
+2 or more minority races,age_group,0.043,-,-
+2 or more minority races,loan_type,0.051,-,-
+2 or more minority races,dti_band,0.051,-,-
+White,derived_ethnicity,0.037,Free Form Text Only,-
+White,derived_sex,0.057,Sex Not Available,-
+White,age_group,0.048,-,-
+White,loan_type,0.042,4,-
+White,dti_band,0.091,-,-
+Black or African American,derived_ethnicity,0.017,-,-
+Black or African American,derived_sex,0.027,-,-
+Black or African American,age_group,0.063,not available,-
+Black or African American,loan_type,0.033,4,-
+Black or African American,dti_band,0.041,-,-

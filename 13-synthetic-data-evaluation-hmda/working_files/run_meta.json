@@ -1,0 +1,178 @@
+{
+  "seed": 3375,
+  "min_leaf": 5,
+  "n_per_group": 300,
+  "training_rows": 12568,
+  "holdout_rows_2024": 13066,
+  "python": "3.13.18",
+  "pandas": "3.0.5",
+  "numpy": "2.5.3",
+  "sklearn": "1.9.1",
+  "race_levels_used_in_any_split_by_column": {
+    "derived_ethnicity": [
+      "2 or more minority races",
+      "American Indian or Alaska Native",
+      "Asian",
+      "Joint",
+      "Native Hawaiian or Other Pacific Islander",
+      "Race Not Available",
+      "White"
+    ],
+    "derived_sex": [
+      "2 or more minority races",
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Native Hawaiian or Other Pacific Islander",
+      "Race Not Available",
+      "White"
+    ],
+    "age_group": [
+      "2 or more minority races",
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Native Hawaiian or Other Pacific Islander",
+      "Race Not Available",
+      "White"
+    ],
+    "loan_type": [
+      "2 or more minority races",
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Native Hawaiian or Other Pacific Islander",
+      "Race Not Available",
+      "White"
+    ],
+    "income_k": [
+      "2 or more minority races",
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Race Not Available",
+      "White"
+    ],
+    "loan_amount": [
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Race Not Available",
+      "White"
+    ],
+    "property_value": [
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Race Not Available",
+      "White"
+    ],
+    "ltv_clean": [
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Race Not Available",
+      "White"
+    ],
+    "dti_band": [
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Race Not Available",
+      "White"
+    ],
+    "preapproval": [
+      "2 or more minority races",
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Native Hawaiian or Other Pacific Islander",
+      "Race Not Available",
+      "White"
+    ],
+    "denied": [
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Native Hawaiian or Other Pacific Islander",
+      "Race Not Available",
+      "White"
+    ],
+    "interest_rate": [
+      "American Indian or Alaska Native",
+      "Asian",
+      "Black or African American",
+      "Joint",
+      "Race Not Available",
+      "White"
+    ]
+  },
+  "quality": {
+    "real_2023_all": {
+      "rows": 12568,
+      "ltv_off_by_more_than_10pts_from_loan_over_value": 101,
+      "loan_amount_above_property_value_x1.25": 2,
+      "denied_but_has_interest_rate": 0,
+      "approved_but_no_interest_rate": 8,
+      "va_loan_with_ltv_under_50": 6,
+      "exact_duplicate_rows": 67
+    },
+    "real_2023_thin": {
+      "rows": 162,
+      "ltv_off_by_more_than_10pts_from_loan_over_value": 0,
+      "loan_amount_above_property_value_x1.25": 0,
+      "denied_but_has_interest_rate": 0,
+      "approved_but_no_interest_rate": 0,
+      "va_loan_with_ltv_under_50": 0,
+      "exact_duplicate_rows": 0
+    },
+    "synthetic_all": {
+      "rows": 1500,
+      "ltv_off_by_more_than_10pts_from_loan_over_value": 58,
+      "loan_amount_above_property_value_x1.25": 3,
+      "denied_but_has_interest_rate": 0,
+      "approved_but_no_interest_rate": 3,
+      "va_loan_with_ltv_under_50": 2,
+      "exact_duplicate_rows": 7
+    },
+    "synthetic_thin": {
+      "rows": 900,
+      "ltv_off_by_more_than_10pts_from_loan_over_value": 37,
+      "loan_amount_above_property_value_x1.25": 1,
+      "denied_but_has_interest_rate": 0,
+      "approved_but_no_interest_rate": 2,
+      "va_loan_with_ltv_under_50": 0,
+      "exact_duplicate_rows": 6
+    }
+  },
+  "real_counts_2023": {
+    "White": 4449,
+    "Asian": 3257,
+    "Black or African American": 2387,
+    "Race Not Available": 1967,
+    "Joint": 343,
+    "American Indian or Alaska Native": 75,
+    "2 or more minority races": 63,
+    "Native Hawaiian or Other Pacific Islander": 24,
+    "Free Form Text Only": 3
+  },
+  "real_counts_2024": {
+    "White": 4649,
+    "Asian": 3389,
+    "Black or African American": 2510,
+    "Race Not Available": 1974,
+    "Joint": 361,
+    "American Indian or Alaska Native": 100,
+    "2 or more minority races": 58,
+    "Native Hawaiian or Other Pacific Islander": 23,
+    "Free Form Text Only": 2
+  }
+}

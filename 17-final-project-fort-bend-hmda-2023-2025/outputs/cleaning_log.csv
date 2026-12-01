@@ -1,0 +1,25 @@
+year,column,rule,values_set_to_missing
+2023,income,blank,116
+2023,income,negative,5
+2023,income,zero placeholder,42
+2023,income,"over 5,000 thousand",6
+2023,loan_to_value_ratio,exempt,0
+2023,loan_to_value_ratio,over 150,0
+2023,loan_to_value_ratio,outside rounding band (flag only),0
+2023,debt_to_income_ratio,exempt,0
+2024,income,blank,64
+2024,income,negative,6
+2024,income,zero placeholder,74
+2024,income,"over 5,000 thousand",6
+2024,loan_to_value_ratio,exempt,0
+2024,loan_to_value_ratio,over 150,1
+2024,loan_to_value_ratio,outside rounding band (flag only),0
+2024,debt_to_income_ratio,exempt,0
+2025,income,blank,108
+2025,income,negative,8
+2025,income,zero placeholder,69
+2025,income,"over 5,000 thousand",4
+2025,loan_to_value_ratio,exempt,0
+2025,loan_to_value_ratio,over 150,2
+2025,loan_to_value_ratio,outside rounding band (flag only),0
+2025,debt_to_income_ratio,exempt,0

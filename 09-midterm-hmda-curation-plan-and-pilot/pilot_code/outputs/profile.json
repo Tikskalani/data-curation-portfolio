@@ -1,0 +1,16 @@
+{
+  "rows": 33071,
+  "columns": 99,
+  "distinct_lenders_lei": 643,
+  "distinct_census_tracts": 133,
+  "action_taken_counts": {
+    "1": 15281,
+    "2": 732,
+    "3": 5894,
+    "4": 4814,
+    "5": 1498,
+    "6": 4803,
+    "7": 13,
+    "8": 36
+  }
+}

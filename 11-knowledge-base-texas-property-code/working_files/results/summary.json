@@ -1,0 +1,158 @@
+[
+ {
+  "chunking": "A_fixed",
+  "method": "bm25",
+  "n_chunks": 273,
+  "chunk_words_min_med_max": [
+   112,
+   200,
+   200
+  ],
+  "hit@1": "4/18",
+  "hit@3": "11/18",
+  "hit@5": "11/18",
+  "MRR@10": 0.401,
+  "mean_evidence_coverage_top3": 0.611,
+  "top1_score_answerable_min_med": [
+   17.944,
+   25.38
+  ],
+  "top1_score_absent_all": [
+   21.248,
+   16.28,
+   25.689,
+   13.528,
+   22.481
+  ]
+ },
+ {
+  "chunking": "A_fixed",
+  "method": "dense",
+  "n_chunks": 273,
+  "chunk_words_min_med_max": [
+   112,
+   200,
+   200
+  ],
+  "hit@1": "10/18",
+  "hit@3": "13/18",
+  "hit@5": "15/18",
+  "MRR@10": 0.665,
+  "mean_evidence_coverage_top3": 0.722,
+  "top1_score_answerable_min_med": [
+   0.515,
+   0.701
+  ],
+  "top1_score_absent_all": [
+   0.515,
+   0.523,
+   0.664,
+   0.509,
+   0.571
+  ]
+ },
+ {
+  "chunking": "A_fixed",
+  "method": "hybrid",
+  "n_chunks": 273,
+  "chunk_words_min_med_max": [
+   112,
+   200,
+   200
+  ],
+  "hit@1": "8/18",
+  "hit@3": "14/18",
+  "hit@5": "14/18",
+  "MRR@10": 0.582,
+  "mean_evidence_coverage_top3": 0.778,
+  "top1_score_answerable_min_med": [
+   0.027,
+   0.033
+  ],
+  "top1_score_absent_all": [
+   0.033,
+   0.032,
+   0.033,
+   0.028,
+   0.033
+  ]
+ },
+ {
+  "chunking": "B_section",
+  "method": "bm25",
+  "n_chunks": 225,
+  "chunk_words_min_med_max": [
+   22,
+   206,
+   319
+  ],
+  "hit@1": "6/18",
+  "hit@3": "11/18",
+  "hit@5": "14/18",
+  "MRR@10": 0.503,
+  "mean_evidence_coverage_top3": 0.611,
+  "top1_score_answerable_min_med": [
+   16.926,
+   26.875
+  ],
+  "top1_score_absent_all": [
+   19.215,
+   15.595,
+   26.242,
+   14.046,
+   23.66
+  ]
+ },
+ {
+  "chunking": "B_section",
+  "method": "dense",
+  "n_chunks": 225,
+  "chunk_words_min_med_max": [
+   22,
+   206,
+   319
+  ],
+  "hit@1": "11/18",
+  "hit@3": "16/18",
+  "hit@5": "16/18",
+  "MRR@10": 0.749,
+  "mean_evidence_coverage_top3": 0.889,
+  "top1_score_answerable_min_med": [
+   0.464,
+   0.692
+  ],
+  "top1_score_absent_all": [
+   0.478,
+   0.545,
+   0.649,
+   0.52,
+   0.617
+  ]
+ },
+ {
+  "chunking": "B_section",
+  "method": "hybrid",
+  "n_chunks": 225,
+  "chunk_words_min_med_max": [
+   22,
+   206,
+   319
+  ],
+  "hit@1": "11/18",
+  "hit@3": "16/18",
+  "hit@5": "16/18",
+  "MRR@10": 0.739,
+  "mean_evidence_coverage_top3": 0.889,
+  "top1_score_answerable_min_med": [
+   0.031,
+   0.033
+  ],
+  "top1_score_absent_all": [
+   0.03,
+   0.033,
+   0.033,
+   0.03,
+   0.031
+  ]
+ }
+]

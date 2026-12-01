@@ -1,0 +1,8 @@
+step,rows_remaining,removed_by_step
+start: all rows,33071,0
+"credit decision reached (action 1, 2 or 3)",21907,11164
+home purchase (loan_purpose 1),14627,7280
+owner occupied principal residence (occupancy 1),13385,1242
+first lien (lien_status 1),13077,308
+"1 unit, site built",12685,392
+not reverse mortgage / open-end / business purpose,12568,117

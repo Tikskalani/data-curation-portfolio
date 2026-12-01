@@ -1,0 +1,16 @@
+source,group,n,denial_rate_pct,ci_low,ci_high,median_income_k,median_loan_k,median_ltv,pct_fha_va_usda,pct_hispanic,pct_female,pct_age_under35,pct_dti_over50,pct_income_missing
+real 2023 (training),American Indian or Alaska Native,75,16.0,9.4,25.9,92.0,305.0,96.5,53.3,72.0,24.0,42.7,30.7,2.7
+real 2024 (holdout),American Indian or Alaska Native,100,13.0,7.8,21.0,109.0,310.0,96.5,56.0,74.0,17.0,39.0,31.0,1.0
+synthetic,American Indian or Alaska Native,300,13.7,10.2,18.0,100.0,315.0,95.169,52.0,69.0,21.3,45.0,21.3,0.7
+real 2023 (training),Native Hawaiian or Other Pacific Islander,24,29.2,14.9,49.2,113.0,305.0,89.0925,29.2,41.7,25.0,20.8,20.8,0.0
+real 2024 (holdout),Native Hawaiian or Other Pacific Islander,23,26.1,12.5,46.5,70.0,255.0,95.0,52.2,47.8,39.1,34.8,34.8,0.0
+synthetic,Native Hawaiian or Other Pacific Islander,300,21.0,16.8,26.0,112.0,345.0,90.0,39.0,39.3,27.3,17.7,23.0,0.3
+real 2023 (training),2 or more minority races,63,12.7,6.6,23.1,113.0,335.0,95.0,50.8,30.2,36.5,25.4,27.0,0.0
+real 2024 (holdout),2 or more minority races,58,19.0,10.9,30.9,125.0,325.0,90.0,37.9,25.9,22.4,36.2,19.0,1.7
+synthetic,2 or more minority races,300,12.7,9.4,16.9,106.0,315.0,94.329,52.7,27.7,37.3,23.0,31.0,0.7
+real 2023 (training),White,4449,8.2,7.5,9.1,126.0,325.0,90.0,31.8,38.0,18.3,31.9,17.7,1.1
+real 2024 (holdout),White,4649,9.1,8.3,9.9,128.0,335.0,92.09,36.5,40.1,17.5,34.4,18.2,0.9
+synthetic,White,300,8.0,5.4,11.6,120.0,315.0,90.0,33.0,41.7,24.0,36.0,22.3,1.3
+real 2023 (training),Black or African American,2387,16.4,14.9,17.9,112.0,335.0,96.214,56.0,2.5,38.3,23.5,30.5,0.8
+real 2024 (holdout),Black or African American,2510,18.4,16.9,19.9,115.0,345.0,96.5,58.5,3.9,39.8,20.9,30.6,1.4
+synthetic,Black or African American,300,17.3,13.5,22.0,106.0,335.0,96.057,58.3,1.3,41.0,19.3,34.0,1.0

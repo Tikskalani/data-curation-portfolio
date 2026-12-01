@@ -1,0 +1,9 @@
+posting_id,source_file,job_title,organization,loc_city,loc_region,loc_country,work_mode,pay_min,pay_max,pay_currency,pay_period,gold_note
+H1,Scale AI - Senior Data Analyst Public Sector.html,"Senior Data Analyst, Public Sector",Scale AI,Washington,DC,United States,hybrid,184000,230000,USD,year,work mode only appears in an application-form question (in the DC office 3 times a week)
+H2,stripe posting.pdf,Data Analyst,Stripe,,,United States,remote,146900,220300,USD,year,"page says 'Remote in United States'"
+H3,Screenshot 2026-10-05 at 9.02.17 PM.png,Senior Data Analyst,MongoDB,,,United States,remote,83000,162000,USD,year,"page says NYC office OR remote in the US; labeled remote because remote is allowed. Text also has $82 billion / $137 billion market figures"
+H4,okta people analytics.txt,"Staff Data Analyst, People Analytics",Okta,Bellevue,WA,United States,unknown,133000,205000,USD,year,four locations listed (first used); two pay tiers by location
+H5,Brex DA II notes.docx,Data Analyst II,Brex,New York,NY,United States,hybrid,93600,117000,USD,year,in office Monday Wednesday Thursday
+H6,Screenshot 2026-10-05 at 9.03.40 PM.png,"Product Manager, Privacy & Data Governance",Plaid,San Francisco,CA,United States,hybrid,176400,226800,USD,year,"location shown as 'San Francisco HQ'; pay written as $176.4K - $226.8K"
+H7,aledade_clinical_data_pm.pdf,"Senior Technical Product Manager (Clinical Data Platform), Remote",Aledade,,,United States,remote,,,,,no pay stated; page calls the employer Aledade PBC
+H8,zoominfo_sr_data_analyst.json,Senior Data Analyst,ZoomInfo,Bengaluru,Karnataka,India,hybrid,,,,,company_name field says ZoomInfo Technologies LLC; posting body says ZoomInfo

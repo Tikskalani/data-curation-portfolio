@@ -1,0 +1,22 @@
+posting_id,source_file,job_title,organization,loc_city,loc_region,loc_country,work_mode,pay_min,pay_max,pay_currency,pay_period,gold_note
+P01,"Data Operations Manager, Human Data - Anthropic.html","Data Operations Manager, Human Data",Anthropic,San Francisco,CA,United States,hybrid,270000,365000,USD,year,"two locations listed (SF and NYC); first one used. Board metadata says On-Site but posting text says hybrid, at least 25% in office"
+P02,Data Operations Manager _ Instacart Careers.html,Data Operations Manager,Instacart,,,Israel,hybrid,,,,,"saved page has no description body; location only inside page script data, not visible text"
+P03,"Job Application for Senior Analyst, Credentialing Quality & Data Operations at Oscar Health.html","Senior Analyst, Credentialing Quality & Data Operations",Oscar Health,,,United States,remote,61851.60,90200.25,USD,year,two pay tiers (CA/CT/NJ/NY/WA vs all other states); gold = lowest min to highest max
+P03,oscar_credentialing_analyst.pdf,"Senior Analyst, Credentialing Quality & Data Operations",Oscar Health,,,United States,remote,61851.60,90200.25,USD,year,duplicate of the Oscar html file
+P04,Screenshot 2026-10-05 at 8.13.41 PM.png,Sr. Business Intelligence Analyst - Sensitive Data Management,Esri,Redlands,CA,United States,onsite,72800,135200,USD,year,
+P05,"Job Application for Data Analyst, Quality at Anduril Industries.html","Data Analyst, Quality",Anduril Industries,Ashville,OH,United States,onsite,97000,120000,USD,year,
+P06,Job Application for Planning Data Quality Analyst at Anduril Industries.pdf,Planning Data Quality Analyst,Anduril Industries,Costa Mesa,CA,United States,unknown,112000,149000,USD,year,posting never states remote/hybrid/onsite
+P07,Job Listing - Carta Healthcare.pdf,Clinical Data Abstractor - GWTG - Part Time,Carta Healthcare,,,United States,remote,32,32,USD,hour,part time; minimum 60 hours a month
+P08,Veeva Systems - Data Steward.pdf,Data Steward,Veeva Systems,Dalian,,China,onsite,,,,,"title on board is Data Steward, body says Senior Data Steward. Only dollar figure is company revenue ($3B), not pay"
+P09,Screenshot 2026-10-05 at 8.13.52 PM.png,Full-Time STS Clinical Data Abstractor (Hourly) Non-Exempt,Carta Healthcare,,,United States,remote,32,32,USD,hour,
+P10,"Job Application for Senior Specialist, Provider Data Operations (US Healthcare Insurance) at Zocdoc.html","Senior Specialist, Provider Data Operations (US Healthcare Insurance)",Zocdoc,Pune,Maharashtra,India,unknown,,,,,"saved page has no description body, only title, meta tags and application form (form lists every country for phone codes)"
+P11,Screenshot 2026-10-05 at 8.13.58 PM.png,"Data Annotation Specialist, Generalist",Cohere,,,Canada,remote,30,30,CAD,hour,contract; 16 hours per week minimum
+P12,scan0001.pdf,Full-Time NSQIP Clinical Data Abstractor (Hourly) Non-Exempt,Carta Healthcare,,,United States,remote,32,32,USD,hour,image-only PDF
+P13,veeva media tech data ops.txt,Associate - Media Tech & Data Operations,Veeva Systems,New York,NY,United States,onsite,70000,85000,USD,year,
+P14,veeva_health_data_ops_analyst_compass.txt,Senior Health Data Operations Analyst - Compass,Veeva Systems,New York,NY,United States,remote,80000,125000,USD,year,
+P15,commure dhaka posting.txt,Data Operations Analyst (Bangladesh),Commure,Dhaka,,Bangladesh,unknown,,,,,"dollar figures in text are company funding and claims volume, not pay"
+P16,Manager Data Operations (Barcelona).txt,Manager Data Operations,Veeva Systems,Barcelona,,Spain,remote,50000,70000,EUR,year,"file is UTF-16; CORRECTED after first pass: my first labels said no pay. The extractor found EUR figures, I opened the file and the posting does list total compensation (not base salary) in EUR"
+P17,akasa_cdi_specialist.json,"Clinical Database, SME - Strategy (CDI Specialist)",AKASA,,,United States,remote,130000,165000,USD,year,JSON has no company name field; $180B and $250M in text are company figures
+P18,anduril_master_data_api.json,Supply Chain Master Data Analyst,Anduril Industries,Costa Mesa,CA,United States,onsite,129000,171000,USD,year,
+P19,Cohere annotation DS job.docx,"Data Annotation Specialist, Data Science",Cohere,,,Canada,remote,40,40,CAD,hour,contract; pay written as 40 CAD/hour with no $ sign
+P20,Veeva OpenData Lead Lisbon.docx,Data Operations Lead - OpenData (Remote),Veeva Systems,Lisbon,,Portugal,remote,25000,38000,EUR,year,"CORRECTED after first pass: my first labels said no pay. The extractor found EUR figures, I opened the file and the posting does list total compensation (not base salary) in EUR"

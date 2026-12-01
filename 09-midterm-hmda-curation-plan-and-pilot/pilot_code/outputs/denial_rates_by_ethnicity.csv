@@ -1,0 +1,6 @@
+derived_ethnicity,n,denied,denial_rate_pct,ci95_low,ci95_high,thin_group_flag
+Not Hispanic or Latino,8083,894,11.1,10.4,11.8,False
+Hispanic or Latino,2327,266,11.4,10.2,12.8,False
+Ethnicity Not Available,1601,198,12.4,10.8,14.1,False
+Joint,539,48,8.9,6.8,11.6,False
+Free Form Text Only,18,5,27.8,12.5,50.9,True

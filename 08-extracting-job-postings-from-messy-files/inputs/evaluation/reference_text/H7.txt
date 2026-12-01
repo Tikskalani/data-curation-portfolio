@@ -1,0 +1,98 @@
+Senior Technical Product Manager (Clinical Data Platform), Remote
+Remote, United States
+Product Management / Full Time
+
+As a Senior Technical Product Manager, Clinical Data Platform, you will be a key member of the team responsible for designing scalable technical, service, and content solutions that Support Aledade’s various lines of business, with a focus on Medicare Advantage and clinical data integration.
+ 
+In this role, you will partner with business owners, data analysts, engineers and clinical informaticists to define project goals, solution scope, implementation approaches, and rollout plans. You will play a critical role in expanding the platforms ability to ingest, standardize and serve clinical data at scale, including structured and unstructured data, to power downstream use cases.
+ 
+You will help identify and productionize AI/ML capabilities that extract and improve clinical insights from unstructured data and enhance data quality and completeness. As a platform focused product manager, you will bridge the gap between strategic business needs and core platform capabilities, ensuring Aledade delivers a high-quality, future ready clinical data foundation that can support AI innovation and scale operationally.   
+
+Primary Duties:
+Partner with business owners to cultivate a shared vision for the problem space, constraints, priorities and ideal end state, and be able to articulate and advocate for this perspective. 
+
+
+Ongoing optimization of live user workflows and capabilities including monitoring of key metrics & internal user feedback
+
+
+Work with internal teams and end users to develop a deep understanding of requirements, perform thoughtful technical solution designs, use data to test hypotheses, and support teams throughout execution.
+
+
+Write detailed user stories for new features, capturing detailed descriptions of business rationale, requirements, and success criteria that are defined by measurable outcomes.
+
+
+Develop short- and long-term roadmaps that deliver maximum value with minimum risk and assume ongoing iteration.
+
+
+Minimum Qualifications:
+8+ years of product management experience in healthcare technology, technology-enabled services industry, or a SaaS product.
+
+
+Experience using data and primary research to inform solution design and build internal business understanding.
+
+
+Experience with and understanding of the software development lifecycle and software development methodologies, including experience managing within Agile and Scrum teams.  
+
+
+Product development experience in the context of the development of a healthcare technology product.
+
+
+Preferred Knowledge, Skills and/or Abilities
+Excellent organizational and communication skills with an emphasis on problem-solving and building subject matter expertise.
+
+
+Intermediate understanding of EHR data integration and applicable data standards, including FHIR, QRDA, CCDA, SNOMED CT, LOINC, ICD-10, CPT and RxNorm
+
+
+Experience applying project management principles and techniques with an eye towards execution. To include skills in leading and managing change within the team and initiative more broadly.
+
+
+Knowledge of healthcare administrative and clinical data sets, including demographics, financials, encounters, labs, diagnoses, and medications.
+
+
+Familiarity with software development environments, version control systems and basic coding or scripting languages to better communicate with development teams and participate in technical discussions.
+
+
+Basic understanding of clinical workflows across inpatient, ambulatory, and ancillary care settings, including how data is captured and used in EHR systems.
+
+
+Experience working with EHR, practice management, revenue cycle tools, or population health platforms to support clinical or operational use cases..
+
+
+Experience with clinical datasets to ensure accurate patient record linkage, data integration, and interoperability between clinical, administrative and claims data sources.
+
+
+Experience applying NLP and/or ML techniques for extracting structured clinical insights from free-text data (e.g., clinical notes, CCDAs, scanned documents).
+
+
+Experience working with clinical data pipelines including ingestion, normalization, and mapping to standardized terminologies and schemas.
+
+
+Proficient in SQL, with experience querying large healthcare datasets in PostgresSQL or similar environments.
+
+
+Experience using Databricks to manage, process and analyze large-scale clinical data using Spark SQL, Delta Lake, and data pipelines, particularly for clinical interoperability workflows.
+
+
+Who We Are:
+Aledade PBC, a public benefit corporation, exists to empower the most transformational part of our health care landscape - independent primary care. We were founded in 2014, and since then, we've become the largest network of independent primary care in the country - helping practices, health centers and clinics deliver better care to their patients and thrive in value-based care. Additionally, by creating value-based contracts across a wide variety of health plans, we aim to flip the script on the traditional fee-for-service model. Our work strengthens continuity of care, aligns incentives and ensures primary care physicians are paid for what they do best - keeping patients healthy. If you want to help create a health care system that is good for patients, good for practices and good for society - and if you're eager to join a collaborative, inclusive and remote-first culture - you've come to the right place.
+ 
+What Does This Mean for You?
+At Aledade PBC, you will be part of a creative culture that is driven by a passion for tackling complex issues with respect, open-mindedness and a desire to learn. You will collaborate with team members who bring a wide range of experiences, interests, backgrounds, beliefs and achievements to their work - and who are all united by a shared passion for public health and a commitment to the Aledade mission.
+ 
+In addition to time off to support work-life balance and enjoyment, we offer the following comprehensive benefits package designed for the overall well-being of our team members:
+ 
+Flexible work schedules and the ability to work remotely are available for many roles
+Health, dental and vision insurance paid up to 80% for employees, dependents and domestic partners
+Robust time-off plan (21 days of PTO in your first year)
+Two paid volunteer days and 11 paid holidays
+12 weeks paid parental leave for all new parents
+Six weeks paid sabbatical after six years of service
+Educational Assistant Program and Clinical Employee Reimbursement Program
+401(k) with up to 4% match
+Stock options
+And much more!
+ 
+At Aledade PBC, we don’t just accept differences, we celebrate them! We strive to attract, develop and retain highly qualified individuals representing the diverse communities where we live and work. Aledade is committed to creating a diverse environment and is proud to be an equal opportunity employer. Employment policies and decisions at Aledade are based on merit, qualifications, performance and business needs. All qualified candidates will receive consideration for employment without regard to age, race, color, national origin, gender (including pregnancy, childbirth or medical conditions related to pregnancy or childbirth), gender identity or expression, religion, physical or mental disability, medical condition, legally protected genetic information, marital status, veteran status, or sexual orientation.
+ 
+ 

@@ -1,0 +1,7 @@
+{
+  "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=TX&counties=48157&years=2025",
+  "accessed_utc": "2026-10-06T06:45:00+00:00",
+  "sha256": "c0c4903d7e4f098109b1d0ccfe2ddca290ba5cb4ee9c6efedd56094a75e4e1a4",
+  "bytes": 14454220,
+  "approx_rows_by_newline": 38021
+}

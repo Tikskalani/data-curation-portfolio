@@ -1,0 +1,11 @@
+,2023,2024,2025
+raw: race Not Available % of rows,29.4,29.8,31.0
+raw: race Not Available % of decided,17.6,17.3,17.8
+raw: exact duplicate rows,57.0,53.0,68.0
+raw: interest rate Exempt rows,402.0,245.0,315.0
+raw: LTV over 150,19.0,25.0,14.0
+raw: R16 LTV outside rounding band,658.0,669.0,745.0
+curated: race Not Available %,15.7,15.1,15.9
+curated: income flagged %,1.3,1.1,1.5
+curated: DTI exempt or blank %,0.9,0.8,1.5
+curated: race recorded by lender observation,57.0,47.0,54.0

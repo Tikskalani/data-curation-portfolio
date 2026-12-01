@@ -1,0 +1,16 @@
+[project]
+name = "hmda-midterm-pilot"
+version = "0.1.0"
+description = "ITAI 3375 midterm pilot: audit and test a fair-lending style screen on the 2023 Fort Bend County HMDA public LAR"
+requires-python = ">=3.12"
+dependencies = ["pandas>=2.2"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

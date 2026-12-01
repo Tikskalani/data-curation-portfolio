@@ -1,0 +1,10 @@
+derived_race,n,denied,denial_rate_pct,ci95_low,ci95_high,thin_group_flag
+White,4449,367,8.2,7.5,9.1,False
+Asian,3257,360,11.1,10.0,12.2,False
+Black or African American,2387,391,16.4,14.9,17.9,False
+Race Not Available,1967,230,11.7,10.3,13.2,False
+Joint,343,35,10.2,7.4,13.9,False
+American Indian or Alaska Native,75,12,16.0,9.4,25.9,True
+2 or more minority races,63,8,12.7,6.6,23.1,True
+Native Hawaiian or Other Pacific Islander,24,7,29.2,14.9,49.2,True
+Free Form Text Only,3,1,33.3,6.1,79.2,True

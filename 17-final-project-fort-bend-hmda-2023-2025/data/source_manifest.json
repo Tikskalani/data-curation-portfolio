@@ -1,0 +1,35 @@
+{
+  "2023": {
+    "file": "fort_bend_2023.csv",
+    "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=TX&counties=48157&years=2023",
+    "redirected_to": null,
+    "release": null,
+    "how": "reused local copy",
+    "checked_utc": "2026-12-01T21:37:44+00:00",
+    "bytes": 12672862,
+    "sha256": "2c3a04e4dea9655199a72bb5d9700b3c2f7405fc7af581a67b2d51dccd94e4fa",
+    "matches_6_oct_2026_midterm_hash": true
+  },
+  "2024": {
+    "file": "fort_bend_2024.csv",
+    "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=TX&counties=48157&years=2024",
+    "redirected_to": null,
+    "release": null,
+    "how": "reused local copy",
+    "checked_utc": "2026-12-01T21:37:44+00:00",
+    "bytes": 13573059,
+    "sha256": "11f5fb12943113c31a5805c94ec8dc17d4d14f73057258fc6a408c1c16f87d24",
+    "matches_6_oct_2026_midterm_hash": true
+  },
+  "2025": {
+    "file": "fort_bend_2025.csv",
+    "url": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=TX&counties=48157&years=2025",
+    "redirected_to": null,
+    "release": null,
+    "how": "reused local copy",
+    "checked_utc": "2026-12-01T21:37:44+00:00",
+    "bytes": 14454220,
+    "sha256": "c0c4903d7e4f098109b1d0ccfe2ddca290ba5cb4ee9c6efedd56094a75e4e1a4",
+    "matches_6_oct_2026_midterm_hash": true
+  }
+}

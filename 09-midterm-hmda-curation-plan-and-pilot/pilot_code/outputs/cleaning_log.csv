@@ -1,0 +1,9 @@
+rule,column,values_blanked
+income missing,income,116
+income negative,income,5
+income zero_placeholder,income,42
+income over_5000_thousands,income,6
+ltv above 150,loan_to_value_ratio,0
+ltv Exempt,loan_to_value_ratio,0
+dti Exempt,debt_to_income_ratio,0
+"exact duplicate rows flagged, not dropped",(row),0

@@ -1,0 +1,16 @@
+[
+ {
+  "file": "PR.24.htm",
+  "url": "https://tcss.legis.texas.gov/resources/PR/htm/PR.24.htm",
+  "sha256": "ea334f441d758ba68079b8fe1aa6641e87a9cd1dca2e6d8c1a86d0bffd346c8c",
+  "paragraphs": 276,
+  "words": 9156
+ },
+ {
+  "file": "PR.92.htm",
+  "url": "https://tcss.legis.texas.gov/resources/PR/htm/PR.92.htm",
+  "sha256": "e4269dac3944639774c143e0d47b65b5bc12f5f3cb02a134f9abe67e05732df7",
+  "paragraphs": 1164,
+  "words": 34512
+ }
+]

@@ -1,0 +1,30 @@
+column,type,missing_n,meaning
+record_id,str,0,"Year and raw csv line number, e.g. 2024-1873. Unique."
+activity_year,int64,0,"HMDA activity year (2023, 2024, 2025)."
+source_file_sha256,str,0,SHA-256 of the raw county file this record came from (see source_manifest.json).
+source_row,int64,0,Line number in that raw csv (header is line 1).
+source_release,object,38508,"Which CFPB release the raw file is: one-year (2023, 2024) or snapshot (2025, first release, will be replaced)."
+lender_lei,str,0,Legal Entity Identifier of the reporting lender. Kept so results can be checked for lender concentration. Do not use to rank or name lenders.
+loan_type,str,0,"Conventional, FHA, VA or USDA."
+action_taken,str,0,"Originated, Approved not accepted, or Denied. Only decided applications are in this file."
+denied,int64,0,"1 if denied, else 0. Denial rate = mean of this column."
+denial_reason_1,str,0,"First denial reason as reported, or 'Not applicable (not denied)'."
+race,str,0,"derived_race as published by the CFPB. 'Joint' means applicant and co-applicant differ; it is a household type, not a race."
+race_comparison_group,str,0,"comparable (100+ decisions pooled), too few to compare, not available, or household type. Groups marked too few must not be compared."
+race_recorded_by_lender_observation,str,0,Whether the lender recorded race from visual observation or surname rather than the applicant saying it.
+ethnicity,str,0,derived_ethnicity as published.
+sex,str,0,derived_sex as published.
+age_band,str,0,Applicant age band. 'not available' replaces code 8888.
+loan_amount,Int64,0,"Dollars. Published rounded to the midpoint of a $10,000 interval."
+property_value,Int64,470,"Dollars. Published rounded to the midpoint of a $10,000 interval. May be blank or Exempt in source; then missing here."
+income_k,float64,508,"Gross annual income relied on, in thousands of dollars. Missing when income_flag is not ok."
+income_flag,str,0,"ok, blank, negative, zero placeholder, or over 5,000 thousand. Flagged values were set to missing, never corrected."
+income_band,str,0,"under 75k, 75k to 125k, 125k to 200k, 200k and over, or unknown. Built from income_k."
+ltv,float64,879,"Loan to value ratio (percent). Missing when ltv_flag is not ok. All records are first liens, so this is not combined LTV."
+ltv_flag,str,0,"ok, blank, exempt or over 150."
+ltv_outside_rounding_band,bool,0,"True if the stated LTV cannot come from loan_amount / property_value after the $10,000 rounding (rule R16). Flag only, values not changed."
+dti_exact,float64,17423,"Debt to income as an exact number, where the source gave one."
+dti_bucket,str,21497,"Debt to income as a published range such as '30%-<36%', where the source gave a range instead."
+dti_flag,str,0,"exact number, bucket, exempt or blank. The source mixes two encodings in one column; they are split here."
+lender_reports_partial_data,bool,0,True if any field on the source row is 'Exempt' (partial exemption lender).
+exact_duplicate_in_source,bool,0,"True if the source row has an identical copy in the same raw file. Flagged, not dropped: there is no loan key to prove it is the same loan."

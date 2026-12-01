@@ -1,0 +1,593 @@
+
+################ Q01: How many days does a landlord have to return a security deposit after the tenant moves out?
+--- rank 1 B-92.1031 (cos 0.6435)
+Sec. 92.1031. CONDITIONS FOR RETENTION OF SECURITY DEPOSIT OR RENT PREPAYMENT. (a) Except as provided in Subsection (b), a landlord who receives a security deposit or rent prepayment for a dwelling from a tenant who fails to occupy the dwelling according to a lease between the landlord and the tenant may not retain the security deposit or rent prepayment if:
+(1) the tenant secures a replacement tenant satisfactory to the landlord and the replacement tenant occupies the dwelling on or before the commencement date of the lease; or
+(2) the landlord secures a replacement tenant satisfactory to the landlord and the replacement tenant occupies the dwelling on or before the commencement date of the lease.
+(b) If the landlord secures the replacement tenant, the landlord may retain and deduct from the security deposit or rent prepayment either:
+(1) a sum agreed to in the lease as a lease cancellation fee; or
+(2) actual expenses incurred by the landlord in securing the replacement, including a reasonable amount for the time of the landlord in securing the replacement tenant.
+Added by Acts 1995, 74th Leg., ch. 869, Sec. 13, eff. Jan. 1, 1996.
+--- rank 2 B-92.103 (cos 0.6146)
+Sec. 92.103. OBLIGATION TO REFUND. (a) Except as provided by Section 92.107 , the landlord shall refund a security deposit to the tenant on or before the 30th day after the date the tenant surrenders the premises.
+(b) A requirement that a tenant give advance notice of surrender as a condition for refunding the security deposit is effective only if the requirement is underlined or is printed in conspicuous bold print in the lease.
+(c) The tenant's claim to the security deposit takes priority over the claim of any creditor of the landlord, including a trustee in bankruptcy.
+Acts 1983, 68th Leg., p. 3639, ch. 576, Sec. 1, eff. Jan. 1, 1984. Amended by Acts 1995, 74th Leg., ch. 744, Sec. 3, eff. Jan. 1, 1996.
+--- rank 3 B-92.104 (cos 0.6047)
+Sec. 92.104. RETENTION OF SECURITY DEPOSIT; ACCOUNTING. (a) Before returning a security deposit, the landlord may deduct from the deposit damages and charges for which the tenant is legally liable under the lease or as a result of breaching the lease.
+(b) The landlord may not retain any portion of a security deposit to cover normal wear and tear.
+(c) If the landlord retains all or part of a security deposit under this section, the landlord shall give to the tenant the balance of the security deposit, if any, together with a written description and itemized list of all deductions. The landlord is not required to give the tenant a description and itemized list of deductions if:
+(1) the tenant owes rent when he surrenders possession of the premises; and
+(2) there is no controversy concerning the amount of rent owed.
+Acts 1983, 68th Leg., p. 3640, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+
+################ Q02: Does the landlord still have to send back the deposit if the tenant never gave a forwarding address?
+--- rank 1 B-92.107 (cos 0.8239)
+Sec. 92.107. TENANT'S FORWARDING ADDRESS. (a) The landlord is not obligated to return a tenant's security deposit or give the tenant a written description of damages and charges until the tenant gives the landlord a written statement of the tenant's forwarding address for the purpose of refunding the security deposit.
+(b) The tenant does not forfeit the right to a refund of the security deposit or the right to receive a description of damages and charges merely for failing to give a forwarding address to the landlord.
+Acts 1983, 68th Leg., p. 3641, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+--- rank 2 B-92.110 (cos 0.636)
+Sec. 92.110. LEASE WITHOUT SECURITY DEPOSIT; REQUIRED NOTICE. (a) If a security deposit was not required by a residential lease and the tenant is liable for damages and charges on surrender of the premises, the landlord shall notify the tenant in writing of the landlord's claim for damages and charges on or before the date the landlord reports the claim to a consumer reporting agency or third-party debt collector.
+(b) A landlord is not required to provide the notice under Subsection (a) if the tenant has not given the landlord the tenant's forwarding address as provided by Section 92.107 .
+(c) If a landlord does not provide the tenant the notice as required by this section, the landlord forfeits the right to collect damages and charges from the tenant. Forfeiture of the right to collect damages and charges from the tenant is the exclusive remedy for the failure to provide the proper notice to the tenant.
+Added by Acts 2015, 84th Leg., R.S., Ch. 1198 (S.B. 1367 ), Sec. 6, eff. January 1, 2016.
+--- rank 3 B-92.103 (cos 0.5821)
+Sec. 92.103. OBLIGATION TO REFUND. (a) Except as provided by Section 92.107 , the landlord shall refund a security deposit to the tenant on or before the 30th day after the date the tenant surrenders the premises.
+(b) A requirement that a tenant give advance notice of surrender as a condition for refunding the security deposit is effective only if the requirement is underlined or is printed in conspicuous bold print in the lease.
+(c) The tenant's claim to the security deposit takes priority over the claim of any creditor of the landlord, including a trustee in bankruptcy.
+Acts 1983, 68th Leg., p. 3639, ch. 576, Sec. 1, eff. Jan. 1, 1984. Amended by Acts 1995, 74th Leg., ch. 744, Sec. 3, eff. Jan. 1, 1996.
+
+################ Q03: Can a landlord take money out of the deposit for normal wear and tear?
+--- rank 1 B-92.104 (cos 0.6152)
+Sec. 92.104. RETENTION OF SECURITY DEPOSIT; ACCOUNTING. (a) Before returning a security deposit, the landlord may deduct from the deposit damages and charges for which the tenant is legally liable under the lease or as a result of breaching the lease.
+(b) The landlord may not retain any portion of a security deposit to cover normal wear and tear.
+(c) If the landlord retains all or part of a security deposit under this section, the landlord shall give to the tenant the balance of the security deposit, if any, together with a written description and itemized list of all deductions. The landlord is not required to give the tenant a description and itemized list of deductions if:
+(1) the tenant owes rent when he surrenders possession of the premises; and
+(2) there is no controversy concerning the amount of rent owed.
+Acts 1983, 68th Leg., p. 3640, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+--- rank 2 B-92.109 (cos 0.5545)
+Sec. 92.109. LIABILITY OF LANDLORD. (a) A landlord who in bad faith retains a security deposit in violation of this subchapter is liable for an amount equal to the sum of $100, three times the portion of the deposit wrongfully withheld, and the tenant's reasonable attorney's fees in a suit to recover the deposit.
+(b) A landlord who in bad faith does not provide a written description and itemized list of damages and charges in violation of this subchapter:
+(1) forfeits the right to withhold any portion of the security deposit or to bring suit against the tenant for damages to the premises; and
+(2) is liable for the tenant's reasonable attorney's fees in a suit to recover the deposit.
+(c) In an action brought by a tenant under this subchapter, the landlord has the burden of proving that the retention of any portion of the security deposit was reasonable.
+(d) A landlord who fails either to return a security deposit or to provide a written description and itemization of deductions on or before the 30th day after the date the tenant surrenders possession is presumed to have acted in bad faith.
+Acts 1983, 68th Leg., p. 3641, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+--- rank 3 B-92.111-p4 (cos 0.5311)
+Sec. 92.111. FEE IN LIEU OF SECURITY DEPOSIT. (continued)
+(3) the tenant is entitled to any defenses to payment against the insurer as against the landlord.
+(m) If an insurer seeks reimbursement under Subsection (l)(2), the insurer must include in the reimbursement demand:
+(1) evidence of damages or unpaid rent that the landlord submitted to the insurer;
+(2) evidence of damage repair costs that the landlord submitted to the insurer; and
+(3) a copy of the settled claim that documents payments made by the insurer to the landlord.
+Added by Acts 2021, 87th Leg., R.S., Ch. 189 (S.B. 1783 ), Sec. 1, eff. September 1, 2021.
+
+################ Q04: What penalty does a landlord face for keeping a deposit in bad faith, and when is bad faith presumed?
+--- rank 1 B-92.109 (cos 0.7703)
+Sec. 92.109. LIABILITY OF LANDLORD. (a) A landlord who in bad faith retains a security deposit in violation of this subchapter is liable for an amount equal to the sum of $100, three times the portion of the deposit wrongfully withheld, and the tenant's reasonable attorney's fees in a suit to recover the deposit.
+(b) A landlord who in bad faith does not provide a written description and itemized list of damages and charges in violation of this subchapter:
+(1) forfeits the right to withhold any portion of the security deposit or to bring suit against the tenant for damages to the premises; and
+(2) is liable for the tenant's reasonable attorney's fees in a suit to recover the deposit.
+(c) In an action brought by a tenant under this subchapter, the landlord has the burden of proving that the retention of any portion of the security deposit was reasonable.
+(d) A landlord who fails either to return a security deposit or to provide a written description and itemization of deductions on or before the 30th day after the date the tenant surrenders possession is presumed to have acted in bad faith.
+Acts 1983, 68th Leg., p. 3641, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+--- rank 2 B-92.354 (cos 0.6594)
+Sec. 92.354. LIABILITY OF LANDLORD. A landlord who in bad faith fails to refund an application fee or deposit in violation of this subchapter is liable for an amount equal to the sum of $100, three times the amount wrongfully retained, and the applicant's reasonable attorney's fees.
+Added by Acts 1995, 74th Leg., ch. 744, Sec. 5, eff. Jan. 1, 1996. Renumbered from Property Code Sec. 92.334 by Acts 1997, 75th Leg., ch. 165, Sec. 31.01(71), eff. Sept. 1, 1997.
+Amended by:
+Acts 2007, 80th Leg., R.S., Ch. 917 (H.B. 3101 ), Sec. 9, eff. January 1, 2008.
+--- rank 3 B-92.108 (cos 0.6478)
+Sec. 92.108. LIABILITY FOR WITHHOLDING LAST MONTH'S RENT. (a) The tenant may not withhold payment of any portion of the last month's rent on grounds that the security deposit is security for unpaid rent.
+(b) A tenant who violates this section is presumed to have acted in bad faith. A tenant who in bad faith violates this section is liable to the landlord for an amount equal to three times the rent wrongfully withheld and the landlord's reasonable attorney's fees in a suit to recover the rent.
+Acts 1983, 68th Leg., p. 3641, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+
+################ Q05: What is the most a landlord can charge as a late fee for an apartment in a 200-unit complex?
+--- rank 1 B-92.019-p1 (cos 0.7127)
+Sec. 92.019. LATE PAYMENT OF RENT; FEES. (a) A landlord may not collect from a tenant a late fee for failing to pay any portion of the tenant's rent unless:
+(1) notice of the fee is included in a written lease;
+(2) the fee is reasonable; and
+(3) any portion of the tenant's rent has remained unpaid two full days after the date the rent was originally due.
+(a-1) For purposes of this section, a late fee is considered reasonable if:
+(1) the late fee is not more than:
+(A) 12 percent of the amount of rent for the rental period under the lease for a dwelling located in a structure that contains not more than four dwelling units; or
+(B) 10 percent of the amount of rent for the rental period under the lease for a dwelling located in a structure that contains more than four dwelling units; or
+(2) the late fee is more than the applicable amount under Subdivision (1), but not more than uncertain damages to the landlord related to the late payment of rent, including direct or indirect expenses, direct or indirect costs, or overhead associated with the collection of late payment.
+(b) A late fee under this section may include an initial fee and a daily fee for each day any portion of the tenant's rent continues to remain unpaid, and the combined fees are considered a single late fee for purposes of this section.
+(c) A landlord who violates this section is liable to the tenant for an amount equal to the sum of $100, three times the amount of the late fee collected in violation of this section, and the tenant's reasonable attorney's fees.
+--- rank 2 B-92.008-p6 (cos 0.5913)
+Sec. 92.008. INTERRUPTION OF UTILITIES. (continued)
+(q) The landlord may not evict a tenant for failure to pay an electric bill when the landlord has interrupted the tenant's electric service under Subsection (h) unless the tenant fails to pay for the electric service after the electric service has been interrupted for at least two days, not including weekends or state or federal holidays.
+(r) Subject to this subsection, a reconnection fee may be applied if electric service to the tenant is disconnected for nonpayment of bills under Subsection (h). The reconnection fee must be computed based on the average cost to the landlord for the expenses associated with the reconnection, but may not exceed $10. A reconnection fee may not be applied unless agreed to by the tenant in a written lease that states the exact dollar amount of the reconnection fee. A fee may not be applied to a deferred payment plan entered into under this section.
+Acts 1983, 68th Leg., p. 3632, ch. 576, Sec. 1, eff. Jan. 1, 1984. Amended by Acts 1985, 69th Leg., ch. 200, Sec. 4, eff. Aug. 26, 1985. Renumbered from Sec. 91.002 by Acts 1987, 70th Leg., ch. 683, Sec. 2, eff. Aug. 31, 1987. Amended as Sec. 91.002 by Acts 1987, 70th Leg., ch. 826, Sec. 1, eff. Aug. 31, 1987. Renumbered from Sec. 91.002 and amended by Acts 1989, 71st Leg., ch. 689, Sec. 1, 3, eff. Sept. 1, 1989. Amended by Acts 1995, 74th Leg., ch. 869, Sec. 1, eff. Jan. 1, 1996; Acts 1995, 74th Leg., ch. 952, Sec. 1, eff. Sept. 1, 1995.
+Amended by:
+Acts 2009, 81st Leg., R.S., Ch. 1112 (H.B. 882 ), Sec. 1, eff. January 1, 2010.
+Acts 2009, 81st Leg., R.S., Ch. 1112 (H.B. 882 ), Sec. 3, eff. January 1, 2010.
+--- rank 3 B-92.019-p2 (cos 0.5849)
+Sec. 92.019. LATE PAYMENT OF RENT; FEES. (continued)
+(d) A provision of a lease that purports to waive a right or exempt a party from a liability or duty under this section is void.
+(e) This section relates only to a fee, charge, or other sum of money required to be paid under the lease if rent is not paid as provided by Subsection (a)(3), and does not affect the landlord's right to terminate the lease or take other action permitted by the lease or other law. Payment of the fee, charge, or other sum of money by a tenant does not waive the right or remedies provided by this section.
+Added by Acts 2007, 80th Leg., R.S., Ch. 917 (H.B. 3101 ), Sec. 3, eff. January 1, 2008.
+Amended by:
+Acts 2009, 81st Leg., R.S., Ch. 1268 (H.B. 1109 ), Sec. 1, eff. June 19, 2009.
+Acts 2019, 86th Leg., R.S., Ch. 629 (S.B. 1414 ), Sec. 1, eff. September 1, 2019.
+
+################ Q06: How long does rent have to be unpaid before a late fee can be charged?
+--- rank 1 B-92.019-p1 (cos 0.7654)
+Sec. 92.019. LATE PAYMENT OF RENT; FEES. (a) A landlord may not collect from a tenant a late fee for failing to pay any portion of the tenant's rent unless:
+(1) notice of the fee is included in a written lease;
+(2) the fee is reasonable; and
+(3) any portion of the tenant's rent has remained unpaid two full days after the date the rent was originally due.
+(a-1) For purposes of this section, a late fee is considered reasonable if:
+(1) the late fee is not more than:
+(A) 12 percent of the amount of rent for the rental period under the lease for a dwelling located in a structure that contains not more than four dwelling units; or
+(B) 10 percent of the amount of rent for the rental period under the lease for a dwelling located in a structure that contains more than four dwelling units; or
+(2) the late fee is more than the applicable amount under Subdivision (1), but not more than uncertain damages to the landlord related to the late payment of rent, including direct or indirect expenses, direct or indirect costs, or overhead associated with the collection of late payment.
+(b) A late fee under this section may include an initial fee and a daily fee for each day any portion of the tenant's rent continues to remain unpaid, and the combined fees are considered a single late fee for purposes of this section.
+(c) A landlord who violates this section is liable to the tenant for an amount equal to the sum of $100, three times the amount of the late fee collected in violation of this section, and the tenant's reasonable attorney's fees.
+--- rank 2 B-92.019-p2 (cos 0.6878)
+Sec. 92.019. LATE PAYMENT OF RENT; FEES. (continued)
+(d) A provision of a lease that purports to waive a right or exempt a party from a liability or duty under this section is void.
+(e) This section relates only to a fee, charge, or other sum of money required to be paid under the lease if rent is not paid as provided by Subsection (a)(3), and does not affect the landlord's right to terminate the lease or take other action permitted by the lease or other law. Payment of the fee, charge, or other sum of money by a tenant does not waive the right or remedies provided by this section.
+Added by Acts 2007, 80th Leg., R.S., Ch. 917 (H.B. 3101 ), Sec. 3, eff. January 1, 2008.
+Amended by:
+Acts 2009, 81st Leg., R.S., Ch. 1268 (H.B. 1109 ), Sec. 1, eff. June 19, 2009.
+Acts 2019, 86th Leg., R.S., Ch. 629 (S.B. 1414 ), Sec. 1, eff. September 1, 2019.
+--- rank 3 B-92.0191 (cos 0.6254)
+Sec. 92.0191. STATEMENT OF LATE FEES. A tenant may request that the landlord provide to the tenant a written statement of whether the tenant owes a late fee to the landlord and, if so, the amount of the late fee. On request of the tenant, the landlord shall provide the statement to the tenant by any established means regularly used for written communication between the landlord and the tenant. A landlord's failure to respond does not affect the tenant's liability for any late fee owed to the landlord.
+Added by Acts 2019, 86th Leg., R.S., Ch. 629 (S.B. 1414 ), Sec. 2, eff. September 1, 2019.
+
+################ Q07: How much written notice must a landlord give a tenant who did not pay rent before filing an eviction?
+--- rank 1 B-24.005-p1 (cos 0.6824)
+Sec. 24.005. NOTICE REQUIRED BEFORE FILING CERTAIN EVICTION SUITS. (a) If the occupant is a tenant under a written lease or oral rental agreement, the landlord must give a tenant who defaults or holds over beyond the end of the rental term or renewal period at least three days' written notice to vacate the premises before the landlord files a forcible detainer suit, unless the parties have contracted for a shorter or longer notice period in a written lease or agreement. In a forcible detainer suit against a tenant whose right of possession is terminated based solely on nonpayment of rent and who was not late or delinquent in paying rent to the landlord before the month in which the notice is given, written notice under this section shall be given in the form of a notice to pay rent or vacate. In a forcible detainer suit against a tenant whose right of possession is terminated based on nonpayment of rent and who was late or delinquent in paying rent to the landlord before the month in which the notice is given, written notice under this section may be given in the form of either a notice to pay rent or vacate or a notice to vacate. A landlord who files a forcible detainer suit on grounds that the tenant is holding over beyond the end of the rental term or renewal period must also comply with the tenancy termination requirements of Section 91.001 .
+--- rank 2 B-24.005-p5 (cos 0.6546)
+Sec. 24.005. NOTICE REQUIRED BEFORE FILING CERTAIN EVICTION SUITS. (continued)
+Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(1), eff. January 1, 2026.
+--- rank 3 B-24.0054-p1 (cos 0.6491)
+Sec. 24.0054. TENANT'S FAILURE TO PAY RENT DURING APPEAL.
+(a) During an appeal of an eviction case, the justice court or county court, as applicable, on request shall immediately issue a writ of possession, without hearing, if a tenant fails to pay rent into the appropriate court registry as required by Section 24.0053 and the justice court has provided the written notice required by Section 24.0053 (a-1).
+(a-1) The sheriff, the constable, or another law enforcement officer shall execute a writ of possession under Subsection (a) in accordance with Sections 24.0061 (d) through (h). The landlord shall bear the costs of issuing and executing the writ of possession.
+(a-2) If the justice court issues a writ of possession under this section, the justice court shall forward the transcript and original papers in the eviction case to the county court for trial de novo to resolve any remaining issues in the case, such as rent or attorney's fees, notwithstanding the fact that the writ has been issued or executed.
+(a-3) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(a-4) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(b) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(c) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(d) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(e) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+
+################ Q08: After a foreclosure sale, how much notice does the buyer have to give a tenant who is paying rent on time?
+--- rank 1 B-24.005-p2 (cos 0.7847)
+Sec. 24.005. NOTICE REQUIRED BEFORE FILING CERTAIN EVICTION SUITS. (continued)
+(b) If the occupant is a tenant at will or by sufferance, the landlord must give the tenant at least three days' written notice to vacate before the landlord files a forcible detainer suit unless the parties have contracted for a shorter or longer notice period in a written lease or agreement. If a building is purchased at a tax foreclosure sale or a trustee's foreclosure sale under a lien superior to the tenant's lease and the tenant timely pays rent and is not otherwise in default under the tenant's lease after foreclosure, the purchaser must give a residential tenant of the building at least 30 days' written notice to vacate if the purchaser chooses not to continue the lease. The tenant is considered to timely pay the rent under this subsection if, during the month of the foreclosure sale, the tenant pays the rent for that month to the landlord before receiving any notice that a foreclosure sale is scheduled during the month or pays the rent for that month to the foreclosing lienholder or the purchaser at foreclosure not later than the fifth day after the date of receipt of a written notice of the name and address of the purchaser that requests payment. Before a foreclosure sale, a foreclosing lienholder may give written notice to a tenant stating that a foreclosure notice has been given to the landlord or owner of the property and specifying the date of the foreclosure.
+(c) If the occupant is a tenant of a person who acquired possession by forcible entry, the landlord must give the person at least three days' written notice to vacate before the landlord files a forcible detainer suit.
+--- rank 2 B-24.005-p1 (cos 0.5532)
+Sec. 24.005. NOTICE REQUIRED BEFORE FILING CERTAIN EVICTION SUITS. (a) If the occupant is a tenant under a written lease or oral rental agreement, the landlord must give a tenant who defaults or holds over beyond the end of the rental term or renewal period at least three days' written notice to vacate the premises before the landlord files a forcible detainer suit, unless the parties have contracted for a shorter or longer notice period in a written lease or agreement. In a forcible detainer suit against a tenant whose right of possession is terminated based solely on nonpayment of rent and who was not late or delinquent in paying rent to the landlord before the month in which the notice is given, written notice under this section shall be given in the form of a notice to pay rent or vacate. In a forcible detainer suit against a tenant whose right of possession is terminated based on nonpayment of rent and who was late or delinquent in paying rent to the landlord before the month in which the notice is given, written notice under this section may be given in the form of either a notice to pay rent or vacate or a notice to vacate. A landlord who files a forcible detainer suit on grounds that the tenant is holding over beyond the end of the rental term or renewal period must also comply with the tenancy termination requirements of Section 91.001 .
+--- rank 3 B-24.005-p3 (cos 0.5334)
+Sec. 24.005. NOTICE REQUIRED BEFORE FILING CERTAIN EVICTION SUITS. (continued)
+(c-1) If a federal law or rule requires a landlord to give notice to a tenant before the landlord requires the tenant to vacate the premises:
+(1) a landlord that satisfies the notice requirements of this section is not required to delay the filing of an eviction suit based on the federal requirement;
+(2) the federal requirement is not a basis for a court to delay or abate the conduct of the eviction suit; and
+(3) a writ of possession may not be served on the tenant until the period between the delivery of the notice under this section and the service of the writ equals or exceeds the period prescribed by the federal requirement.
+(d) In all situations in which the entry by the occupant was a forcible entry under Section 24.001 , the person entitled to possession must give the occupant oral or written notice to vacate before the landlord files a forcible entry and detainer suit. The notice to vacate under this subsection may be to vacate immediately or by a specified deadline.
+(e) If the lease or applicable state or federal law or rule requires a landlord to give a tenant an opportunity to respond to a notice of proposed eviction before filing an eviction suit:
+(1) the notice period in a notice to pay rent or vacate or notice to vacate under Subsection (a) may, at the landlord's discretion, run concurrently with the period provided for the tenant to respond to the notice of proposed eviction; and
+(2) the notice to pay rent or vacate or notice to vacate may include the required opportunity to respond to the notice of proposed eviction.
+(f) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(1), eff. January 1, 2026.
+
+################ Q09: How many days does a party have to appeal an eviction judgment from the justice court?
+--- rank 1 B-24.005107 (cos 0.7009)
+Sec. 24.005107. APPEAL TO COUNTY COURT. (a) A party may appeal the judgment of a justice court in an eviction suit by filing a bond, cash deposit, or statement of inability to afford payment of court costs with the justice court not later than the fifth day after the date the judgment is signed. A tenant who files an appeal must affirm, under penalty of perjury, the tenant's good faith belief that the tenant has a meritorious defense and that the appeal is not for the purpose of delay. An appeal is perfected when a bond, cash deposit, or statement of inability to afford payment of court costs is timely filed with the justice court in accordance with this section.
+(b) The justice court shall forward the transcript and original papers in an appeal of an eviction case to the county court, by electronic means or otherwise, not earlier than 4 p.m. on the sixth day or later than 4 p.m. on the 10th day after the date the tenant files the appeal, except that, if the court confirms that the tenant has timely paid the initial rent payment into the justice court registry in accordance with Section 24.0053 , the court may forward the transcript and original papers immediately.
+(c) The county court shall hold a trial not later than the 21st day after the date the transcript and original papers are delivered to the county court.
+Added by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 7, eff. January 1, 2026.
+--- rank 2 B-92.0563-p2 (cos 0.6974)
+Sec. 92.0563. TENANT'S JUDICIAL REMEDIES. (continued)
+(d) If a suit is filed in a justice court requesting relief under Subsection (a), the justice court shall conduct a hearing on the request not earlier than the sixth day after the date of service of citation and not later than the 10th day after that date.
+(e) A justice court may not award a judgment under this section, including an order of repair, that exceeds $20,000, excluding interest and costs of court.
+(f) An appeal of a judgment of a justice court under this section takes precedence in county court and may be held at any time after the eighth day after the date the transcript is filed in the county court. An owner of real property who files a notice of appeal of a judgment of a justice court to the county court perfects the owner's appeal and stays the effect of the judgment without the necessity of posting an appeal bond.
+Added by Acts 1989, 71st Leg., ch. 650, Sec. 8, eff. Aug. 28, 1989.
+Amended by:
+Acts 2009, 81st Leg., R.S., Ch. 225 (S.B. 1448 ), Sec. 1, eff. January 1, 2010.
+Acts 2023, 88th Leg., R.S., Ch. 89 (S.B. 1259 ), Sec. 1, eff. September 1, 2023.
+Acts 2023, 88th Leg., R.S., Ch. 861 (H.B. 3474 ), Sec. 3.003(a), eff. September 1, 2023.
+--- rank 3 B-24.0053-p2 (cos 0.6601)
+Sec. 24.0053. PAYMENT OF RENT DURING APPEAL OF EVICTION. (continued)
+(4) for a court that closes before 5 p.m. on the date specified by Subdivision (3), the time the court closes; and
+(5) a statement that failure to pay the required amount into the justice court or county court registry, as applicable, by the date prescribed by Subdivision (3) may result in the justice court or county court issuing a writ of possession without a hearing.
+(a-2) The tenant shall:
+(1) not later than the fifth day after the date the tenant files the appeal, pay rent for one rental pay period into the justice court registry; and
+(2) on or before the beginning of each rental pay period during the pendency of the appeal, pay rent for one rental pay period into the justice court or county court registry, as applicable, according to the court in which the case is pending at the time of payment.
+(a-3) The justice court or county court, as applicable, shall disburse rent paid into the justice court or county court registry to the landlord on request at any time during or after the pendency of the appeal.
+(a-4) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(2), eff. January 1, 2026.
+(a-5) A tenant's payment of rent into a court registry under this section relieves the tenant of the obligation to pay rent to the landlord only for the rental pay period for which the payment is made.
+(b) If a government agency is responsible for all or a portion of the rent under an agreement with the landlord, the tenant shall pay only that portion of the rent determined by the justice court under Subsection (a) to be paid by the tenant during appeal, subject to either party's right to contest that determination under Subsection (c).
+
+################ Q10: How soon after winning an eviction can the landlord get a writ of possession?
+--- rank 1 B-24.0054-p1 (cos 0.7071)
+Sec. 24.0054. TENANT'S FAILURE TO PAY RENT DURING APPEAL.
+(a) During an appeal of an eviction case, the justice court or county court, as applicable, on request shall immediately issue a writ of possession, without hearing, if a tenant fails to pay rent into the appropriate court registry as required by Section 24.0053 and the justice court has provided the written notice required by Section 24.0053 (a-1).
+(a-1) The sheriff, the constable, or another law enforcement officer shall execute a writ of possession under Subsection (a) in accordance with Sections 24.0061 (d) through (h). The landlord shall bear the costs of issuing and executing the writ of possession.
+(a-2) If the justice court issues a writ of possession under this section, the justice court shall forward the transcript and original papers in the eviction case to the county court for trial de novo to resolve any remaining issues in the case, such as rent or attorney's fees, notwithstanding the fact that the writ has been issued or executed.
+(a-3) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(a-4) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(b) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(c) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(d) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+(e) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(3), eff. January 1, 2026.
+--- rank 2 B-24.0061-p1 (cos 0.6913)
+Sec. 24.0061. WRIT OF POSSESSION. (a) A landlord who prevails in an eviction suit is entitled to a judgment for possession of the premises and a writ of possession. In this chapter, "premises" means:
+(1) a unit that is occupied or rented; and
+(2) any outside area or facility:
+(A) that a tenant is entitled to use under a written lease or oral rental agreement;
+(B) that is held out for the use of tenants generally; and
+(C) that is occupied by or in the possession of the person against whom the eviction suit is filed.
+(b) A writ of possession may not be issued before the sixth day after the date on which the judgment for possession is rendered unless a possession bond has been filed and approved under the Texas Rules of Civil Procedure.
+(b-1) The issuance of a writ of possession is a ministerial act not subject to review or delay. A sheriff or constable, including a deputy sheriff or deputy constable, shall serve the writ of possession not later than the fifth business day after the date the writ is issued. If the writ of possession is not served on or before the fifth business day after the date the writ is issued, the landlord may, but is not obligated to, have the writ served by any other law enforcement officer, including an off-duty officer with appropriate identification, who has received training as described by Section 24.0051 (f).
+(c) The court shall notify a tenant in writing of a default judgment for possession or a judgment for possession under Section 24.005106 by sending a copy of the judgment to the premises by first class mail not later than 48 hours after the entry of the judgment.
+--- rank 3 B-24.005-p1 (cos 0.6656)
+Sec. 24.005. NOTICE REQUIRED BEFORE FILING CERTAIN EVICTION SUITS. (a) If the occupant is a tenant under a written lease or oral rental agreement, the landlord must give a tenant who defaults or holds over beyond the end of the rental term or renewal period at least three days' written notice to vacate the premises before the landlord files a forcible detainer suit, unless the parties have contracted for a shorter or longer notice period in a written lease or agreement. In a forcible detainer suit against a tenant whose right of possession is terminated based solely on nonpayment of rent and who was not late or delinquent in paying rent to the landlord before the month in which the notice is given, written notice under this section shall be given in the form of a notice to pay rent or vacate. In a forcible detainer suit against a tenant whose right of possession is terminated based on nonpayment of rent and who was late or delinquent in paying rent to the landlord before the month in which the notice is given, written notice under this section may be given in the form of either a notice to pay rent or vacate or a notice to vacate. A landlord who files a forcible detainer suit on grounds that the tenant is holding over beyond the end of the rental term or renewal period must also comply with the tenancy termination requirements of Section 91.001 .
+
+################ Q11: If the landlord changes my locks because I'm behind on rent, how do I get a key and do I have to pay first?
+--- rank 1 B-92.0081-p3 (cos 0.6468)
+Sec. 92.0081. REMOVAL OF PROPERTY AND EXCLUSION OF RESIDENTIAL TENANT. (continued)
+(e-1) A landlord who changes the locks or otherwise prevents a tenant from entering the tenant's individual rental unit may not change the locks or otherwise prevent a tenant from entering a common area of residential rental property.
+(f) A landlord who intentionally prevents a tenant from entering the tenant's dwelling under Subsection (b)(3) must provide the tenant with a key to the changed lock on the dwelling without regard to whether the tenant pays the delinquent rent.
+(g) If a landlord arrives at the dwelling in a timely manner in response to a tenant's telephone call to the number contained in the notice as described by Subsection (c)(1) and the tenant is not present to receive the key to the changed lock, the landlord shall leave a notice on the front door of the dwelling stating the time the landlord arrived with the key and the street address to which the tenant may go to obtain the key during the landlord's normal office hours.
+(h) If a landlord violates this section, the tenant may:
+(1) either recover possession of the premises or terminate the lease; and
+(2) recover from the landlord a civil penalty of one month's rent plus $1,000, actual damages, court costs, and reasonable attorney's fees in an action to recover property damages, actual expenses, or civil penalties, less any delinquent rent or other sums for which the tenant is liable to the landlord.
+(i) If a landlord violates Subsection (f), the tenant may recover, in addition to the remedies provided by Subsection (h), an additional civil penalty of one month's rent.
+(j) A provision of a lease that purports to waive a right or to exempt a party from a liability or duty under this section is void.
+--- rank 2 B-92.156 (cos 0.6035)
+Sec. 92.156. REKEYING OR CHANGE OF SECURITY DEVICES. (a) Except as otherwise provided by Subsection (e), a security device operated by a key, card, or combination shall be rekeyed by the landlord at the landlord's expense not later than the seventh day after each tenant turnover date.
+(b) A landlord shall perform additional rekeying or change a security device at the tenant's expense if requested by the tenant. A tenant may make an unlimited number of requests under this subsection.
+(c) The expense of rekeying security devices for purposes of the use or change of the landlord's master key must be paid by the landlord.
+(d) This section does not apply to locks on closet doors or other interior doors.
+(e) If a tenant vacates the premises in breach of a written lease, the landlord may deduct from the tenant's security deposit the reasonable cost incurred by the landlord to rekey a security device as required by this section only if the lease includes a provision that is underlined or printed in boldface type authorizing the deduction.
+Amended by Acts 1993, 73rd Leg., ch. 357, Sec. 3, eff. Sept. 1, 1993.
+Amended by:
+Acts 2015, 84th Leg., R.S., Ch. 1072 (H.B. 2404 ), Sec. 1, eff. January 1, 2016.
+--- rank 3 B-92.166 (cos 0.5924)
+Sec. 92.166. NOTICE OF TENANT'S DEDUCTION OF REPAIR COSTS FROM RENT. (a) A tenant shall notify the landlord of a rent deduction attributable to the tenant's installing, repairing, changing, replacing, or rekeying of a security device under Section 92.164 (a)(1) or 92.165 (1) after the landlord's failure to comply with this subchapter. The notice must be given at the time of the reduced rent payment.
+(b) Unless otherwise provided in a written lease, a tenant shall provide one duplicate of the key to any key-operated security device installed or rekeyed by the tenant under Section 92.164 (a)(1) or 92.165 (1) within a reasonable time after the landlord's written request for the key.
+Added by Acts 1993, 73rd Leg., ch. 357, Sec. 3, eff. Sept. 1, 1993.
+
+################ Q12: How many days does the landlord have to rekey the locks after the previous tenant moves out?
+--- rank 1 B-92.0081-p3 (cos 0.6575)
+Sec. 92.0081. REMOVAL OF PROPERTY AND EXCLUSION OF RESIDENTIAL TENANT. (continued)
+(e-1) A landlord who changes the locks or otherwise prevents a tenant from entering the tenant's individual rental unit may not change the locks or otherwise prevent a tenant from entering a common area of residential rental property.
+(f) A landlord who intentionally prevents a tenant from entering the tenant's dwelling under Subsection (b)(3) must provide the tenant with a key to the changed lock on the dwelling without regard to whether the tenant pays the delinquent rent.
+(g) If a landlord arrives at the dwelling in a timely manner in response to a tenant's telephone call to the number contained in the notice as described by Subsection (c)(1) and the tenant is not present to receive the key to the changed lock, the landlord shall leave a notice on the front door of the dwelling stating the time the landlord arrived with the key and the street address to which the tenant may go to obtain the key during the landlord's normal office hours.
+(h) If a landlord violates this section, the tenant may:
+(1) either recover possession of the premises or terminate the lease; and
+(2) recover from the landlord a civil penalty of one month's rent plus $1,000, actual damages, court costs, and reasonable attorney's fees in an action to recover property damages, actual expenses, or civil penalties, less any delinquent rent or other sums for which the tenant is liable to the landlord.
+(i) If a landlord violates Subsection (f), the tenant may recover, in addition to the remedies provided by Subsection (h), an additional civil penalty of one month's rent.
+(j) A provision of a lease that purports to waive a right or to exempt a party from a liability or duty under this section is void.
+--- rank 2 B-92.0081-p2 (cos 0.6566)
+Sec. 92.0081. REMOVAL OF PROPERTY AND EXCLUSION OF RESIDENTIAL TENANT. (continued)
+(3) the amount of rent and other charges for which the tenant is delinquent.
+(d) A landlord may not intentionally prevent a tenant from entering the leased premises under Subsection (b)(3) unless:
+(1) the landlord's right to change the locks because of a tenant's failure to timely pay rent is placed in the lease;
+(2) the tenant is delinquent in paying all or part of the rent; and
+(3) the landlord has locally mailed not later than the fifth calendar day before the date on which the door locks are changed or hand-delivered to the tenant or posted on the inside of the main entry door of the tenant's dwelling not later than the third calendar day before the date on which the door locks are changed a written notice stating:
+(A) the earliest date that the landlord proposes to change the door locks;
+(B) the amount of rent the tenant must pay to prevent changing of the door locks;
+(C) the name and street address of the individual to whom, or the location of the on-site management office at which, the delinquent rent may be discussed or paid during the landlord's normal business hours; and
+(D) in underlined or bold print, the tenant's right to receive a key to the new lock at any hour, regardless of whether the tenant pays the delinquent rent.
+(e) A landlord may not change the locks on the door of a tenant's dwelling under Subsection (b)(3) on a day, or on a day immediately before a day, on which the landlord or other designated individual is not available, or on which any on-site management office is not open, for the tenant to tender the delinquent rent.
+--- rank 3 B-92.156 (cos 0.6286)
+Sec. 92.156. REKEYING OR CHANGE OF SECURITY DEVICES. (a) Except as otherwise provided by Subsection (e), a security device operated by a key, card, or combination shall be rekeyed by the landlord at the landlord's expense not later than the seventh day after each tenant turnover date.
+(b) A landlord shall perform additional rekeying or change a security device at the tenant's expense if requested by the tenant. A tenant may make an unlimited number of requests under this subsection.
+(c) The expense of rekeying security devices for purposes of the use or change of the landlord's master key must be paid by the landlord.
+(d) This section does not apply to locks on closet doors or other interior doors.
+(e) If a tenant vacates the premises in breach of a written lease, the landlord may deduct from the tenant's security deposit the reasonable cost incurred by the landlord to rekey a security device as required by this section only if the lease includes a provision that is underlined or printed in boldface type authorizing the deduction.
+Amended by Acts 1993, 73rd Leg., ch. 357, Sec. 3, eff. Sept. 1, 1993.
+Amended by:
+Acts 2015, 84th Leg., R.S., Ch. 1072 (H.B. 2404 ), Sec. 1, eff. January 1, 2016.
+
+################ Q13: What is the maximum amount a tenant can deduct from rent to pay for a repair themselves?
+--- rank 1 B-92.0561-p1 (cos 0.7887)
+Sec. 92.0561. TENANT'S REPAIR AND DEDUCT REMEDIES. (a) If the landlord is liable to the tenant under Section 92.056 (b), the tenant may have the condition repaired or remedied and may deduct the cost from a subsequent rent payment as provided in this section.
+(b) The tenant's deduction for the cost of the repair or remedy may not exceed the amount of one month's rent under the lease or $500, whichever is greater. However, if the tenant's rent is subsidized in whole or in part by a governmental agency, the deduction limitation of one month's rent shall mean the fair market rent for the dwelling and not the rent that the tenant pays. The fair market rent shall be determined by the governmental agency subsidizing the rent, or in the absence of such a determination, it shall be a reasonable amount of rent under the circumstances.
+(c) Repairs and deductions under this section may be made as often as necessary so long as the total repairs and deductions in any one month do not exceed one month's rent or $500, whichever is greater.
+(d) Repairs under this section may be made only if all of the following requirements are met:
+(1) The landlord has a duty to repair or remedy the condition under Section 92.052 , and the duty has not been waived in a written lease by the tenant under Subsection (e) or (f) of Section 92.006 .
+(2) The tenant has given notice to the landlord as required by Section 92.056 (b)(1), and, if required, a subsequent notice under Section 92.056 (b)(3), and at least one of those notices states that the tenant intends to repair or remedy the condition. The notice shall also contain a reasonable description of the intended repair or remedy.
+--- rank 2 B-92.0561-p4 (cos 0.6659)
+Sec. 92.0561. TENANT'S REPAIR AND DEDUCT REMEDIES. (continued)
+(g) A landlord and a tenant may mutually agree for the tenant to repair or remedy, at the landlord's expense, any condition of the dwelling regardless of whether it materially affects the health or safety of an ordinary tenant. However, the landlord's duty to repair or remedy conditions covered by this subchapter may not be waived except as provided by Subsection (e) or (f) of Section 92.006 .
+(h) Repairs made pursuant to the tenant's notice must be made in compliance with applicable building codes, including a building permit when required.
+(i) The tenant shall not have authority to contract for labor or materials in excess of what the tenant may deduct under this section. The landlord is not liable to repairmen, contractors, or material suppliers who furnish labor or materials to repair or remedy the condition. A repairman or supplier shall not have a lien for materials or services arising out of repairs contracted for by the tenant under this section.
+(j) When deducting the cost of repairs from the rent payment, the tenant shall furnish the landlord, along with payment of the balance of the rent, a copy of the repair bill and the receipt for its payment. A repair bill and receipt may be the same document.
+(k) If the landlord repairs or remedies the condition or delivers an affidavit for delay under Section 92.0562 to the tenant after the tenant has contacted a repairman but before the repairman commences work, the landlord shall be liable for the cost incurred by the tenant for the repairman's trip charge, and the tenant may deduct the charge from the tenant's rent as if it were a repair cost.
+--- rank 3 B-92.058 (cos 0.6202)
+Sec. 92.058. LANDLORD REMEDY FOR TENANT VIOLATION. (a) If the tenant withholds rents, causes repairs to be performed, or makes rent deductions for repairs in violation of this subchapter, the landlord may recover actual damages from the tenant. If, after a landlord has notified a tenant in writing of (1) the illegality of the tenant's rent withholding or the tenant's proposed repair and (2) the penalties of this subchapter, the tenant withholds rent, causes repairs to be performed, or makes rent deductions for repairs in bad faith violation of this subchapter, the landlord may recover from the tenant a civil penalty of one month's rent plus $500.
+(b) Notice under this section must be in writing and may be given in person, by mail, or by delivery to the premises.
+(c) The landlord has the burden of pleading and proving, by clear and convincing evidence, that the landlord gave the tenant the required notice of the illegality and the penalties and that the tenant's violation was done in bad faith. In any litigation under this subsection, the prevailing party shall recover reasonable attorney's fees from the nonprevailing party.
+Acts 1983, 68th Leg., p. 3638, ch. 576, Sec. 1, eff. Jan. 1, 1984. Amended by Acts 1989, 71st Leg., ch. 650, Sec. 10, eff. Aug. 28, 1989.
+
+################ Q14: I reported my apartment to city code enforcement. How long is the landlord blocked from getting back at me for it?
+--- rank 1 B-92.164-p3 (cos 0.5148)
+Sec. 92.164. TENANT REMEDIES FOR LANDLORD'S FAILURE TO INSTALL OR REKEY CERTAIN SECURITY DEVICES. (continued)
+(c) Regardless of whether the lease contains language complying with the requirements of Subsection (b), the additional time for landlord compliance provided by Subsection (b) does not apply if at the time the tenant served the written request for compliance on the landlord the tenant informed the landlord that an unauthorized entry occurred or was attempted in the tenant's dwelling, an unauthorized entry occurred or was attempted in another unit in the multiunit complex in which the tenant's dwelling is located during the two months preceding the date of the request, or a crime of personal violence occurred in the multiunit complex in which the tenant's dwelling is located during the two months preceding the date of the request, unless despite the diligence of the landlord:
+(1) the landlord did not know of the tenant's request, without the fault of the landlord;
+(2) materials, labor, or utilities were unavailable; or
+(3) a delay was caused by circumstances beyond the landlord's control, including the illness or death of the landlord or a member of the landlord's immediate family.
+Added by Acts 1993, 73rd Leg., ch. 357, Sec. 3, eff. Sept. 1, 1993.
+--- rank 2 B-92.331 (cos 0.5125)
+Sec. 92.331. RETALIATION BY LANDLORD. (a) A landlord may not retaliate against a tenant by taking an action described by Subsection (b) because the tenant:
+(1) in good faith exercises or attempts to exercise against a landlord a right or remedy granted to the tenant by lease, municipal ordinance, or federal or state statute;
+(2) gives a landlord a notice to repair or exercise a remedy under this chapter;
+(3) complains to a governmental entity responsible for enforcing building or housing codes, a public utility, or a civic or nonprofit agency, and the tenant:
+(A) claims a building or housing code violation or utility problem; and
+(B) believes in good faith that the complaint is valid and that the violation or problem occurred; or
+(4) establishes, attempts to establish, or participates in a tenant organization.
+(b) A landlord may not, within six months after the date of the tenant's action under Subsection (a), retaliate against the tenant by:
+(1) filing an eviction proceeding, except for the grounds stated by Section 92.332 ;
+(2) depriving the tenant of the use of the premises, except for reasons authorized by law;
+(3) decreasing services to the tenant;
+(4) increasing the tenant's rent or terminating the tenant's lease; or
+(5) engaging, in bad faith, in a course of conduct that materially interferes with the tenant's rights under the tenant's lease.
+Acts 1983, 68th Leg., p. 3637, ch. 576, Sec. 1, eff. Jan. 1, 1984. Amended by Acts 1989, 71st Leg., ch. 650, Sec. 9, eff. Aug. 28, 1989; Acts 1993, 73rd Leg., ch. 48, Sec. 16, eff. Sept. 1, 1993. Redesignated from Property Code Sec. 92.057(a) and amended by Acts 1995, 74th Leg., ch. 869, Sec. 5, eff. Jan. 1, 1996.
+Amended by:
+Acts 2013, 83rd Leg., R.S., Ch. 588 (S.B. 630 ), Sec. 2, eff. January 1, 2014.
+--- rank 3 B-92.056-p2 (cos 0.5021)
+Sec. 92.056. LANDLORD LIABILITY AND TENANT REMEDIES; NOTICE AND TIME FOR REPAIR. (continued)
+(c) For purposes of Subsection (b)(4) or (5), a landlord is considered to have received the tenant's notice when the landlord or the landlord's agent or employee has actually received the notice or when the United States Postal Service has attempted to deliver the notice to the landlord.
+(d) For purposes of Subsection (b)(3) or (4), in determining whether a period of time is a reasonable time to repair or remedy a condition, there is a rebuttable presumption that seven days is a reasonable time. To rebut that presumption, the date on which the landlord received the tenant's notice, the severity and nature of the condition, and the reasonable availability of materials and labor and of utilities from a utility company must be considered.
+(e) Except as provided in Subsection (f), a tenant to whom a landlord is liable under Subsection (b) of this section may:
+(1) terminate the lease;
+(2) have the condition repaired or remedied according to Section 92.0561 ;
+(3) deduct from the tenant's rent, without necessity of judicial action, the cost of the repair or remedy according to Section 92.0561 ; and
+(4) obtain judicial remedies according to Section 92.0563 .
+(f) A tenant who elects to terminate the lease under Subsection (e) is:
+(1) entitled to a pro rata refund of rent from the date of termination or the date the tenant moves out, whichever is later;
+(2) entitled to deduct the tenant's security deposit from the tenant's rent without necessity of lawsuit or obtain a refund of the tenant's security deposit according to law; and
+(3) not entitled to the other repair and deduct remedies under Section 92.0561 or the judicial remedies under Subdivisions (1) and (2) of Subsection (a) of Section 92.0563 .
+
+################ Q15: Where does a landlord have to put smoke alarms in a unit?
+--- rank 1 B-92.255 (cos 0.7603)
+Sec. 92.255. INSTALLATION AND LOCATION. (a) A landlord shall install at least one smoke alarm in each separate bedroom in a dwelling unit. In addition:
+(1) if the dwelling unit is designed to use a single room for dining, living, and sleeping, the smoke alarm must be located inside the room;
+(2) if multiple bedrooms are served by the same corridor, at least one smoke alarm must be installed in the corridor in the immediate vicinity of the bedrooms; and
+(3) if the dwelling unit has multiple levels, at least one smoke alarm must be located on each level.
+(b) If a dwelling unit was occupied as a residence before September 1, 2011, or a certificate of occupancy was issued for the dwelling unit before that date, a smoke alarm installed in accordance with Subsection (a) may be powered by battery and is not required to be interconnected with other smoke alarms, except that a smoke alarm that is installed to replace a smoke alarm that was in place on the date the dwelling unit was first occupied as a residence must comply with residential building code standards that applied to the dwelling unit on that date or Section 92.252 (b).
+Acts 1983, 68th Leg., p. 3650, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+Amended by:
+Acts 2011, 82nd Leg., R.S., Ch. 257 (H.B. 1168 ), Sec. 3, eff. September 1, 2011.
+--- rank 2 B-92.2571 (cos 0.743)
+Sec. 92.2571. ALTERNATIVE COMPLIANCE. A landlord complies with the requirements of this subchapter relating to the provision of smoke alarms in the dwelling unit if the landlord:
+(1) has a fire detection device, as defined by Section 6002.002 , Insurance Code, that includes a fire alarm device, as defined by Section 6002.002 , Insurance Code, installed in a dwelling unit; or
+(2) for a dwelling unit that is a one-family or two-family dwelling unit, installs smoke detectors in compliance with Chapter 766 , Health and Safety Code.
+Added by Acts 2007, 80th Leg., R.S., Ch. 1051 (H.B. 2118 ), Sec. 12, eff. September 1, 2007.
+Amended by:
+Acts 2011, 82nd Leg., R.S., Ch. 257 (H.B. 1168 ), Sec. 3, eff. September 1, 2011.
+--- rank 3 B-92.253 (cos 0.7179)
+Sec. 92.253. EXEMPTIONS. (a) This subchapter does not apply to:
+(1) a dwelling unit that is occupied by its owner, no part of which is leased to a tenant;
+(2) a dwelling unit in a building five or more stories in height in which smoke alarms are required or regulated by local ordinance; or
+(3) a nursing or convalescent home licensed by the Department of State Health Services and certified to meet the Life Safety Code under federal law and regulations.
+(b) Notwithstanding this subchapter, a person licensed to install fire alarms or fire detection devices under Chapter 6002 , Insurance Code, shall comply with that chapter when installing smoke alarms.
+Acts 1983, 68th Leg., p. 3649, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+Amended by:
+Acts 2011, 82nd Leg., R.S., Ch. 257 (H.B. 1168 ), Sec. 3, eff. September 1, 2011.
+
+################ Q16: Can a soldier break a lease after getting deployment orders, and how long does the deployment have to be?
+--- rank 1 B-92.017-p1 (cos 0.5992)
+Sec. 92.017. RIGHT TO VACATE AND AVOID LIABILITY FOLLOWING CERTAIN DECISIONS RELATED TO MILITARY SERVICE. (a) For purposes of this section, "dependent," "military service," and "servicemember" have the meanings assigned by 50 App. U.S.C. Section 511.
+(b) A tenant who is a servicemember or a dependent of a servicemember may vacate the dwelling leased by the tenant and avoid liability for future rent and all other sums due under the lease for terminating the lease and vacating the dwelling before the end of the lease term if:
+(1) the lease was executed by or on behalf of a person who, after executing the lease or during the term of the lease, enters military service; or
+(2) a servicemember, while in military service, executes the lease and after executing the lease receives military orders:
+(A) for a permanent change of station; or
+(B) to deploy with a military unit for a period of 90 days or more.
+(c) A tenant who terminates a lease under Subsection (b) shall deliver to the landlord or landlord's agent:
+(1) a written notice of termination of the lease; and
+(2) a copy of an appropriate government document providing evidence of the tenant's entrance into military service if Subsection (b)(1) applies or a copy of the servicemember's military orders if Subsection (b)(2) applies.
+(d) Termination of a lease under this section is effective:
+(1) in the case of a lease that provides for monthly payment of rent, on the 30th day after the first date on which the next rental payment is due after the date on which the notice under Subsection (c)(1) is delivered; or
+--- rank 2 B-92.017-p3 (cos 0.5388)
+Sec. 92.017. RIGHT TO VACATE AND AVOID LIABILITY FOLLOWING CERTAIN DECISIONS RELATED TO MILITARY SERVICE. (continued)
+(j) A tenant and a landlord may agree that the tenant waives a tenant's rights under this section if the tenant or any dependent living with the tenant moves into base housing or other housing within 30 miles of the dwelling. A waiver under this section must be signed and in writing in a document separate from the lease and must comply with federal law. A waiver under this section does not apply if:
+(1) the tenant or the tenant's dependent moves into housing owned or occupied by family or relatives of the tenant or the tenant's dependent; or
+(2) the tenant and the tenant's dependent move, wholly or partly, because of a significant financial loss of income caused by the tenant's military service.
+(k) For purposes of Subsection (j), "significant financial loss of income" means a reduction of 10 percent or more of the tenant's household income caused by the tenant's military service. A landlord is entitled to verify the significant financial loss of income in order to determine whether a tenant is entitled to terminate a lease if the tenant has signed a waiver under this section and moves within 30 miles of the dwelling into housing that is not owned or occupied by family or relatives of the tenant or the tenant's dependent. For purposes of this subsection, a pay stub or other statement of earnings issued by the tenant's employer is sufficient verification.
+Added by Acts 2005, 79th Leg., Ch. 348 (S.B. 1186 ), Sec. 1, eff. June 17, 2005, except Subsec. (g) eff. January 1, 2006.
+--- rank 3 B-92.017-p2 (cos 0.4992)
+Sec. 92.017. RIGHT TO VACATE AND AVOID LIABILITY FOLLOWING CERTAIN DECISIONS RELATED TO MILITARY SERVICE. (continued)
+(2) in the case of a lease other than a lease described by Subdivision (1), on the last day of the month following the month in which the notice under Subsection (c)(1) is delivered.
+(e) A landlord, not later than the 30th day after the effective date of the termination of a lease under this section, shall refund to the residential tenant terminating the lease under Subsection (b) all rent or other amounts paid in advance under the lease for any period after the effective date of the termination of the lease.
+(f) Except as provided by Subsection (g), this section does not affect a tenant's liability for delinquent, unpaid rent or other sums owed to the landlord before the lease was terminated by the tenant under this section.
+(g) A tenant who terminates a lease under Subsection (b) is released from all liability for any delinquent, unpaid rent owed to the landlord by the tenant on the effective date of the lease termination if the lease does not contain language substantially equivalent to the following:
+"Tenants may have special statutory rights to terminate the lease early in certain situations involving family violence or a military deployment or transfer."
+(h) A landlord who violates this section is liable to the tenant for actual damages, a civil penalty in an amount equal to the amount of one month's rent plus $500, and attorney's fees.
+(i) Except as provided by Subsection (j), a tenant's right to terminate a lease before the end of the lease term, vacate the dwelling, and avoid liability under this section may not be waived by a tenant.
+
+################ Q17: I want to find out who actually owns my building. How fast does the landlord have to tell me?
+--- rank 1 B-92.202 (cos 0.4645)
+Sec. 92.202. LANDLORD'S FAILURE TO DISCLOSE INFORMATION. (a) A landlord is liable to a tenant or a governmental body according to this subchapter if:
+(1) after the tenant or government official or employee makes a request for information under Section 92.201 , the landlord does not provide the information; and
+(2) the landlord does not give the information to the tenant or government official or employee before the eighth day after the date the tenant, official, or employee gives the landlord written notice that the tenant, official, or employee may exercise remedies under this subchapter if the landlord does not comply with the request by the tenant, official, or employee for the information within seven days.
+(b) If the tenant's lease is in writing, the lease may require the tenant's initial request for information to be written. A request by a government official or employee for information must be in writing.
+Acts 1983, 68th Leg., p. 3647, ch. 576, Sec. 1, eff. Jan. 1, 1984. Amended by Acts 1995, 74th Leg., ch. 869, Sec. 4, eff. Jan. 1, 1996.
+--- rank 2 B-92.201-p1 (cos 0.4554)
+Sec. 92.201. DISCLOSURE OF OWNERSHIP AND MANAGEMENT. (a) A landlord shall disclose to a tenant, or to any government official or employee acting in an official capacity, according to this subchapter:
+(1) the name and either a street or post office box address of the holder of record title, according to the deed records in the county clerk's office, of the dwelling rented by the tenant or inquired about by the government official or employee acting in an official capacity; and
+(2) if an entity located off-site from the dwelling is primarily responsible for managing the dwelling, the name and street address of the management company.
+(b) Disclosure to a tenant under Subsection (a) must be made by:
+(1) giving the information in writing to the tenant on or before the seventh day after the day the landlord receives the tenant's request for the information;
+(2) continuously posting the information in a conspicuous place in the dwelling or the office of the on-site manager or on the outside of the entry door to the office of the on-site manager on or before the seventh day after the date the landlord receives the tenant's request for the information; or
+(3) including the information in a copy of the tenant's lease or in written rules given to the tenant before the tenant requests the information.
+(c) Disclosure of information to a tenant may be made under Subdivision (1) or (2) of Subsection (b) before the tenant requests the information.
+(d) Disclosure of information to a government official or employee must be made by giving the information in writing to the official or employee on or before the seventh day after the date the landlord receives the request from the official or employee for the information.
+--- rank 3 B-24.005-p2 (cos 0.4151)
+Sec. 24.005. NOTICE REQUIRED BEFORE FILING CERTAIN EVICTION SUITS. (continued)
+(b) If the occupant is a tenant at will or by sufferance, the landlord must give the tenant at least three days' written notice to vacate before the landlord files a forcible detainer suit unless the parties have contracted for a shorter or longer notice period in a written lease or agreement. If a building is purchased at a tax foreclosure sale or a trustee's foreclosure sale under a lien superior to the tenant's lease and the tenant timely pays rent and is not otherwise in default under the tenant's lease after foreclosure, the purchaser must give a residential tenant of the building at least 30 days' written notice to vacate if the purchaser chooses not to continue the lease. The tenant is considered to timely pay the rent under this subsection if, during the month of the foreclosure sale, the tenant pays the rent for that month to the landlord before receiving any notice that a foreclosure sale is scheduled during the month or pays the rent for that month to the foreclosing lienholder or the purchaser at foreclosure not later than the fifth day after the date of receipt of a written notice of the name and address of the purchaser that requests payment. Before a foreclosure sale, a foreclosing lienholder may give written notice to a tenant stating that a foreclosure notice has been given to the landlord or owner of the property and specifying the date of the foreclosure.
+(c) If the occupant is a tenant of a person who acquired possession by forcible entry, the landlord must give the person at least three days' written notice to vacate before the landlord files a forcible detainer suit.
+
+################ Q18: Can a landlord cut off electricity that the tenant pays the power company for directly?
+--- rank 1 B-92.301-p1 (cos 0.6741)
+Sec. 92.301. LANDLORD LIABILITY TO TENANT FOR UTILITY CUTOFF. (a) A landlord who has expressly or impliedly agreed in the lease to furnish and pay for water, gas, or electric service to the tenant's dwelling is liable to the tenant if the utility company has cut off utility service to the tenant's dwelling or has given written notice to the tenant that such utility service is about to be cut off because of the landlord's nonpayment of the utility bill.
+(b) If a landlord is liable to the tenant under Subsection (a) of this section, the tenant may:
+(1) pay the utility company money to reconnect or avert the cutoff of utilities according to this section;
+(2) terminate the lease if the termination notice is in writing and move-out is to be within 30 days from the date the tenant has notice from the utility company of a future cutoff or notice of an actual cutoff, whichever is sooner;
+(3) deduct from the tenant's rent, without necessity of judicial action, the amounts paid to the utility company to reconnect or avert a cutoff;
+(4) if the lease is terminated by the tenant, deduct the tenant's security deposit from the tenant's rent without necessity of lawsuit or obtain a refund of the tenant's security deposit pursuant to law;
+(5) if the lease is terminated by the tenant, recover a pro rata refund of any advance rentals paid from the date of termination or the date the tenant moves out, whichever is later;
+(6) recover actual damages, including but not limited to moving costs, utility connection fees, storage fees, and lost wages from work; and
+(7) recover court costs and attorney's fees, excluding any attorney's fees for a cause of action for damages relating to a personal injury.
+--- rank 2 B-92.301-p2 (cos 0.6543)
+Sec. 92.301. LANDLORD LIABILITY TO TENANT FOR UTILITY CUTOFF. (continued)
+(c) When deducting for the tenant's payment of the landlord's utility bill under this section, the tenant shall submit to the landlord a copy of a receipt from the utility company which evidences the amount of payment made by the tenant to reconnect or avert cutoff of utilities.
+(d) The tenant remedies under this section are effective on the date the tenant has notice from the utility company of a future cutoff or notice of an actual cutoff, whichever is sooner. However, the tenant's remedies under this section shall cease if:
+(1) the landlord provides the tenant with written evidence from the utility that all delinquent sums due the utility have been paid in full; and
+(2) at the time the tenant receives such evidence, the tenant has not yet terminated the lease or filed suit under this section.
+Added by Acts 1989, 71st Leg., ch. 650, Sec. 12, eff. Aug. 28, 1989.
+--- rank 3 B-92.008-p5 (cos 0.5772)
+Sec. 92.008. INTERRUPTION OF UTILITIES. (continued)
+(l) A deferred payment plan for the purposes of this section must be in writing. The deferred payment plan must allow the tenant to pay the outstanding electric bill in installments that extend beyond the due date of the next electric bill and must provide that the delinquent amount may be paid in equal installments over a period equal to at least three electric service billing cycles.
+(m) A landlord may not interrupt or cause the interruption of electric service under Subsection (h) to a tenant who receives energy assistance for a billing period during which the landlord receives a pledge, letter of intent, purchase order, or other notification that the energy assistance provider is forwarding sufficient payment to continue the electric service.
+(n) If a delinquent electric bill is paid, or a deferred payment plan is entered into, during normal business hours, the landlord shall reconnect the tenant's electric service within two hours of payment or entry into the deferred payment plan.
+(o) A landlord may not interrupt or cause the interruption of electric service under Subsection (h) for any of the following reasons:
+(1) a delinquency in payment for electric service furnished to a previous tenant;
+(2) failure to pay non-electric bills, rent, or other fees;
+(3) failure to pay electric bills that are six or more months delinquent; or
+(4) failure to pay an electric bill disputed by the tenant, unless the landlord has conducted an investigation as required by the particular case and reported the results in writing to the tenant.
+(p) A landlord who provides notice in accordance with Subsection (h) may not apply a payment made by a tenant to avoid interruption of electric service or reestablish electric service to rent or any other amounts owed under the lease.
+
+################ A01: How much can a landlord raise the rent when a lease renews in Texas?
+--- rank 1 B-92.019-p2 (cos 0.478)
+Sec. 92.019. LATE PAYMENT OF RENT; FEES. (continued)
+(d) A provision of a lease that purports to waive a right or exempt a party from a liability or duty under this section is void.
+(e) This section relates only to a fee, charge, or other sum of money required to be paid under the lease if rent is not paid as provided by Subsection (a)(3), and does not affect the landlord's right to terminate the lease or take other action permitted by the lease or other law. Payment of the fee, charge, or other sum of money by a tenant does not waive the right or remedies provided by this section.
+Added by Acts 2007, 80th Leg., R.S., Ch. 917 (H.B. 3101 ), Sec. 3, eff. January 1, 2008.
+Amended by:
+Acts 2009, 81st Leg., R.S., Ch. 1268 (H.B. 1109 ), Sec. 1, eff. June 19, 2009.
+Acts 2019, 86th Leg., R.S., Ch. 629 (S.B. 1414 ), Sec. 1, eff. September 1, 2019.
+--- rank 2 B-92.0561-p1 (cos 0.4692)
+Sec. 92.0561. TENANT'S REPAIR AND DEDUCT REMEDIES. (a) If the landlord is liable to the tenant under Section 92.056 (b), the tenant may have the condition repaired or remedied and may deduct the cost from a subsequent rent payment as provided in this section.
+(b) The tenant's deduction for the cost of the repair or remedy may not exceed the amount of one month's rent under the lease or $500, whichever is greater. However, if the tenant's rent is subsidized in whole or in part by a governmental agency, the deduction limitation of one month's rent shall mean the fair market rent for the dwelling and not the rent that the tenant pays. The fair market rent shall be determined by the governmental agency subsidizing the rent, or in the absence of such a determination, it shall be a reasonable amount of rent under the circumstances.
+(c) Repairs and deductions under this section may be made as often as necessary so long as the total repairs and deductions in any one month do not exceed one month's rent or $500, whichever is greater.
+(d) Repairs under this section may be made only if all of the following requirements are met:
+(1) The landlord has a duty to repair or remedy the condition under Section 92.052 , and the duty has not been waived in a written lease by the tenant under Subsection (e) or (f) of Section 92.006 .
+(2) The tenant has given notice to the landlord as required by Section 92.056 (b)(1), and, if required, a subsequent notice under Section 92.056 (b)(3), and at least one of those notices states that the tenant intends to repair or remedy the condition. The notice shall also contain a reasonable description of the intended repair or remedy.
+--- rank 3 B-92.055-p2 (cos 0.4568)
+Sec. 92.055. CLOSING THE RENTAL PREMISES. (continued)
+(d) If the landlord closes the rental unit after the tenant gives the landlord a notice to repair and the tenant moves out on or before the end of the rental term, the landlord must pay the tenant's actual and reasonable moving expenses, refund a pro rata portion of the tenant's rent from the date the tenant moves out, and, if otherwise required by law, return the tenant's security deposit.
+(e) A landlord who violates Subsection (b) or (d) is liable to the tenant for an amount equal to the total of one month's rent plus $100 and attorney's fees.
+(f) The closing of a rental unit does not prohibit the occupancy of other apartments, nor does this subchapter prohibit occupancy of or utility service by master or individual meter to other rental units in an apartment complex that have not been closed under this section. If another provision of this subchapter conflicts with this section, this section controls.
+Acts 1983, 68th Leg., p. 3634, ch. 576, Sec. 1, eff. Jan. 1, 1984. Amended by Acts 1989, 71st Leg., ch. 650, Sec. 4, eff. Aug. 28, 1989.
+
+################ A02: What is the maximum pet deposit a landlord can charge?
+--- rank 1 B-92.354 (cos 0.5447)
+Sec. 92.354. LIABILITY OF LANDLORD. A landlord who in bad faith fails to refund an application fee or deposit in violation of this subchapter is liable for an amount equal to the sum of $100, three times the amount wrongfully retained, and the applicant's reasonable attorney's fees.
+Added by Acts 1995, 74th Leg., ch. 744, Sec. 5, eff. Jan. 1, 1996. Renumbered from Property Code Sec. 92.334 by Acts 1997, 75th Leg., ch. 165, Sec. 31.01(71), eff. Sept. 1, 1997.
+Amended by:
+Acts 2007, 80th Leg., R.S., Ch. 917 (H.B. 3101 ), Sec. 9, eff. January 1, 2008.
+--- rank 2 B-92.111-p2 (cos 0.5143)
+Sec. 92.111. FEE IN LIEU OF SECURITY DEPOSIT. (continued)
+(e) A fee collected under this section may be used to purchase insurance coverage for damages and charges for which the tenant is legally liable under the lease or as a result of breaching the lease. A landlord may not charge the tenant a fee that is more than the reasonable cost of obtaining and administering the insurance purchased under this subsection.
+(f) If the tenant decides to pay a fee in lieu of a security deposit and the landlord purchases insurance coverage as described by Subsection (e), an agreement required under Subsection (c) must clearly specify the following terms:
+(1) the fee is being paid only to secure occupancy without a requirement of paying a security deposit;
+(2) the fee, unless otherwise specified, is not refundable;
+(3) payment of the fee, unless otherwise specified, does not eliminate, release, or otherwise limit the requirements of the lease, including that the tenant must pay for:
+(A) rent as the rent becomes due; and
+(B) damages for which the tenant is legally liable under the lease, other than normal wear and tear; and
+(4) the fee, unless otherwise specified, is not paying for insurance that covers the tenant or otherwise changes the tenant's obligation to pay rent and damages beyond normal wear and tear.
+(g) Except as provided by Subsection (h), a fee collected under this section is a security deposit for purposes of this chapter.
+(h) A fee collected under this section is not a security deposit for purposes of this chapter if:
+(1) an agreement was signed under Subsection (c); and
+(2) the fee is used to purchase insurance coverage for damages and unpaid rent for which the tenant is legally liable under the lease or as a result of breaching the lease.
+--- rank 3 B-92.104 (cos 0.5118)
+Sec. 92.104. RETENTION OF SECURITY DEPOSIT; ACCOUNTING. (a) Before returning a security deposit, the landlord may deduct from the deposit damages and charges for which the tenant is legally liable under the lease or as a result of breaching the lease.
+(b) The landlord may not retain any portion of a security deposit to cover normal wear and tear.
+(c) If the landlord retains all or part of a security deposit under this section, the landlord shall give to the tenant the balance of the security deposit, if any, together with a written description and itemized list of all deductions. The landlord is not required to give the tenant a description and itemized list of deductions if:
+(1) the tenant owes rent when he surrenders possession of the premises; and
+(2) there is no controversy concerning the amount of rent owed.
+Acts 1983, 68th Leg., p. 3640, ch. 576, Sec. 1, eff. Jan. 1, 1984.
+
+################ A03: What is the filing fee for an eviction case in Fort Bend County justice court?
+--- rank 1 B-24.0053-p2 (cos 0.6487)
+Sec. 24.0053. PAYMENT OF RENT DURING APPEAL OF EVICTION. (continued)
+(4) for a court that closes before 5 p.m. on the date specified by Subdivision (3), the time the court closes; and
+(5) a statement that failure to pay the required amount into the justice court or county court registry, as applicable, by the date prescribed by Subdivision (3) may result in the justice court or county court issuing a writ of possession without a hearing.
+(a-2) The tenant shall:
+(1) not later than the fifth day after the date the tenant files the appeal, pay rent for one rental pay period into the justice court registry; and
+(2) on or before the beginning of each rental pay period during the pendency of the appeal, pay rent for one rental pay period into the justice court or county court registry, as applicable, according to the court in which the case is pending at the time of payment.
+(a-3) The justice court or county court, as applicable, shall disburse rent paid into the justice court or county court registry to the landlord on request at any time during or after the pendency of the appeal.
+(a-4) Repealed by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(2), eff. January 1, 2026.
+(a-5) A tenant's payment of rent into a court registry under this section relieves the tenant of the obligation to pay rent to the landlord only for the rental pay period for which the payment is made.
+(b) If a government agency is responsible for all or a portion of the rent under an agreement with the landlord, the tenant shall pay only that portion of the rent determined by the justice court under Subsection (a) to be paid by the tenant during appeal, subject to either party's right to contest that determination under Subsection (c).
+--- rank 2 B-24.0053-p4 (cos 0.6415)
+Sec. 24.0053. PAYMENT OF RENT DURING APPEAL OF EVICTION. (continued)
+Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 15(2), eff. January 1, 2026.
+--- rank 3 B-24.005107 (cos 0.6414)
+Sec. 24.005107. APPEAL TO COUNTY COURT. (a) A party may appeal the judgment of a justice court in an eviction suit by filing a bond, cash deposit, or statement of inability to afford payment of court costs with the justice court not later than the fifth day after the date the judgment is signed. A tenant who files an appeal must affirm, under penalty of perjury, the tenant's good faith belief that the tenant has a meritorious defense and that the appeal is not for the purpose of delay. An appeal is perfected when a bond, cash deposit, or statement of inability to afford payment of court costs is timely filed with the justice court in accordance with this section.
+(b) The justice court shall forward the transcript and original papers in an appeal of an eviction case to the county court, by electronic means or otherwise, not earlier than 4 p.m. on the sixth day or later than 4 p.m. on the 10th day after the date the tenant files the appeal, except that, if the court confirms that the tenant has timely paid the initial rent payment into the justice court registry in accordance with Section 24.0053 , the court may forward the transcript and original papers immediately.
+(c) The county court shall hold a trial not later than the 21st day after the date the transcript and original papers are delivered to the county court.
+Added by Acts 2025, 89th Leg., R.S., Ch. 960 (S.B. 38 ), Sec. 7, eff. January 1, 2026.
+
+################ A04: Does the federal CARES Act 30-day notice apply to my apartment?
+--- rank 1 B-92.353 (cos 0.5202)
+Sec. 92.353. PROCEDURES FOR NOTICE OR REFUND. (a) Except as provided in Subsection (b), a landlord is presumed to have given notice of an applicant's acceptance or rejection if the notice is by:
+(1) telephone to the applicant, co-applicant, or a person living with the applicant or co-applicant on or before the required date; or
+(2) United States mail, addressed to the applicant and postmarked on or before the required date.
+(b) If a rental applicant requests that any acceptance of the applicant or any refund of the applicant's application deposit be mailed to the applicant, the landlord must mail the refund check to the applicant at the address furnished by the applicant.
+(c) If the date of required notice of acceptance or required refund of an application deposit is a Saturday, Sunday, or state or federal holiday, the required date shall be extended to the end of the next day following the Saturday, Sunday, or holiday.
+Added by Acts 1995, 74th Leg., ch. 744, Sec. 5, eff. Jan. 1, 1996. Renumbered from Property Code Sec. 92.333 by Acts 1997, 75th Leg., ch. 165, Sec. 31.01(71), eff. Sept. 1, 1997.
+--- rank 2 B-92.013 (cos 0.5152)
+Sec. 92.013. NOTICE OF RULE OR POLICY CHANGE AFFECTING TENANT'S PERSONAL PROPERTY. (a) A landlord shall give prior written notice to a tenant regarding a landlord rule or policy change that is not included in the lease agreement and that will affect any personal property owned by the tenant that is located outside the tenant's dwelling. A landlord shall provide to the tenant in a multiunit complex, as that term is defined by Section 92.151 , a copy of any applicable vehicle towing or parking rules or policies of the landlord and any changes to those rules or policies as provided by Section 92.0131 .
+(b) The notice must be given in person or by mail to the affected tenant. Notice in person may be by personal delivery to the tenant or any person residing at the tenant's dwelling who is 16 years of age or older or by personal delivery to the tenant's dwelling and affixing the notice to the inside of the main entry door. Notice by mail may be by regular mail, by registered mail, or by certified mail, return receipt requested. If the dwelling has no mailbox and has a keyless bolting device, alarm system, or dangerous animal that prevents the landlord from entering the premises to leave the notice on the inside of the main entry door, the landlord may securely affix the notice on the outside of the main entry door.
+(c) A landlord who fails to give notice as required by this section is liable to the tenant for any expense incurred by the tenant as a result of the landlord's failure to give the notice.
+Added by Acts 1999, 76th Leg., ch. 942, Sec. 1, eff. Sept. 1, 1999.
+Amended by:
+Acts 2005, 79th Leg., Ch. 1060 (H.B. 1399 ), Sec. 1, eff. January 1, 2006.
+--- rank 3 B-92.056-p2 (cos 0.5085)
+Sec. 92.056. LANDLORD LIABILITY AND TENANT REMEDIES; NOTICE AND TIME FOR REPAIR. (continued)
+(c) For purposes of Subsection (b)(4) or (5), a landlord is considered to have received the tenant's notice when the landlord or the landlord's agent or employee has actually received the notice or when the United States Postal Service has attempted to deliver the notice to the landlord.
+(d) For purposes of Subsection (b)(3) or (4), in determining whether a period of time is a reasonable time to repair or remedy a condition, there is a rebuttable presumption that seven days is a reasonable time. To rebut that presumption, the date on which the landlord received the tenant's notice, the severity and nature of the condition, and the reasonable availability of materials and labor and of utilities from a utility company must be considered.
+(e) Except as provided in Subsection (f), a tenant to whom a landlord is liable under Subsection (b) of this section may:
+(1) terminate the lease;
+(2) have the condition repaired or remedied according to Section 92.0561 ;
+(3) deduct from the tenant's rent, without necessity of judicial action, the cost of the repair or remedy according to Section 92.0561 ; and
+(4) obtain judicial remedies according to Section 92.0563 .
+(f) A tenant who elects to terminate the lease under Subsection (e) is:
+(1) entitled to a pro rata refund of rent from the date of termination or the date the tenant moves out, whichever is later;
+(2) entitled to deduct the tenant's security deposit from the tenant's rent without necessity of lawsuit or obtain a refund of the tenant's security deposit according to law; and
+(3) not entitled to the other repair and deduct remedies under Section 92.0561 or the judicial remedies under Subdivisions (1) and (2) of Subsection (a) of Section 92.0563 .
+
+################ A05: When can a landlord seize a tenant's belongings under a landlord's lien?
+--- rank 1 B-24.0062-p1 (cos 0.6172)
+Sec. 24.0062. WAREHOUSEMAN'S LIEN. (a) If personal property is removed from a tenant's premises as the result of an action brought under this chapter and stored in a bonded or insured public warehouse, the warehouseman has a lien on the property to the extent of any reasonable storage and moving charges incurred by the warehouseman. The lien does not attach to any property until the property has been stored by the warehouseman.
+(b) If property is to be removed and stored in a public warehouse under a writ of possession, the officer executing the writ shall, at the time of execution, deliver in person to the tenant, or by first class mail to the tenant's last known address not later than 72 hours after execution of the writ if the tenant is not present, a written notice stating the complete address and telephone number of the location at which the property may be redeemed and stating that:
+(1) the tenant's property is to be removed and stored by a public warehouseman under Section 24.0062 of the Property Code;
+(2) the tenant may redeem any of the property, without payment of moving or storage charges, on demand during the time the warehouseman is removing the property from the tenant's premises and before the warehouseman permanently leaves the tenant's premises;
+(3) within 30 days from the date of storage, the tenant may redeem any of the property described by Section 24.0062 (e), Property Code, on demand by the tenant and on payment of the moving and storage charges reasonably attributable to the items being redeemed;
+(4) after the 30-day period and before sale, the tenant may redeem the property on demand by the tenant and on payment of all moving and storage charges; and
+--- rank 2 B-24.0062-p3 (cos 0.5674)
+Sec. 24.0062. WAREHOUSEMAN'S LIEN. (continued)
+(f) During the first 30 days after the date of storage, the warehouseman may not require payment of removal or storage charges for other items as a condition for redeeming the items described by Subsection (e).
+(g) On demand by the tenant to the warehouseman after the 30-day period and before sale and on payment by the tenant of all unpaid moving and storage charges on all the property, the warehouseman shall return all the previously unredeemed property to the tenant at the warehouse.
+(h) A warehouseman may not recover any moving or storage charges if the court determines under Subsection (i) that the warehouseman's moving or storage charges are not reasonable.
+(i) Before the sale of the property by the warehouseman, the tenant may file suit in the justice court in which the eviction judgment was rendered, or in another court of competent jurisdiction in the county in which the rental premises are located, to recover the property described by Subsection (e) on the ground that the landlord failed to return the property after timely demand and payment by the tenant, as provided by this section. Before sale, the tenant may also file suit to recover all property moved or stored by the warehouseman on the ground that the amount of the warehouseman's moving or storage charges is not reasonable. All proceedings under this subsection have precedence over other matters on the court's docket. The justice court that issued the writ of possession has jurisdiction under this section regardless of the amount in controversy.
+(j) Any sale of property that is subject to a lien under this section shall be conducted in accordance with Section 7.210 and Subchapters D and F, Chapter 9 , Business & Commerce Code.
+--- rank 3 B-24.0062-p2 (cos 0.5618)
+Sec. 24.0062. WAREHOUSEMAN'S LIEN. (continued)
+(5) subject to the previously stated conditions, the warehouseman has a lien on the property to secure payment of moving and storage charges and may sell all the property to satisfy reasonable moving and storage charges after 30 days, subject to the requirements of Section 24.0062 (j) of the Property Code.
+(c) The statement required by Subsection (b)(2) must be underlined or in boldfaced print.
+(d) On demand by the tenant during the time the warehouseman is removing the property from the tenant's premises and before the warehouseman permanently leaves the tenant's premises, the warehouseman shall return to the tenant all property requested by the tenant, without charge.
+(e) On demand by the tenant within 30 days after the date the property is stored by the warehouseman and on payment by the tenant of the moving and storage charges reasonably attributable to the items being redeemed, the warehouseman shall return to the tenant at the warehouse the following property:
+(1) wearing apparel;
+(2) tools, apparatus, and books of a trade or profession;
+(3) school books;
+(4) a family library;
+(5) family portraits and pictures;
+(6) one couch, two living room chairs, and a dining table and chairs;
+(7) beds and bedding;
+(8) kitchen furniture and utensils;
+(9) food and foodstuffs;
+(10) medicine and medical supplies;
+(11) one automobile and one truck;
+(12) agricultural implements;
+(13) children's toys not commonly used by adults;
+(14) goods that the warehouseman or the warehouseman's agent knows are owned by a person other than the tenant or an occupant of the residence;
+(15) goods that the warehouseman or the warehouseman's agent knows are subject to a recorded chattel mortgage or financing agreement; and
+(16) cash.

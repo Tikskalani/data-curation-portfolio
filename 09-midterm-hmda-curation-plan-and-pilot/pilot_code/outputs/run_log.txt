@@ -1,0 +1,222 @@
+2026-10-06 02:02:47,034 INFO loaded 33,071 rows x 99 columns
+2026-10-06 02:02:47,990 INFO audit outputs written to /tmp/claude-0/work/hmda_midterm_pilot/outputs
+2026-10-06 02:02:48,041 INFO pilot subset: 12,568 of 33,071 rows
+2026-10-06 02:02:48,566 INFO pilot outputs written to /tmp/claude-0/work/hmda_midterm_pilot/outputs
+
+== PROFILE ==
+ {
+  "rows": 33071,
+  "columns": 99,
+  "distinct_lenders_lei": 643,
+  "distinct_census_tracts": 133,
+  "action_taken_counts": {
+    "1": 15281,
+    "2": 732,
+    "3": 5894,
+    "4": 4814,
+    "5": 1498,
+    "6": 4803,
+    "7": 13,
+    "8": 36
+  }
+}
+
+== VALIDATION RULES ==
+ rule                                                                                  description  n_fail  pct_of_rows
+ R01                                           Exact duplicate row (extra copies after the first)      57         0.17
+ R02                                                     applicant_age = 8888 (age not available)    4691        14.18
+ R03                                                                               income missing    5041        15.24
+ R04                                                                              income negative      20         0.06
+ R05                                                                          income exactly zero     250         0.76
+ R06                                         income above 5,000 (thousands, i.e. over $5 million)      17         0.05
+ R07                                                                loan_to_value_ratio above 150      19         0.06
+ R08                                                                         census_tract missing     107         0.32
+ R09                                                           interest_rate reported as 'Exempt'     402         1.22
+ R10                                                            derived_race = Race Not Available    9719        29.39
+ R11                                                  derived_ethnicity = Ethnicity Not Available    8873        26.83
+ R12                                                              derived_sex = Sex Not Available    6356        19.22
+ R13                       loan_amount not on a $5,000 midpoint (documented rounding rule broken)       0         0.00
+ R14                                                          loan_to_value_ratio missing (blank)   11938        36.10
+ R15                                                         debt_to_income_ratio missing (blank)   11942        36.11
+ R16 first lien home purchase: LTV outside what loan_amount / property_value allow after rounding     658         1.99
+
+== WHO IS IN THE DATA ==
+                                            n_all_rows  n_decided_applications  pct_all_rows  pct_decided  pct_decided_of_known_race  census_v2023_pct_all_residents
+derived_race                                                                                                                                                       
+White                                            9826                    7758          29.7         35.4                       43.0                            51.4
+Race Not Available                               9719                    3862          29.4         17.6                        NaN                             NaN
+Asian                                            7028                    5278          21.3         24.1                       29.2                            22.7
+Black or African American                        5541                    4250          16.8         19.4                       23.6                            22.7
+Joint                                             579                     482           1.8          2.2                        2.7                             NaN
+American Indian or Alaska Native                  184                     134           0.6          0.6                        0.7                             0.6
+2 or more minority races                          128                      94           0.4          0.4                        0.5                             NaN
+Native Hawaiian or Other Pacific Islander          51                      38           0.2          0.2                        0.2                             0.1
+Free Form Text Only                                15                      11           0.0          0.1                        0.1                             NaN
+
+== QUALITY BY GROUP (decided applications) ==
+                                            n_decided  income_missing  ltv_missing  dti_missing  age_8888
+derived_race                                                                                            
+White                                           7758             1.4          4.6          3.1       0.0
+Asian                                           5278             3.3          1.9          4.3       0.0
+Black or African American                       4250             1.8          4.0          3.7       0.1
+Race Not Available                              3862             5.4          6.1          6.6       3.5
+Joint                                            482             0.8          4.6          1.7       0.0
+American Indian or Alaska Native                 134             1.5          4.5          2.2       0.0
+2 or more minority races                          94             1.1          2.1          2.1       0.0
+Native Hawaiian or Other Pacific Islander         38             2.6          7.9         10.5       0.0
+Free Form Text Only                               11             0.0          0.0          0.0       0.0
+
+== RACE NOT AVAILABLE BY ACTION TAKEN ==
+               race_known  race_not_available  pct_not_available
+action_taken                                                   
+1                  12754                2527               16.5
+2                    595                 137               18.7
+3                   4696                1198               20.3
+4                   3840                 974               20.2
+5                   1127                 371               24.8
+6                    298                4505               93.8
+7                     12                   1                7.7
+8                     30                   6               16.7
+
+== CLEANING LOG (curated subset) ==
+                                      rule               column  values_blanked
+                           income missing               income             116
+                          income negative               income               5
+                  income zero_placeholder               income              42
+               income over_5000_thousands               income               6
+                            ltv above 150  loan_to_value_ratio               0
+                               ltv Exempt  loan_to_value_ratio               0
+                               dti Exempt debt_to_income_ratio               0
+exact duplicate rows flagged, not dropped                (row)               0
+
+== FILTER FUNNEL ==
+                                               step  rows_remaining  removed_by_step
+                                   start: all rows           33071                0
+        credit decision reached (action 1, 2 or 3)           21907            11164
+                    home purchase (loan_purpose 1)           14627             7280
+  owner occupied principal residence (occupancy 1)           13385             1242
+                        first lien (lien_status 1)           13077              308
+                                1 unit, site built           12685              392
+not reverse mortgage / open-end / business purpose           12568              117
+
+== WHAT THE FILTERS REMOVED, BY RACE ==
+                                            kept_n  removed_n  kept_pct  removed_pct  pct_of_group_removed
+derived_race                                                                                             
+White                                        4449       5377      35.4         26.2                  54.7
+Asian                                        3257       3771      25.9         18.4                  53.7
+Black or African American                    2387       3154      19.0         15.4                  56.9
+Race Not Available                           1967       7752      15.7         37.8                  79.8
+Joint                                         343        236       2.7          1.2                  40.8
+American Indian or Alaska Native               75        109       0.6          0.5                  59.2
+2 or more minority races                       63         65       0.5          0.3                  50.8
+Native Hawaiian or Other Pacific Islander      24         27       0.2          0.1                  52.9
+Free Form Text Only                             3         12       0.0          0.1                  80.0
+
+== DENIAL RATES BY RACE (subset) ==
+                              derived_race    n  denied  denial_rate_pct  ci95_low  ci95_high  thin_group_flag
+                                    White 4449     367              8.2       7.5        9.1            False
+                                    Asian 3257     360             11.1      10.0       12.2            False
+                Black or African American 2387     391             16.4      14.9       17.9            False
+                       Race Not Available 1967     230             11.7      10.3       13.2            False
+                                    Joint  343      35             10.2       7.4       13.9            False
+         American Indian or Alaska Native   75      12             16.0       9.4       25.9             True
+                 2 or more minority races   63       8             12.7       6.6       23.1             True
+Native Hawaiian or Other Pacific Islander   24       7             29.2      14.9       49.2             True
+                      Free Form Text Only    3       1             33.3       6.1       79.2             True
+
+== DENIAL RATES BY ETHNICITY (subset) ==
+       derived_ethnicity    n  denied  denial_rate_pct  ci95_low  ci95_high  thin_group_flag
+ Not Hispanic or Latino 8083     894             11.1      10.4       11.8            False
+     Hispanic or Latino 2327     266             11.4      10.2       12.8            False
+Ethnicity Not Available 1601     198             12.4      10.8       14.1            False
+                  Joint  539      48              8.9       6.8       11.6            False
+    Free Form Text Only   18       5             27.8      12.5       50.9             True
+
+== NA SENSITIVITY ==
+ {
+  "n_subset": 12568,
+  "n_na": 1967,
+  "pct_na": 15.7,
+  "T1_complete_case": {
+    "black_rate": 16.38,
+    "white_rate": 8.25,
+    "asian_rate": 11.05,
+    "black_minus_white_pts": 8.13
+  },
+  "denial_rate_na_pct": 11.69,
+  "denial_rate_known_pct": 11.14,
+  "top5_na_lenders_share_of_na_pct": 35.1,
+  "T2_drop_top5_na_lenders": {
+    "n_remaining_known": 7073,
+    "black_rate": 17.49,
+    "white_rate": 8.32,
+    "black_minus_white_pts": 9.17
+  },
+  "T3_worst_case_bounds": {
+    "black_rate_range": [
+      9.48,
+      23.73
+    ],
+    "white_rate_range": [
+      5.93,
+      12.76
+    ],
+    "gap_range_pts": [
+      -3.28,
+      17.8
+    ],
+    "note": "conservative: treats Black and White bounds as if the NA pool could be fully assigned to each"
+  },
+  "T4_by_loan_type": {
+    "conventional": {
+      "n_black": 1050,
+      "n_white": 3034,
+      "black_rate": 15.9,
+      "white_rate": 6.89,
+      "gap_pts": 9.02
+    },
+    "FHA": {
+      "n_black": 1058,
+      "n_white": 1119,
+      "black_rate": 17.67,
+      "white_rate": 12.6,
+      "gap_pts": 5.07
+    },
+    "VA": {
+      "n_black": 278,
+      "n_white": 293,
+      "black_rate": 13.31,
+      "white_rate": 5.8,
+      "gap_pts": 7.51
+    }
+  },
+  "na_applicant_race_observed_codes": {
+    "2": 1909,
+    "3": 58
+  },
+  "na_by_submission_of_application": {
+    "1": 1380,
+    "2": 587
+  }
+}
+2026-10-06 02:02:49,573 INFO loaded 33,071 rows x 99 columns
+2026-10-06 02:02:49,621 INFO pilot subset: 12,568 of 33,071 rows
+2026-10-06 02:02:50,675 INFO loaded 35,721 rows x 99 columns
+2026-10-06 02:02:50,727 INFO pilot subset: 13,066 of 35,721 rows
+2026-10-06 02:02:51,667 INFO loaded 38,021 rows x 99 columns
+2026-10-06 02:02:51,716 INFO pilot subset: 12,874 of 38,021 rows
+
+== REPLICATION ACROSS YEARS ==
+                                                0                   1                   2
+file                          fort_bend_2023.csv  fort_bend_2024.csv  fort_bend_2025.csv
+activity_year                               2023                2024                2025
+rows                                       33071               35721               38021
+subset_rows                                12568               13066               12874
+pct_race_na_all_rows                        29.4                29.8                31.0
+pct_race_na_in_subset                       15.7                15.1                15.9
+black_rate_pct                             16.38               18.37               17.29
+white_rate_pct                              8.25                9.06                9.32
+gap_complete_case_pts                       8.13                9.31                7.97
+gap_drop_top5_na_lenders_pts                9.17               10.29                6.71
+gap_worst_case_low_pts                     -3.28               -2.67               -4.34
+gap_worst_case_high_pts                     17.8               18.92               19.22

@@ -1,0 +1,49 @@
+year,rule,description,n_fail,pct
+2023,R01,exact duplicate row (extra copies),57,0.17
+2023,R02,applicant_age = 8888,4691,14.18
+2023,R03,income blank,5041,15.24
+2023,R04,income negative,20,0.06
+2023,R05,income exactly zero,250,0.76
+2023,R06,"income over 5,000 thousand",17,0.05
+2023,R07,LTV over 150,19,0.06
+2023,R08,census tract blank,107,0.32
+2023,R09,interest rate 'Exempt',402,1.22
+2023,R10,race Not Available,9719,29.39
+2023,R11,ethnicity Not Available,8873,26.83
+2023,R12,sex Not Available,6356,19.22
+2023,R13,"loan amount not on a $5,000 midpoint",0,0.0
+2023,R14,LTV blank,11938,36.1
+2023,R15,DTI blank,11942,36.11
+2023,R16,first lien purchase LTV outside rounding band,658,1.99
+2024,R01,exact duplicate row (extra copies),53,0.15
+2024,R02,applicant_age = 8888,5397,15.11
+2024,R03,income blank,6091,17.05
+2024,R04,income negative,24,0.07
+2024,R05,income exactly zero,475,1.33
+2024,R06,"income over 5,000 thousand",18,0.05
+2024,R07,LTV over 150,25,0.07
+2024,R08,census tract blank,131,0.37
+2024,R09,interest rate 'Exempt',245,0.69
+2024,R10,race Not Available,10628,29.75
+2024,R11,ethnicity Not Available,9614,26.91
+2024,R12,sex Not Available,7182,20.11
+2024,R13,"loan amount not on a $5,000 midpoint",0,0.0
+2024,R14,LTV blank,13129,36.75
+2024,R15,DTI blank,13206,36.97
+2024,R16,first lien purchase LTV outside rounding band,669,1.87
+2025,R01,exact duplicate row (extra copies),68,0.18
+2025,R02,applicant_age = 8888,6091,16.02
+2025,R03,income blank,6978,18.35
+2025,R04,income negative,20,0.05
+2025,R05,income exactly zero,564,1.48
+2025,R06,"income over 5,000 thousand",19,0.05
+2025,R07,LTV over 150,14,0.04
+2025,R08,census tract blank,191,0.5
+2025,R09,interest rate 'Exempt',315,0.83
+2025,R10,race Not Available,11789,31.01
+2025,R11,ethnicity Not Available,10941,28.78
+2025,R12,sex Not Available,8346,21.95
+2025,R13,"loan amount not on a $5,000 midpoint",0,0.0
+2025,R14,LTV blank,14726,38.73
+2025,R15,DTI blank,14965,39.36
+2025,R16,first lien purchase LTV outside rounding band,745,1.96

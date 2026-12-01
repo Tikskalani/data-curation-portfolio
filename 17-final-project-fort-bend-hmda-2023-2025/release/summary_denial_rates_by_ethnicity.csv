@@ -1,0 +1,21 @@
+period,ethnicity,n,denied,rate_pct,ci95_low,ci95_high,compared,race_na_share_of_period_pct
+2023,Ethnicity Not Available,1601,198,12.4,10.8,14.1,True,15.7
+2023,Free Form Text Only,18,5,27.8,12.5,50.9,False,15.7
+2023,Hispanic or Latino,2327,266,11.4,10.2,12.8,True,15.7
+2023,Joint,539,48,8.9,6.8,11.6,True,15.7
+2023,Not Hispanic or Latino,8083,894,11.1,10.4,11.8,True,15.7
+2024,Ethnicity Not Available,1542,200,13.0,11.4,14.7,True,15.1
+2024,Free Form Text Only,8,0,0.0,0.0,32.4,False,15.1
+2024,Hispanic or Latino,2579,325,12.6,11.4,13.9,True,15.1
+2024,Joint,515,48,9.3,7.1,12.1,True,15.1
+2024,Not Hispanic or Latino,8422,991,11.8,11.1,12.5,True,15.1
+2025,Ethnicity Not Available,1700,216,12.7,11.2,14.4,True,15.9
+2025,Free Form Text Only,3,0,0.0,0.0,56.2,False,15.9
+2025,Hispanic or Latino,2659,357,13.4,12.2,14.8,True,15.9
+2025,Joint,581,58,10.0,7.8,12.7,True,15.9
+2025,Not Hispanic or Latino,7931,905,11.4,10.7,12.1,True,15.9
+pooled,Ethnicity Not Available,4843,614,12.7,11.8,13.6,True,15.6
+pooled,Free Form Text Only,29,5,17.2,7.6,34.5,False,15.6
+pooled,Hispanic or Latino,7565,948,12.5,11.8,13.3,True,15.6
+pooled,Joint,1635,154,9.4,8.1,10.9,True,15.6
+pooled,Not Hispanic or Latino,24436,2790,11.4,11.0,11.8,True,15.6

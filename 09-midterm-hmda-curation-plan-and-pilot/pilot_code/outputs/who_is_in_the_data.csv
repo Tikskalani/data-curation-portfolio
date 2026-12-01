@@ -1,0 +1,10 @@
+derived_race,n_all_rows,n_decided_applications,pct_all_rows,pct_decided,pct_decided_of_known_race,census_v2023_pct_all_residents
+White,9826,7758,29.7,35.4,43.0,51.4
+Race Not Available,9719,3862,29.4,17.6,,
+Asian,7028,5278,21.3,24.1,29.2,22.7
+Black or African American,5541,4250,16.8,19.4,23.6,22.7
+Joint,579,482,1.8,2.2,2.7,
+American Indian or Alaska Native,184,134,0.6,0.6,0.7,0.6
+2 or more minority races,128,94,0.4,0.4,0.5,
+Native Hawaiian or Other Pacific Islander,51,38,0.2,0.2,0.2,0.1
+Free Form Text Only,15,11,0.0,0.1,0.1,

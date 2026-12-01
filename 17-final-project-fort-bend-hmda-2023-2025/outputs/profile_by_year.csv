@@ -1,0 +1,15 @@
+,2023,2024,2025
+rows,33071.0,35721.0,38021.0
+lenders,643.0,646.0,641.0
+tracts,133.0,133.0,133.0
+decided,21907.0,23725.0,24836.0
+purchased_loans,4803.0,5345.0,5987.0
+top1_lender_pct,6.3,7.0,7.5
+lenders_under_10_rows,375.0,375.0,346.0
+race_na_pct_all_rows,29.4,29.8,31.0
+race_na_on_purchased_pct,93.8,96.9,95.7
+race_na_decided_pct,17.6,17.3,17.8
+exempt_lenders,46.0,52.0,51.0
+race_observed_by_lender_n,350.0,327.0,338.0
+max_income_thousands,4015184.0,45268.0,273338.0
+max_ltv,57884.0,64452.537,875.0

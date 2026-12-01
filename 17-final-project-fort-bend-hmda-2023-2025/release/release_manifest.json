@@ -1,0 +1,34 @@
+{
+  "data_dictionary.csv": {
+    "bytes": 3133,
+    "sha256": "0af07d0024f3897b5a26bb2a2696066035d6748263b58b475ebcbadee977d96e"
+  },
+  "fort_bend_home_purchase_decisions_2023_2025.csv": {
+    "bytes": 11490374,
+    "sha256": "e85a42e0d0e91d2cde9db9e479b0f7d7bf6a69ada09918346b283e9c85d58b3e"
+  },
+  "source_manifest.json": {
+    "bytes": 1292,
+    "sha256": "c3c8ee65882f85c9231b41b5f35c31b9b74d054e3cb4e5d3036ffa266257ecc9"
+  },
+  "summary_black_white_gap.csv": {
+    "bytes": 335,
+    "sha256": "5cd6f0eb9570890e7d26450f0a52310c001946105615987666988c67c4cf7c58"
+  },
+  "summary_denial_rates_by_ethnicity.csv": {
+    "bytes": 1219,
+    "sha256": "cb96b7bf94d3f499b3fdcbf05b37e85c66ba45d3edd3315ff949fcf4949f38a7"
+  },
+  "summary_denial_rates_by_race.csv": {
+    "bytes": 2491,
+    "sha256": "e35cbcaf64c3a35313e1efdc6974a2c0973b0c6478bd87a21f78b097068a9658"
+  },
+  "summary_gap_by_stratum.csv": {
+    "bytes": 617,
+    "sha256": "4c7258de5ceba3209c275f426c13197cff8488c040a9a7cc95ae1108100ea2ab"
+  },
+  "summary_quality_by_year.csv": {
+    "bytes": 479,
+    "sha256": "663629d2d099b66142b348e2a0e4fab59d77ac95a459bc79c047466a448e8531"
+  }
+}

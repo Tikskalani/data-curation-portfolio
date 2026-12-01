@@ -1,0 +1,66 @@
+{
+  "n_subset": 12568,
+  "n_na": 1967,
+  "pct_na": 15.7,
+  "T1_complete_case": {
+    "black_rate": 16.38,
+    "white_rate": 8.25,
+    "asian_rate": 11.05,
+    "black_minus_white_pts": 8.13
+  },
+  "denial_rate_na_pct": 11.69,
+  "denial_rate_known_pct": 11.14,
+  "top5_na_lenders_share_of_na_pct": 35.1,
+  "T2_drop_top5_na_lenders": {
+    "n_remaining_known": 7073,
+    "black_rate": 17.49,
+    "white_rate": 8.32,
+    "black_minus_white_pts": 9.17
+  },
+  "T3_worst_case_bounds": {
+    "black_rate_range": [
+      9.48,
+      23.73
+    ],
+    "white_rate_range": [
+      5.93,
+      12.76
+    ],
+    "gap_range_pts": [
+      -3.28,
+      17.8
+    ],
+    "note": "conservative: treats Black and White bounds as if the NA pool could be fully assigned to each"
+  },
+  "T4_by_loan_type": {
+    "conventional": {
+      "n_black": 1050,
+      "n_white": 3034,
+      "black_rate": 15.9,
+      "white_rate": 6.89,
+      "gap_pts": 9.02
+    },
+    "FHA": {
+      "n_black": 1058,
+      "n_white": 1119,
+      "black_rate": 17.67,
+      "white_rate": 12.6,
+      "gap_pts": 5.07
+    },
+    "VA": {
+      "n_black": 278,
+      "n_white": 293,
+      "black_rate": 13.31,
+      "white_rate": 5.8,
+      "gap_pts": 7.51
+    }
+  },
+  "na_applicant_race_observed_codes": {
+    "2": 1909,
+    "3": 58
+  },
+  "na_by_submission_of_application": {
+    "1": 1380,
+    "2": 587
+  }
+}

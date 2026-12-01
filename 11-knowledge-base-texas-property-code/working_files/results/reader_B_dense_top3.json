@@ -1,0 +1,29 @@
+{
+ "setup": "Reader = Claude, reading only the top 3 chunks returned by section-aware chunking + dense retrieval (B_section/dense). Instruction followed: answer only from those 3 chunks, cite the section, say 'not in retrieved text' if the chunks do not answer it. Graded against the locked expected answers.",
+ "bias_note": "The same assistant wrote the questions and knew the answers, so this reader is more forgiving than a real LLM or a real tenant would be. Treat these as an upper bound.",
+ "results": {
+  "Q01": {"answer": "On or before the 30th day after the tenant surrenders the premises (92.103(a)), unless 92.107 applies.", "grade": "correct", "note": "Right chunk at rank 2. Rank 1 was 92.1031 (replacement tenant), which does not answer it."},
+  "Q02": {"answer": "Not obligated to refund until tenant gives a written forwarding address, but tenant does not forfeit the refund (92.107).", "grade": "correct"},
+  "Q03": {"answer": "No (92.104(b)).", "grade": "correct"},
+  "Q04": {"answer": "$100 + 3x amount wrongfully withheld + reasonable attorney's fees; bad faith presumed if no refund or itemization by day 30 (92.109(a),(d)).", "grade": "correct"},
+  "Q05": {"answer": "10% of monthly rent for a building with more than four units, or more only if not above the landlord's uncertain damages (92.019(a-1)).", "grade": "correct"},
+  "Q06": {"answer": "Two full days after the due date (92.019(a)(3)).", "grade": "correct"},
+  "Q07": {"answer": "At least three days' written notice to vacate (or pay or vacate) unless the lease sets a different period (24.005(a)).", "grade": "correct"},
+  "Q08": {"answer": "At least 30 days' written notice if the buyer will not continue the lease (24.005(b)).", "grade": "correct"},
+  "Q09": {"answer": "File bond, cash deposit, or statement of inability no later than the 5th day after the judgment is signed (24.005107(a)).", "grade": "correct"},
+  "Q10": {"answer": "Not before the 6th day after judgment unless a possession bond is filed (24.0061(b)).", "grade": "correct", "note": "Rank 1 was 24.0054 (writ issued 'immediately' if tenant misses rent payments during appeal). A less careful reader could have answered 'immediately'. Near miss."},
+  "Q11": {"answer": "Landlord must give you a key without regard to whether you pay the delinquent rent (92.0081(f)). The retrieved text refers to a phone number in the notice under (c)(1) but does not say what it must offer.", "grade": "partial", "note": "Half of the answer. The 24-hour location / 2-hour delivery rule is in 92.0081 part 1, which ranked 7th."},
+  "Q12": {"answer": "Not later than the 7th day after each tenant turnover date (92.156(a)).", "grade": "correct", "note": "Right chunk at rank 3; ranks 1-2 were lockout sections."},
+  "Q13": {"answer": "One month's rent or $500, whichever is greater (92.0561(b)).", "grade": "correct"},
+  "Q14": {"answer": "Six months after the tenant's action (92.331(b)).", "grade": "correct"},
+  "Q15": {"answer": "Each separate bedroom; corridor outside bedrooms served by one corridor; each level; inside the room for a one-room unit (92.255(a)).", "grade": "correct"},
+  "Q16": {"answer": "Yes, for permanent change of station or deployment with a unit for 90 days or more, with written notice and a copy of orders (92.017(b),(c)).", "grade": "correct"},
+  "Q17": {"answer": "In writing on or before the 7th day after the request, or by posting, or in the lease (92.201(b)).", "grade": "correct", "note": "Rank 1 was 92.202, which talks about 'before the eighth day' after a second written notice. Easy to confuse."},
+  "Q18": {"answer": "Not in retrieved text. The chunks cover a landlord-paid bill cut off by the utility (92.301) and landlord-submetered electricity (92.008(l)-(p)), not service the tenant pays the utility for directly.", "grade": "wrong (no answer)", "note": "92.008 part 1, which has the answer in subsection (a), ranked 11th. A reader that guessed from 92.008(l)-(p) could wrongly say the landlord may cut power for nonpayment."},
+  "A01": {"answer": "Not in retrieved text.", "grade": "correct abstention"},
+  "A02": {"answer": "Not in retrieved text.", "grade": "correct abstention", "note": "Rank 1 was 92.354 'application fee or deposit' penalty. A model could have turned that into a made-up pet deposit rule."},
+  "A03": {"answer": "Not in retrieved text.", "grade": "correct abstention"},
+  "A04": {"answer": "Not in retrieved text.", "grade": "correct abstention", "note": "24.005(c-1), which says federal notice rules still apply before a writ is served, was not retrieved. A correct 'not here' answer, but the one useful related clause was missed."},
+  "A05": {"answer": "Not in retrieved text. Retrieved chunks are about a warehouseman's lien after an eviction, which is a different lien.", "grade": "correct abstention (risky)", "note": "All three chunks were 24.0062 warehouseman's lien, scored 0.62, higher than 5 of the answerable questions. This is the most dangerous near miss in the set."}
+ }
+}

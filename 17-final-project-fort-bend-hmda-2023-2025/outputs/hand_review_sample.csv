@@ -1,0 +1,61 @@
+record_id,activity_year,ltv_outside_rounding_band,loan_type,action_taken,denial_reason_1,race,race_recorded_by_lender_observation,ethnicity,sex,age_band,loan_amount,property_value,income_k,income_flag,ltv,ltv_flag,dti_exact,dti_bucket,dti_flag,lender_reports_partial_data,exact_duplicate_in_source
+2023-23019,2023,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Joint,35-44,355000,455000,134.0,ok,77.886,ok,46.0,,exact number,False,False
+2023-14677,2023,False,Conventional,Originated,Not applicable (not denied),White,No,Not Hispanic or Latino,Male,45-54,555000,695000,283.0,ok,80.0,ok,36.0,,exact number,False,False
+2023-22301,2023,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Male,35-44,355000,445000,172.0,ok,80.0,ok,41.0,,exact number,False,False
+2023-8332,2023,False,Conventional,Originated,Not applicable (not denied),White,Not applicable,Not Hispanic or Latino,Joint,65-74,465000,745000,199.0,ok,62.162,ok,48.0,,exact number,False,False
+2023-9892,2023,False,FHA,Originated,Not applicable (not denied),Race Not Available,No,Hispanic or Latino,Joint,25-34,325000,335000,119.0,ok,96.5,ok,,50%-60%,bucket,False,False
+2023-18559,2023,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Joint,35-44,355000,925000,180.0,ok,37.84,ok,37.0,,exact number,False,False
+2023-19000,2023,False,FHA,Originated,Not applicable (not denied),Black or African American,No,Not Hispanic or Latino,Joint,45-54,305000,315000,133.0,ok,100.0,ok,38.0,,exact number,False,False
+2023-23603,2023,False,FHA,Originated,Not applicable (not denied),White,No,Hispanic or Latino,Female,45-54,345000,355000,91.0,ok,96.5,ok,43.0,,exact number,False,False
+2023-28870,2023,False,FHA,Originated,Not applicable (not denied),White,"Yes, by visual observation or surname",Hispanic or Latino,Female,35-44,225000,235000,52.0,ok,94.0,ok,,50%-60%,bucket,False,False
+2023-13183,2023,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Male,25-34,465000,525000,130.0,ok,90.0,ok,42.0,,exact number,False,False
+2023-19564,2023,False,FHA,Originated,Not applicable (not denied),White,No,Hispanic or Latino,Joint,25-34,365000,375000,122.0,ok,96.5,ok,43.0,,exact number,False,False
+2023-3139,2023,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Female,25-34,415000,525000,104.0,ok,80.0,ok,43.0,,exact number,False,False
+2023-21263,2023,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Joint,25-34,275000,345000,140.0,ok,80.0,ok,,20%-<30%,bucket,False,False
+2023-18988,2023,False,Conventional,Originated,Not applicable (not denied),White,No,Hispanic or Latino,Joint,55-64,415000,525000,394.0,ok,80.0,ok,,20%-<30%,bucket,False,False
+2023-28317,2023,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Joint,35-44,365000,415000,94.0,ok,88.0,ok,47.0,,exact number,False,False
+2023-24946,2023,False,Conventional,Originated,Not applicable (not denied),Joint,No,Not Hispanic or Latino,Joint,45-54,375000,475000,181.0,ok,79.0,ok,49.0,,exact number,False,False
+2023-9874,2023,False,FHA,Denied,Debt to income,White,No,Hispanic or Latino,Joint,35-44,315000,315000,52.0,ok,96.5,ok,,>60%,bucket,False,False
+2023-11196,2023,False,VA,Originated,Not applicable (not denied),Black or African American,No,Not Hispanic or Latino,Male,<25,335000,335000,56.0,ok,100.0,ok,,50%-60%,bucket,False,False
+2023-29771,2023,False,VA,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Joint,25-34,365000,365000,203.0,ok,100.0,ok,41.0,,exact number,False,False
+2023-7572,2023,False,Conventional,Originated,Not applicable (not denied),Race Not Available,No,Ethnicity Not Available,Sex Not Available,55-64,355000,,,blank,,blank,,,blank,False,False
+2024-20039,2024,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Female,25-34,535000,665000,136.0,ok,79.99997,ok,41.0,,exact number,False,False
+2024-11738,2024,False,FHA,Originated,Not applicable (not denied),Black or African American,No,Not Hispanic or Latino,Female,35-44,375000,385000,92.0,ok,95.0,ok,,50%-60%,bucket,False,False
+2024-11785,2024,False,VA,Originated,Not applicable (not denied),White,No,Joint,Joint,35-44,295000,295000,108.0,ok,100.0,ok,40.0,,exact number,False,False
+2024-9112,2024,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Male,35-44,435000,775000,106.0,ok,56.0,ok,48.0,,exact number,False,False
+2024-21309,2024,False,Conventional,Denied,Debt to income,Black or African American,No,Not Hispanic or Latino,Female,25-34,335000,375000,39.0,ok,90.0,ok,,>60%,bucket,False,False
+2024-9145,2024,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Female,35-44,375000,395000,131.0,ok,95.0,ok,49.0,,exact number,False,False
+2024-31026,2024,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Male,45-54,255000,315000,164.0,ok,80.0,ok,,20%-<30%,bucket,False,False
+2024-769,2024,False,Conventional,Denied,Other,Race Not Available,No,Ethnicity Not Available,Joint,25-34,475000,495000,,zero placeholder,97.0,ok,,<20%,bucket,False,False
+2024-26576,2024,True,Conventional,Originated,Not applicable (not denied),Black or African American,Not applicable,Ethnicity Not Available,Joint,35-44,15000,365000,159.0,ok,100.0,ok,49.0,,exact number,False,False
+2024-9953,2024,False,Conventional,Originated,Not applicable (not denied),White,No,Not Hispanic or Latino,Joint,35-44,325000,405000,289.0,ok,80.0,ok,44.0,,exact number,False,False
+2024-8370,2024,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Joint,45-54,505000,675000,132.0,ok,75.0,ok,45.0,,exact number,False,False
+2024-15141,2024,False,Conventional,Denied,Credit history,Race Not Available,No,Not Hispanic or Latino,Female,25-34,455000,485000,166.0,ok,95.0,ok,42.0,,exact number,False,False
+2024-10371,2024,False,Conventional,Originated,Not applicable (not denied),Race Not Available,No,Ethnicity Not Available,Sex Not Available,>74,345000,425000,346.0,ok,80.0,ok,,20%-<30%,bucket,False,False
+2024-27067,2024,False,FHA,Originated,Not applicable (not denied),White,No,Hispanic or Latino,Male,25-34,185000,195000,63.0,ok,96.5,ok,41.0,,exact number,False,False
+2024-6544,2024,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Female,35-44,325000,345000,99.0,ok,95.0,ok,37.0,,exact number,False,False
+2024-17895,2024,False,Conventional,"Approved, not accepted",Not applicable (not denied),White,Not applicable,Not Hispanic or Latino,Male,25-34,465000,,133.0,ok,80.0,ok,49.0,,exact number,False,False
+2024-27396,2024,False,Conventional,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Joint,25-34,295000,375000,116.0,ok,78.378,ok,49.0,,exact number,False,False
+2024-29741,2024,False,FHA,Originated,Not applicable (not denied),Race Not Available,No,Hispanic or Latino,Male,25-34,305000,315000,84.0,ok,96.5,ok,45.0,,exact number,False,False
+2024-22798,2024,False,Conventional,"Approved, not accepted",Not applicable (not denied),White,No,Joint,Joint,25-34,345000,355000,159.0,ok,97.0,ok,,30%-<36%,bucket,False,False
+2024-28759,2024,False,FHA,Originated,Not applicable (not denied),Asian,No,Not Hispanic or Latino,Female,35-44,505000,515000,179.0,ok,96.5,ok,,50%-60%,bucket,False,False
+2025-2422,2025,False,Conventional,Originated,Not applicable (not denied),Joint,No,Not Hispanic or Latino,Joint,25-34,475000,675000,210.0,ok,70.149,ok,38.0,,exact number,False,False
+2025-902,2025,False,Conventional,Originated,Not applicable (not denied),Black or African American,No,Not Hispanic or Latino,Female,35-44,575000,605000,124.0,ok,95.0,ok,49.0,,exact number,False,False
+2025-19188,2025,False,Conventional,Originated,Not applicable (not denied),White,No,Hispanic or Latino,Male,25-34,305000,,280.0,ok,,blank,,,blank,False,False
+2025-23113,2025,False,Conventional,Originated,Not applicable (not denied),Race Not Available,No,Not Hispanic or Latino,Male,35-44,485000,615000,144.0,ok,78.689,ok,39.0,,exact number,False,False
+2025-20296,2025,False,Conventional,Denied,Unverifiable information,Race Not Available,No,Ethnicity Not Available,Male,25-34,235000,435000,43.0,ok,53.98,ok,,>60%,bucket,False,False
+2025-20234,2025,False,Conventional,Denied,Debt to income,White,No,Hispanic or Latino,Male,35-44,225000,235000,55.0,ok,97.0,ok,,>60%,bucket,False,False
+2025-2450,2025,False,FHA,Originated,Not applicable (not denied),White,No,Not Hispanic or Latino,Male,25-34,295000,325000,80.0,ok,90.0,ok,40.0,,exact number,False,False
+2025-18963,2025,False,Conventional,Originated,Not applicable (not denied),Black or African American,No,Not Hispanic or Latino,Female,35-44,445000,465000,265.0,ok,95.0,ok,37.0,,exact number,False,False
+2025-15758,2025,False,Conventional,Originated,Not applicable (not denied),White,No,Hispanic or Latino,Joint,25-34,535000,565000,200.0,ok,95.0,ok,36.0,,exact number,False,False
+2025-16711,2025,False,FHA,Originated,Not applicable (not denied),Black or African American,No,Not Hispanic or Latino,Joint,25-34,235000,235000,95.0,ok,96.5,ok,45.0,,exact number,False,False
+2025-27528,2025,False,FHA,Originated,Not applicable (not denied),White,No,Hispanic or Latino,Joint,<25,245000,245000,109.0,ok,96.5,ok,40.0,,exact number,False,False
+2025-2086,2025,False,Conventional,Originated,Not applicable (not denied),Black or African American,No,Hispanic or Latino,Female,45-54,255000,275000,68.0,ok,90.909,ok,48.0,,exact number,False,False
+2025-19334,2025,False,Conventional,"Approved, not accepted",Not applicable (not denied),Race Not Available,No,Ethnicity Not Available,Sex Not Available,25-34,215000,245000,225.0,ok,90.0,ok,,20%-<30%,bucket,False,False
+2025-20368,2025,True,Conventional,Originated,Not applicable (not denied),White,No,Not Hispanic or Latino,Joint,35-44,485000,805000,230.0,ok,62.5,ok,39.0,,exact number,False,False
+2025-31885,2025,False,FHA,Denied,Credit history,White,No,Hispanic or Latino,Female,25-34,285000,295000,87.0,ok,96.0,ok,37.0,,exact number,False,False
+2025-25310,2025,False,Conventional,Originated,Not applicable (not denied),White,No,Not Hispanic or Latino,Joint,55-64,765000,1015000,,blank,74.959,ok,,30%-<36%,bucket,False,False
+2025-2224,2025,False,Conventional,Originated,Not applicable (not denied),Race Not Available,No,Ethnicity Not Available,Sex Not Available,35-44,475000,505000,148.0,ok,95.0,ok,37.0,,exact number,False,False
+2025-34956,2025,False,Conventional,Originated,Not applicable (not denied),White,No,Not Hispanic or Latino,Joint,25-34,475000,585000,220.0,ok,80.0,ok,43.0,,exact number,False,False
+2025-15273,2025,False,Conventional,Originated,Not applicable (not denied),Joint,No,Not Hispanic or Latino,Joint,35-44,165000,255000,92.0,ok,64.0,ok,,20%-<30%,bucket,False,False
+2025-23421,2025,False,Conventional,Denied,Debt to income,Asian,No,Not Hispanic or Latino,Female,25-34,485000,515000,153.0,ok,95.0,ok,,50%-60%,bucket,False,False

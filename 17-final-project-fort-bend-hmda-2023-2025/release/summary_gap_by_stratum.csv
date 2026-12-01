@@ -1,0 +1,10 @@
+stratum,value,n_black,n_white,black_pct,white_pct,gap_pts,gap_ci95_low,gap_ci95_high,both_groups_100_plus
+loan_type,Conventional,2954,9017,15.8,7.5,8.4,7.0,9.8,True
+loan_type,FHA,3339,4016,19.2,12.3,6.9,5.2,8.6,True
+loan_type,USDA,10,13,20.0,15.4,4.6,-25.8,37.5,False
+loan_type,VA,844,979,15.5,8.1,7.5,4.5,10.5,True
+income_band,125k to 200k,2036,4061,13.6,5.6,7.9,6.3,9.6,True
+income_band,200k and over,974,3230,11.8,4.9,6.9,4.8,9.2,True
+income_band,75k to 125k,3019,4693,15.0,9.1,5.9,4.4,7.4,True
+income_band,under 75k,1038,1877,34.7,19.8,14.9,11.5,18.3,True
+income_band,unknown,80,164,47.5,38.4,9.1,-4.0,22.0,False

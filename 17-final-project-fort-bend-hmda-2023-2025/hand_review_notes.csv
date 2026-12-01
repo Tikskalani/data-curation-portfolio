@@ -1,0 +1,61 @@
+record_id,problem,category,note,reviewed_by
+2023-23019,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-14677,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-22301,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-8332,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-9892,Y,race not available,Race Not Available although ethnicity (Hispanic or Latino) was given,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-18559,N,,LTV 37.84 checked against 355k/925k and inside the rounding band,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-19000,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-23603,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-28870,N,,Race recorded by the lender from observation or surname not by the applicant. Not an error but not self reported,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-13183,N,,LTV 90 vs 465k/525k = 88.6 is inside the rounding band,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-19564,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-3139,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-21263,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-18988,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-28317,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-24946,Y,household type in race field,Race is Joint (applicant and co-applicant differ); it is a household type not a race,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-9874,N,,Denied for DTI with DTI >60% and income 52k; consistent,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-11196,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-29771,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2023-7572,Y,underwriting fields blank,Originated loan with race/ethnicity/sex not available and income/property value/LTV/DTI all blank; rate 9.5 is far above the rest of the sample,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-20039,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-11738,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-11785,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-9112,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-21309,N,,Denied for DTI with DTI >60% and income 39k; consistent,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-9145,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-31026,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-769,Y,values contradict each other,Income reported as 0 (flagged) but DTI is <20%; a DTI cannot be computed on zero income. Race also not available,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-26576,Y,values contradict each other,"$15,000 first lien home purchase on a $365,000 property with LTV 100 and rate 10.125. LTV cannot come from these amounts. Led to the new ltv_outside_rounding_band flag",Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-9953,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-8370,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-15141,Y,race not available,Denied applicant with race not available,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-10371,Y,race not available,Race and sex not available,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-27067,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-6544,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-17895,N,,Property value blank while LTV 80 is reported. Allowed for an approved-not-accepted file but worth knowing,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-27396,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-29741,Y,race not available,Race Not Available although ethnicity (Hispanic or Latino) was given,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-22798,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2024-28759,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-2422,Y,household type in race field,Race is Joint; household type not a race,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-902,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-19188,Y,underwriting fields blank,Originated loan with property value/LTV/DTI blank and not marked Exempt,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-23113,Y,race not available,Race Not Available,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-20296,Y,race not available,Denied applicant with race and ethnicity not available,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-20234,N,,Denied for DTI with DTI >60%; consistent,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-2450,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-18963,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-15758,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-16711,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-27528,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-2086,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-19334,Y,race not available,Race and sex not available,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-20368,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-31885,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-25310,N,,Income blank on an originated loan. Allowed when income was not relied on (AUS not applicable),Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-2224,Y,race not available,Race and sex not available,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-34956,N,,,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-15273,Y,household type in race field,Race is Joint; household type not a race,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
+2025-23421,N,,Denied for DTI with DTI 50-60%; consistent,Claude (AI) on 27 Nov 2026; to be re-read by Trilok
